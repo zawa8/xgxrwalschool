@@ -13,9 +13,16 @@ export type Chapter = { title: string; lessons: Lesson[] };
 export type Subject = { title: string; chapters: Chapter[] };
 export type SchoolClass = { title: string; subjects: Subject[] };
 
-const lesson = (subj: string, title: string): Lesson => {
-  const key = `${subj}/${title}`;
-  return { title, lesson: lessons[key], chart: charts[key], quiz: quizzes[key], links: links[key] };
+const lesson = (subj: string, slug: string): Lesson => {
+  const key = `${subj}/${slug}`;
+  const raw = lessons[key];
+  return {
+    title: titles[key] ?? slug,
+    lesson: raw ? raw.replace(/^[^\n]*\n+/, "") : undefined,
+    chart: charts[key],
+    quiz: quizzes[key],
+    links: links[key],
+  };
 };
 const chapter = (subj: string, title: string, lessonTitles: string[]): Chapter => ({
   title,
@@ -32,9 +39,23 @@ const fromFiles = (subj: string, chapterTitle: string): Chapter => ({
     .map((k) => ({ title: titles[k], lesson: lessons[k].replace(/^[^\n]*\n+/, ""), quiz: quizzes[k], links: links[k] })),
 });
 
-// xnglohindi: chapter wyakrn (hindi grammar) with its lessons, class 1-10
+// xnglohindi: class-wise reader (paathmala) + chapter wyakrn (hindi grammar), class 1-10
 const GRAMMAR = ["sngya", "srwnam", "wisheshn", "karxk", "praywaci", "muhawre"];
-const hindi = (withGrammar: boolean) => subject("xnglohindi", withGrammar ? [chapter("xnglohindi", "wyakrn", GRAMMAR)] : []);
+const READER_BY_CLASS: Record<number, string[]> = {
+  1: ["pyasa_kxua", "kchua_xur_khrgosh"],
+  2: ["cjur_lomddi", "sher_xur_cuha"],
+  3: ["qo_billiya_xur_bnqr", "lalci_kutta"],
+  4: ["bnqr_xur_lkddi_ka_khuta", "siyar_xur_dhol"],
+  5: ["birbl_ki_khicddi", "kisan_xur_caar_alsi_bete"],
+  6: ["iqgah", "har_ki_ziij"],
+};
+const hindi = (withGrammar: boolean, classNum?: number) => {
+  const readerLessons = classNum ? READER_BY_CLASS[classNum] : undefined;
+  const chapters: Chapter[] = [];
+  if (readerLessons?.length) chapters.push(chapter("xnglohindi", "paathmala", readerLessons));
+  if (withGrammar) chapters.push(chapter("xnglohindi", "wyakrn", GRAMMAR));
+  return subject("xnglohindi", chapters);
+};
 
 // class 1-8: puza, prayers, patriotic songs and stories (titles as the owner wrote them; the texts are pasted by the owner into content/hindi/<subject>/<lesson>.txt)
 const values = () => [
@@ -61,12 +82,12 @@ const chartsSubject = (list: string[]) =>
   );
 
 // nursery, lkg, ukg, class 1-4
-const little = (grammar: boolean, chartList: string[]) => [
+const little = (grammar: boolean, chartList: string[], classNum?: number) => [
   chartsSubject(chartList),
   subject("mxths"),
   subject("poems"),
   subject("ews"),
-  hindi(grammar),
+  hindi(grammar, classNum),
 ];
 // class 5-10 (class 9-10: science is split into physics / kemistry / biology; class 9 kemistry has the xnion kxtion chart)
 const middle = (n: number) => [
@@ -80,7 +101,7 @@ const middle = (n: number) => [
       ]
     : [subject("science")]),
   subject("social-science"),
-  hindi(true),
+  hindi(true, n),
 ];
 // class 11-12
 const senior = () =>
@@ -92,10 +113,10 @@ export const curriculum: SchoolClass[] = [
   { title: "nursery", subjects: little(false, [ALPHA, DIGITS, COLORS, BODY]) },
   { title: "lkg", subjects: little(false, [ALPHA, DIGITS, DAYS, COLORS, BODY]) },
   { title: "ukg", subjects: little(false, [ALPHA, DIGITS, DAYS, MONTHS, COLORS, BODY, JOBS]) },
-  { title: "class 1", subjects: [...little(true, [ALPHA, DIGITS, DAYS, MONTHS, COLORS, VOWELS, BODY, JOBS]), ...values()] },
-  { title: "class 2", subjects: [...little(true, [ALPHA, DIGITS, DAYS, MONTHS, COLORS, VOWELS, WORDS, BODY, JOBS]), ...values()] },
-  { title: "class 3", subjects: [...little(true, [DAYS, MONTHS, VOWELS, WORDS, JOBS]), ...values()] },
-  { title: "class 4", subjects: [...little(true, [DAYS, MONTHS, VOWELS, WORDS]), ...values()] },
+  { title: "class 1", subjects: [...little(true, [ALPHA, DIGITS, DAYS, MONTHS, COLORS, VOWELS, BODY, JOBS], 1), ...values()] },
+  { title: "class 2", subjects: [...little(true, [ALPHA, DIGITS, DAYS, MONTHS, COLORS, VOWELS, WORDS, BODY, JOBS], 2), ...values()] },
+  { title: "class 3", subjects: [...little(true, [DAYS, MONTHS, VOWELS, WORDS, JOBS], 3), ...values()] },
+  { title: "class 4", subjects: [...little(true, [DAYS, MONTHS, VOWELS, WORDS], 4), ...values()] },
   ...range(5, 10).map((n) => ({ title: `class ${n}`, subjects: [...middle(n), ...(n <= 8 ? values() : [])] })),
   ...range(11, 12).map((n) => ({ title: `class ${n}`, subjects: senior() })),
   // subjects of these are not decided yet
