@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kary xur urza ka s.i. matrk kya hota hai?",
+    "options": [
+      "zul",
+      "wat",
+      "nyutn",
+      "paskl"
+    ],
+    "answer": 0,
+    "why": "kary xur urza dono xdish rashiya hai xur inka s.i. matrk zul hota hai."
+  },
+  {
+    "q": "kisi wstu me kary krne ki kshmta ko kya khte hai?",
+    "options": [
+      "urza",
+      "shkti",
+      "bl",
+      "smweg"
+    ],
+    "answer": 0,
+    "why": "kary krne ki kshmta ko urza khte hai."
+  },
+  {
+    "q": "gti ke karn kisi wstu me nihit urza ko kya khte hai?",
+    "options": [
+      "gtiz urza",
+      "sthitiz urza",
+      "ushmiy urza",
+      "nabhikiy urza"
+    ],
+    "answer": 0,
+    "why": "gti ke karn wstu me nihit urza ko gtiz urza (1/2 m w^2) khte hai."
+  },
+  {
+    "q": "sthiti ya xakar ke karn wstu me sncit urza ko kya khte hai?",
+    "options": [
+      "sthitiz urza",
+      "gtiz urza",
+      "prkash urza",
+      "dhwni urza"
+    ],
+    "answer": 0,
+    "why": "sthiti ya xakar ke karn sncit urza ko sthitiz urza (m g h) khte hai."
+  },
+  {
+    "q": "kary krne ki dr ko kya khte hai?",
+    "options": [
+      "shkti",
+      "urza",
+      "bl",
+      "twrn"
+    ],
+    "answer": 0,
+    "why": "prti ekank smy me kiye gye kary ko shkti (p = w / t) khte hai."
+  },
+  {
+    "q": "shkti ka s.i. matrk kya hota hai?",
+    "options": [
+      "wat",
+      "zul",
+      "nyutn",
+      "empiyr"
+    ],
+    "answer": 0,
+    "why": "shkti ka s.i. matrk zul prti seknd ya wat hota hai."
+  },
+  {
+    "q": "1 xshw shkti (hp) kitne wat ke brabr hoti hai?",
+    "options": [
+      "746 wat",
+      "500 wat",
+      "1000 wat",
+      "100 wat"
+    ],
+    "answer": 0,
+    "why": "1 xshw shkti (hp) = 746 wat hota hai."
+  },
+  {
+    "q": "bl xur wisthapn ke bic 90 digri ka kon hone pr kary kitna hoga?",
+    "options": [
+      "shuny (0)",
+      "xdhiktm",
+      "dugna",
+      "xadha"
+    ],
+    "answer": 0,
+    "why": "w = f d cos 90 hota hai xur cos 90 ka man 0 hone se kary shuny hota hai."
+  },
+  {
+    "q": "urza snrkshn ke niym ke xnusar urza ke sath kya hota hai?",
+    "options": [
+      "urza ko n utpnn kiya za skta hai xur n hi nasht, kevl rupantrn hota hai",
+      "urza nasht ho zati hai",
+      "urza xapne aap bddhti rvhti hai",
+      "urza kevl thos me rvhti hai"
+    ],
+    "answer": 0,
+    "why": "brhmand ki kul urza sdaiv snrkshit rvhti hai."
+  },
+  {
+    "q": "inme se kaun si ek xdish rashi hai?",
+    "options": [
+      "kary, urza xur shkti tinon",
+      "bl",
+      "wisthapn",
+      "weg"
+    ],
+    "answer": 0,
+    "why": "kary, urza xur shkti tinon xdish rashiya hai."
+  }
+]
