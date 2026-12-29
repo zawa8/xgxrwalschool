@@ -1,0 +1,112 @@
+[
+  {
+    "q": "dono billiyo ke rng kaise the?",
+    "options": [
+      "ek kali xur dusri sfed",
+      "dono kali",
+      "dono sfed",
+      "ek bhuri xur dusri pili"
+    ],
+    "answer": 0,
+    "why": "khani me ek billi ka rng kala xur dusri ka rng sfed tha."
+  },
+  {
+    "q": "ek din dono billiyo ko raste me kya mila?",
+    "options": [
+      "ek roti ka tukda",
+      "ek lddu",
+      "dudh ka ktora",
+      "ek fl"
+    ],
+    "answer": 0,
+    "why": "dono billiyo ko ek roti ka tukda mila tha."
+  },
+  {
+    "q": "dono billiya xaps me kyo zhgddne lgi?",
+    "options": [
+      "roti ke tukde pr xpna xdhikar ztane ke lie",
+      "raste me clne ke lie",
+      "sone ki zgh ke lie",
+      "bndr se drne ke karn"
+    ],
+    "answer": 0,
+    "why": "dono billiya roti pr xpna xpna hk ztakr zhgddne lgi."
+  },
+  {
+    "q": "pas ke perr pr baithkr billiyo ka zhgdda kaun dekh rha tha?",
+    "options": [
+      "ek calak bndr",
+      "ek kxua",
+      "ek lomddi",
+      "ek tota"
+    ],
+    "answer": 0,
+    "why": "perr pr baitha ek calak bndr unka zhgdda dekh rha tha."
+  },
+  {
+    "q": "bndr ne billiyo se kya kha?",
+    "options": [
+      "mai is roti ke do brabr hisse kr deta hu",
+      "tum dono roti muze de do",
+      "tum dono lddti rho",
+      "mai bazar se dusri roti lata hu"
+    ],
+    "answer": 0,
+    "why": "bndr ne brabri ka bntwara krne ka zhansa dekr kha ki mai do brabr hisse kr deta hu."
+  },
+  {
+    "q": "roti taulne ke lie bndr kya le xaya?",
+    "options": [
+      "ek trazu",
+      "ek caku",
+      "ek thali",
+      "ek dnda"
+    ],
+    "answer": 0,
+    "why": "bndr roti ke do tukde krke taulne ke lie ek trazu le xaya."
+  },
+  {
+    "q": "trazu ke plldo ko brabr krne ke bhane bndr ne kya kiya?",
+    "options": [
+      "bari bari se dono tukdo me se roti khata gya",
+      "roti ke car tukde kr die",
+      "roti billiyo ko waps de di",
+      "trazu todd diya"
+    ],
+    "answer": 0,
+    "why": "zo pllda bhari hota, bndr usme se thoda sa tukda kha leta tha."
+  },
+  {
+    "q": "xnt me bndr ne kitni roti kha li?",
+    "options": [
+      "sari roti",
+      "xadhi roti",
+      "thodi si roti",
+      "bilkul nhi"
+    ],
+    "answer": 0,
+    "why": "brabr krne ke bhane calak bndr sari roti kha gya."
+  },
+  {
+    "q": "trazu shbd ka kya xrth hai?",
+    "options": [
+      "taulne ka yntr",
+      "katne ka xozar",
+      "baithne ka sthan",
+      "khane ka brtn"
+    ],
+    "answer": 0,
+    "why": "kisi wstu ka wzn taulne ke yntr ko trazu khte hai."
+  },
+  {
+    "q": "is khani se hme kya shiksha milti hai?",
+    "options": [
+      "xapsi zhgddo ka fayda hmesha tisra wykti uthata hai",
+      "hr bat pr zhgdda krna cahie",
+      "bndr pr bhrosa krna cahie",
+      "mil bantkr nhi khana cahie"
+    ],
+    "answer": 0,
+    "why": "billiyo ke xapsi zhgddo ka fayda calak bndr ne uthaya xur sari roti kha gya."
+  }
+]
