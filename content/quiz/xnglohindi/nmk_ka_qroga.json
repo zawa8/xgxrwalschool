@@ -1,0 +1,112 @@
+[
+  {
+    "q": "munshi wnshidhr ko kis wibhag me droga ka pd mila tha?",
+    "options": [
+      "nmk wibhag me",
+      "pulis wibhag me",
+      "rel wibhag me",
+      "shiksha wibhag me"
+    ],
+    "answer": 0,
+    "why": "munshi wnshidhr ko nmk wibhag me droga ka pd mila tha."
+  },
+  {
+    "q": "ek rat ymuna ndi ke pul pr kis ciz se bhri gaddiya guzr rhi thi?",
+    "options": [
+      "nmk se bhri gaddiya",
+      "gehu se bhri gaddiya",
+      "lkddi se bhri gaddiya",
+      "ptthr se bhri gaddiya"
+    ],
+    "answer": 0,
+    "why": "ek rat ymuna ndi ke pul pr gairkanuni nmk se bhri gaddiya guzr rhi thi."
+  },
+  {
+    "q": "nmk se bhri gaddiya kis zmindar ki thi?",
+    "options": [
+      "pndit xlopidin ki",
+      "thakur suzan singh ki",
+      "seth dhniram ki",
+      "lala dinadyal ki"
+    ],
+    "answer": 0,
+    "why": "wey gaddiya ilake ke sbse xmir xur prbhawshali zmindar pndit xlopidin ki thi."
+  },
+  {
+    "q": "pndit xlopidin ko kis bat ka bhut ghmnd tha?",
+    "options": [
+      "xapni daulat xur rishwt ki takt pr",
+      "xapni widwtta pr",
+      "xapni sundrta pr",
+      "xapni tej daud pr"
+    ],
+    "answer": 0,
+    "why": "xlopidin ko lgta tha ki paiso ke bl pr wh kisi ko bhi khrid skte hai."
+  },
+  {
+    "q": "xlopidin ne wnshidhr ko kitne rupye tk ki rishwt dene ki peshksh ki?",
+    "options": [
+      "calis hzar rupye",
+      "pncas rupye",
+      "ek sau rupye",
+      "pac hzar rupye"
+    ],
+    "answer": 0,
+    "why": "xlopidin ne droga wnshidhr ko calis hzar rupye tk ki rishwt dene ki peshksh ki."
+  },
+  {
+    "q": "wnshidhr ne xlopidin ki peshksh pr kya kiya?",
+    "options": [
+      "rishwt thukra di xur xlopidin ko girftar kr liya",
+      "rishwt le li",
+      "gaddiya chodd di",
+      "wha se bhag gye"
+    ],
+    "answer": 0,
+    "why": "imanqar wnshidhr ne rishwt thukra di xur xlopidin ko hirasat me le liya."
+  },
+  {
+    "q": "xdalt me faisla kis ke pksh me hua?",
+    "options": [
+      "daulat ke bl pr xlopidin bri ho gye xur wnshidhr ki naukri cli gyi",
+      "wnshidhr ko inam mila",
+      "xlopidin ko sza hui",
+      "dono ko chodd diya gya"
+    ],
+    "answer": 0,
+    "why": "xdalt me paiso ke prbhaw se xlopidin bri ho gye xur wnshidhr ki naukri cli gyi."
+  },
+  {
+    "q": "kuch smy bad xlopidin wnshidhr ke ghr kyo xaye?",
+    "options": [
+      "unhe xapni sari zaydad ka sthai mynezr bnane ke lie",
+      "bdla lene ke lie",
+      "karz mangne ke lie",
+      "gaw choddne ke lie"
+    ],
+    "answer": 0,
+    "why": "wnshidhr ki imandari se prbhawit hokr xlopidin ne unhe xapni zaydad ka mynezr bna diya."
+  },
+  {
+    "q": "krtwyprayn shbd ka kya xrth hai?",
+    "options": [
+      "krtwy ka paln krne wala",
+      "alsi wykti",
+      "dhokha dene wala",
+      "drne wala"
+    ],
+    "answer": 0,
+    "why": "xapne krtwy ka imandari se paln krne wale ko krtwyprayn khte hai."
+  },
+  {
+    "q": "is khani se hme kya shiksha milti hai?",
+    "options": [
+      "xnt me daulat pr imandari xur sccai ki hi zit hoti hai",
+      "rishwt lena xccha hota hai",
+      "daulat se sb kuch khrida za skta hai",
+      "krtwy nhi nibhana cahie"
+    ],
+    "answer": 0,
+    "why": "khani dikhati hai ki kthinaiyo ke bawzud imandari ka phl hmesha mitha hota hai."
+  }
+]
