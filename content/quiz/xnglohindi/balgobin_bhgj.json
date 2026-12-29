@@ -1,0 +1,112 @@
+[
+  {
+    "q": "balgobin bhgt kaisa ziwon zite the?",
+    "options": [
+      "grhsth hote hue bhi sadhu zaisa",
+      "zngl me sannyasi zaisa",
+      "raja zaisa",
+      "wyapari zaisa"
+    ],
+    "answer": 0,
+    "why": "balgobin bhgt grhsth hote hue bhi xapne khre wywhar ke karn sadhu the."
+  },
+  {
+    "q": "balgobin bhgt ke sir pr kaisi topi hoti thi?",
+    "options": [
+      "kbiirpnthi knfthi topi",
+      "uni topi",
+      "pagddi",
+      "kagz ki topi"
+    ],
+    "answer": 0,
+    "why": "unke sir pr kbiirpnthi knfthi topi xur gale me tulsi ki mala hoti thi."
+  },
+  {
+    "q": "balgobin bhgt kis ko xapna sahb mante the?",
+    "options": [
+      "snt kbiir ko",
+      "snt tulsidas ko",
+      "snt surdas ko",
+      "snt ruidas ko"
+    ],
+    "answer": 0,
+    "why": "bhgt zi snt kbiir ko xapna sahb mante the xur unhi ke pd gate the."
+  },
+  {
+    "q": "khet me paida hui fsl ko bhgt zi kha le zate the?",
+    "options": [
+      "kbiirpnthi mth me",
+      "bazar me becne",
+      "pddosiyo ke ghr",
+      "shhr ke godam me"
+    ],
+    "answer": 0,
+    "why": "wey fsl ko sir pr lad kr kbiirpnthi mth me le zate xur prsad ke rup me zo milta usi se guzara krte."
+  },
+  {
+    "q": "bhgt zi ke gayan ka gaw walo pr kya xsr hota tha?",
+    "options": [
+      "unke gayan ka zadu pure gaw pr clta tha",
+      "log so zate the",
+      "log naraz ho zate the",
+      "koi nhi sunta tha"
+    ],
+    "answer": 0,
+    "why": "bhgt zi kbiir ke pdo ka bhut mdhur gayan krte the zisse sb mntrmugdh ho zate the."
+  },
+  {
+    "q": "iklaute bete ki mrtyu pr bhgt zi ne kya kiya?",
+    "options": [
+      "rone ke bzaay kbiir ke pd gaye xur utsw mnane ko kha",
+      "zor zor se rone lge",
+      "gaw chodd kr cle gye",
+      "khana pina chodd diya"
+    ],
+    "answer": 0,
+    "why": "unhone kha ki aatma prmatma se mil gyi hai, yh shok nhi blki utsw mnane ka smy hai."
+  },
+  {
+    "q": "bhgt zi ne xapni ptohu ke bhai ko bulakr kya xadesh diya?",
+    "options": [
+      "ptohu ki dusri shadi krwane ka",
+      "ptohu ko gaw me rkhne ka",
+      "khet becne ka",
+      "mth zane ka"
+    ],
+    "answer": 0,
+    "why": "ptohu ka bhawishy sudharne ke lie unhone uske bhai ko bulakr uski dusri shadi krwane ko kha."
+  },
+  {
+    "q": "ptohu shbd ka kya xrth hai?",
+    "options": [
+      "bete ki ptni",
+      "bhn",
+      "bua",
+      "chaci"
+    ],
+    "answer": 0,
+    "why": "bete ki ptni ya putrwdhu ko ptohu khte hai."
+  },
+  {
+    "q": "grhsth shbd ka kya xrth hai?",
+    "options": [
+      "priwar ke sath rvhne wala",
+      "xkela rvhne wala",
+      "yatra krne wala",
+      "sannyasi"
+    ],
+    "answer": 0,
+    "why": "priwar ke sath ghr bsa kr rvhne wale wykti ko grhsth khte hai."
+  },
+  {
+    "q": "is path se hme kya shiksha milti hai?",
+    "options": [
+      "scchi bhkti, sadgi xur samazik kuritiyo ko toddna cahie",
+      "purani kuritiyo ko manna cahie",
+      "kevl dikhawe ki puza krni cahie",
+      "dusro pr nirbhr rvhna cahie"
+    ],
+    "answer": 0,
+    "why": "bhgt zi ne widhwa punrwiwah ka smrthn krke samazik kuritiyo pr prhar kiya."
+  }
+]
