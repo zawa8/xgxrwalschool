@@ -1,0 +1,112 @@
+[
+  {
+    "q": "zngl me rvhne wale siyar ka nam kya tha?",
+    "options": [
+      "gomay",
+      "sheru",
+      "bholu",
+      "kallu"
+    ],
+    "answer": 0,
+    "why": "khani ki shuruat me btaya gya hai ki zngl me gomay nam ka ek siyar rvhta tha."
+  },
+  {
+    "q": "bhozn ki tlash me ghumte hue siyar kha phuc gya?",
+    "options": [
+      "ek purane yuddh ke maidan me",
+      "ek bazar me",
+      "ek school me",
+      "ek mndir me"
+    ],
+    "answer": 0,
+    "why": "siyar bhozn ki tlash me ghumte hue ek purane yuddh ke maidan me phuc gya tha."
+  },
+  {
+    "q": "maidan me perr ki dal pr kya ltk rha tha?",
+    "options": [
+      "ek bdda sa dhol",
+      "ek ghnta",
+      "ek zhula",
+      "ek pinzra"
+    ],
+    "answer": 0,
+    "why": "wha ek perr ki dal pr ek bdda sa dhol ltk rha tha."
+  },
+  {
+    "q": "dhol se dhum dhum ki xawaz kaise niklti thi?",
+    "options": [
+      "tez hwa clne pr perr ki thniya dhol se tkrati thi",
+      "koi dhol bza rha tha",
+      "barish ki bundo se",
+      "bndro ke kudne se"
+    ],
+    "answer": 0,
+    "why": "zb tez hwa clti, to perr ki thniya us dhol se tkrati xur dhum dhum ki xawaz niklti."
+  },
+  {
+    "q": "dhol ki bhynkr xawaz sunkr siyar ne shuru me kya kiya?",
+    "options": [
+      "dr ke mare wha se bhagne lga",
+      "dhol ke pas baith gya",
+      "so gya",
+      "nancne lga"
+    ],
+    "answer": 0,
+    "why": "siyar ne phle kbhi xisi bhynkr xawaz nhi suni thi, islie wh dr kr bhagne lga."
+  },
+  {
+    "q": "thodi der bhagne ke bad siyar ne ruk kr kya soca?",
+    "options": [
+      "bina dekhe bhagna nhi cahie, phle pta lgana cahie ki xawaz kha se xa rhi hai",
+      "zngl chodd dena cahie",
+      "sher ko bulana cahie",
+      "pani pina cahie"
+    ],
+    "answer": 0,
+    "why": "siyar ne soca ki bina sacai zane dr kr bhagna thik nhi hai."
+  },
+  {
+    "q": "siyar ne dhol ke xndr dekhne ke lie kya kiya?",
+    "options": [
+      "xapne tez nakhuno se dhol ka cmdda phadd diya",
+      "dhol ko pani me dal diya",
+      "ptthr se dhol todd diya",
+      "dhol ko perr se gira diya"
+    ],
+    "answer": 0,
+    "why": "siyar ne xapne tez nakhuno se dhol ka cmdda phadd kr xndr zhak kr dekha."
+  },
+  {
+    "q": "dhol ka cmdda phaddne pr xndr kya nikla?",
+    "options": [
+      "dhol bilkul khali tha",
+      "bhozn bhra tha",
+      "khzana bhra tha",
+      "pani bhra tha"
+    ],
+    "answer": 0,
+    "why": "xndr zhak kr dekhne pr pta cla ki dhol bilkul khokhla xur khali tha."
+  },
+  {
+    "q": "khokhli shbd ka kya xrth hai?",
+    "options": [
+      "xndr se khali",
+      "bhut bhari",
+      "mithi xawaz",
+      "mzbut"
+    ],
+    "answer": 0,
+    "why": "zo ciz xndr se khali ho use khokhli khte hai."
+  },
+  {
+    "q": "is khani se hme kya shiksha milti hai?",
+    "options": [
+      "kisi bhi bhynkr xawaz ya xfwah se bina zance drna nhi cahie",
+      "hmesha shor krna cahie",
+      "bina soche bhag zana cahie",
+      "dhol bzana cahie"
+    ],
+    "answer": 0,
+    "why": "bina sacai zane kisi bhi ciz se drna nhi cahie."
+  }
+]
