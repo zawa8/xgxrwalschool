@@ -1,0 +1,112 @@
+[
+  {
+    "q": "prkash ka kisi cmkdar sth ya drpn se tkra kr waps usi madhym me loutna kya khlata hai?",
+    "options": [
+      "prkash ka parawrtn",
+      "prkash ka xpwrtn",
+      "prkash ka wikshepn",
+      "prkash snshleshn"
+    ],
+    "answer": 0,
+    "why": "cmkdar sth se prkash ke tkra kr waps loutne ki ghtna ko parawrtn khte hai."
+  },
+  {
+    "q": "parawrtn ke niyam ke xnusar xaptn kon (i) sdaiv kis ke brabr hota hai?",
+    "options": [
+      "parawrtn kon (r) ke",
+      "90 digri ke",
+      "0 digri ke",
+      "180 digri ke"
+    ],
+    "answer": 0,
+    "why": "parawrtn ka phla niyam hai ki xaptn kon sdaiv parawrtn kon ke brabr hota hai (i = r)."
+  },
+  {
+    "q": "smtl drpn me bnne wala prtibimb kaisa hota hai?",
+    "options": [
+      "sidha, xabhasi xur wstu ke brabr xakar ka",
+      "ulta xur wastwik",
+      "bhut bdda",
+      "bhut chota"
+    ],
+    "answer": 0,
+    "why": "smtl drpn hmesha wstu ke brabr xakar ka sidha xur xabhasi prtibimb bnata hai."
+  },
+  {
+    "q": "smtl drpn me wstu ka baya bhag daya xur daya bhag baya dikhai dena kya khlata hai?",
+    "options": [
+      "parshw priwrtn",
+      "wikshepn",
+      "snghn",
+      "washpn"
+    ],
+    "answer": 0,
+    "why": "drpn me baya xur daya bhag ulat kr dikhne ki ghtna ko parshw priwrtn khte hai."
+  },
+  {
+    "q": "shwet prkash kitne rngo se mil kr bna hota hai?",
+    "options": [
+      "sat",
+      "tin",
+      "pac",
+      "do"
+    ],
+    "answer": 0,
+    "why": "sury ka shwet prkash sat rngo (baigani, zamuni, nila, hra, pila, narngi, lal) se bna hota hai."
+  },
+  {
+    "q": "shwet prkash ka xapne sat rngo me wibhazit hona kya khlata hai?",
+    "options": [
+      "wikshepn",
+      "parawrtn",
+      "caln",
+      "ghrshn"
+    ],
+    "answer": 0,
+    "why": "prkash ke xapne sat rngo me bntne ki ghtna ko wikshepn khte hai."
+  },
+  {
+    "q": "indrdhnush ka bnna prkash ki kis ghtna ka udahrn hai?",
+    "options": [
+      "wikshepn",
+      "ghrshn",
+      "dab",
+      "swwhn"
+    ],
+    "answer": 0,
+    "why": "barish ki bundo se sury ke prkash ka wikshepn hone pr indrdhnush bnta hai."
+  },
+  {
+    "q": "xaptn bindu pr khici gyi lmbwt rekha ko kya khte hai?",
+    "options": [
+      "xbhilmb",
+      "xaptit kirn",
+      "parawrtit kirn",
+      "foks"
+    ],
+    "answer": 0,
+    "why": "drpn ki sth ke xaptn bindu pr 90 digri ka kon bnane wali rekha xbhilmb khlati hai."
+  },
+  {
+    "q": "parawrtn ke kitne mukhy niyam hote hai?",
+    "options": [
+      "do",
+      "tin",
+      "car",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "prkash ke parawrtn ke do mukhy niyam hote hai."
+  },
+  {
+    "q": "xaptit kirn, parawrtit kirn xur xbhilmb kha sthit hote hai?",
+    "options": [
+      "tinon ek hi tl me",
+      "xlg xlg dishao me",
+      "drpn ke piche",
+      "hwa ke upar"
+    ],
+    "answer": 0,
+    "why": "parawrtn ke dusre niyam ke xnusar ye tinon ek hi tl me sthit hote hai."
+  }
+]
