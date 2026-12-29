@@ -113,4 +113,20 @@ export const charts: Record<string, Chart> = {
       { title: "4 chr", cards: [{ text: "nila", pic: { color: "#1e88e5" } }, { text: "pila", pic: { color: "#fdd835" } }, { text: "kala", pic: { color: "#212121" } }, { text: "tara", pic: { emoji: "\u{2B50}" } }, { text: "tota", pic: { emoji: "\u{1F99C}" } }, { text: "diya", pic: { emoji: "\u{1FA94}" } }, { text: "badl", pic: { emoji: "\u{2601}\uFE0F" } }] }
     ],
   },
+    "xnglohindi/bs_ki_yajra": {
+    kind: "cards",
+    sections: [
+      {
+        title: "khtara bs ki yajra",
+        cards: [
+          { text: "purani khtara bs", note: "puza krne layak", pic: { emoji: "\u{1F68C}" } },
+          { text: "kanc tuute hue", note: "khiddkiya khrab", pic: { emoji: "\u{1FA9F}" } },
+          { text: "inzn me shor", note: "puuri bs hilne lgi", pic: { emoji: "\u{1F6E0}\uFE0F" } },
+          { text: "petol tnki me cheq", note: "balti se petol", pic: { emoji: "\u{26FD}" } },
+          { text: "tayr fuss", note: "rasje me ruk gyi", pic: { emoji: "\u{1F6DE}" } },
+          { text: "hr perr qushmn", note: "tkraane ka dr", pic: { emoji: "\u{1F333}" } },
+        ],
+      },
+    ],
+  },
 };
