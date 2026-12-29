@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi xnu me wibhinn prmanuo ko xaps me bandhe rkhne wale xakarshn bl ko kya khte hai?",
+    "options": [
+      "rsaynik abndh",
+      "gurutwakarshn bl",
+      "ghrshn bl",
+      "cumbkiy bl"
+    ],
+    "answer": 0,
+    "why": "prmanuo ko xaps me zodd kr xnu bnane wale xakarshn bl ko rsaynik abndh khte hai."
+  },
+  {
+    "q": "xshtk niym ke xnusar prmanu xapne bahrtm kosh me kitne ilektron pure krna cahte hai?",
+    "options": [
+      "8",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": 0,
+    "why": "sthayitw prapt krne ke lie prmanu bahrtm kosh me 8 ilektron pure krne ki prwrtti rkhte hai."
+  },
+  {
+    "q": "ek prmanu se dusre prmanu me ilektrono ke purn sthanantrn se bnne wale bndh ko kya khte hai?",
+    "options": [
+      "aaynik abndh",
+      "shsnyozi abndh",
+      "haidrozn abndh",
+      "dhatwik abndh"
+    ],
+    "answer": 0,
+    "why": "ilektrono ke xadan-prdan se dhnayn xur rinayn bnte hai zinse aaynik abndh bnta hai."
+  },
+  {
+    "q": "do prmanuo ke bic ilektrono ki brabr sazhedari se bnne wale bndh ko kya khte hai?",
+    "options": [
+      "shsnyozi abndh",
+      "aaynik abndh",
+      "widhyut snyozi abndh",
+      "nabhikiy bl"
+    ],
+    "answer": 0,
+    "why": "ilektrono ki brabr sazhedari se shsnyozi abndh bnta hai, zaise h2 xur o2 me."
+  },
+  {
+    "q": "sodiyam kloraid (nacl) me kis prkar ka rsaynik abndh paya zata hai?",
+    "options": [
+      "aaynik abndh",
+      "shsnyozi abndh",
+      "dhatwik abndh",
+      "koi bndh nhi"
+    ],
+    "answer": 0,
+    "why": "nacl me na+ xur cl- aayno ke bic prbl aaynik abndh hota hai."
+  },
+  {
+    "q": "mithen (ch4) xur xoksizn (o2) me kis prkar ka abndh hota hai?",
+    "options": [
+      "shsnyozi abndh",
+      "aaynik abndh",
+      "widhyut snyozi abndh",
+      "gurutwiy abndh"
+    ],
+    "answer": 0,
+    "why": "ch4 xur o2 me prmanuo ke bic ilektrono ki sazhedari se shsnyozi abndh bnta hai."
+  },
+  {
+    "q": "prmanu ke bahrtm kosh me mojud ilektrono ko kya khte hai?",
+    "options": [
+      "snyozi ilektron",
+      "nabhikiy ilektron",
+      "udasin ilektron",
+      "antrik ilektron"
+    ],
+    "answer": 0,
+    "why": "bahrtm kosh ke ilektron hi rsaynik abndh bnane me bhag lete hai, islie inhe snyozi ilektron khte hai."
+  },
+  {
+    "q": "kisi ttw ke xny prmanuo se zuddne ki kshmta ko kya khte hai?",
+    "options": [
+      "snyozkta",
+      "prmanu snkhya",
+      "drwyman snkhya",
+      "molrta"
+    ],
+    "answer": 0,
+    "why": "kisi prmanu ki snyozn kshmta ko uski snyozkta (valency) khte hai."
+  },
+  {
+    "q": "aaynik yaugiko ke glnank xur kwthnank ucca kyo hote hai?",
+    "options": [
+      "dhnayno xur rinayno ke bic prbl sthirwaidhyut xakarshn bl ke karn",
+      "kyoki wey hmesha gais hote hai",
+      "kyoki unme koi bndh nhi hota",
+      "kyoki unka drwyman shuny hota hai"
+    ],
+    "answer": 0,
+    "why": "prbl aaynik abndh ko toddne ke lie xdhik ushma urza ki xawshykta hoti hai."
+  },
+  {
+    "q": "hilium (he) xapne kosh me kitne ilektron rkh kr sthai hota hai?",
+    "options": [
+      "2",
+      "8",
+      "18",
+      "1"
+    ],
+    "answer": 0,
+    "why": "hilium ke phle kosh me 2 ilektron pure hote hai zisse wh sthai hota hai."
+  }
+]
