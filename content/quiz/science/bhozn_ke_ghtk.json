@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bhozn ke mukhy poshk ttw kitne prkar ke hote hai?",
+    "options": [
+      "pac",
+      "do",
+      "tin",
+      "sat"
+    ],
+    "answer": 0,
+    "why": "karbohaidret, protin, wsa, witamin xur khniz lwn ye pac mukhy poshk ttw hai."
+  },
+  {
+    "q": "aalu, gehu xur cawl se hme mukhy rup se kya milta hai?",
+    "options": [
+      "karbohaidret",
+      "protin",
+      "witamin",
+      "wsa"
+    ],
+    "answer": 0,
+    "why": "gehu, cawl, aalu xur cini karbohaidret ke mukhy srot hai."
+  },
+  {
+    "q": "shrir ki wrddhi xur koshikao ki mrmmt ke lie kaun sa poshk ttw zruri hai?",
+    "options": [
+      "protin",
+      "karbohaidret",
+      "wsa",
+      "cini"
+    ],
+    "answer": 0,
+    "why": "protin ko shrir wrddhk bhozn kha zata hai kyoki yh shrir ki wrddhi krta hai."
+  },
+  {
+    "q": "ghi, tel xur mkvhn me kaun sa poshk ttw paya zata hai?",
+    "options": [
+      "wsa",
+      "protin",
+      "rukshansh",
+      "zl"
+    ],
+    "answer": 0,
+    "why": "ghi, tel, mkvhn xur mungphli wsa ke mukhy srot hai."
+  },
+  {
+    "q": "kaun se poshk ttw hmare shrir ko bimariyo se bcate hai?",
+    "options": [
+      "witamin xur khniz lwn",
+      "kevl wsa",
+      "kevl cini",
+      "kevl nmk"
+    ],
+    "answer": 0,
+    "why": "witamin xur khniz lwn shrir ki rog prtirodhk kshmta bddhate hai."
+  },
+  {
+    "q": "dal, dudh, xnda xur soyabin kis ke xcchhe srot hai?",
+    "options": [
+      "protin ke",
+      "karbohaidret ke",
+      "wsa ke",
+      "rukshansh ke"
+    ],
+    "answer": 0,
+    "why": "dal, dudh, xnda xur soyabin me bhrpur matra me protin paya zata hai."
+  },
+  {
+    "q": "bhozn me paye zane wale reshe ko kya khte hai?",
+    "options": [
+      "rukshansh",
+      "wsa",
+      "protin",
+      "starch"
+    ],
+    "answer": 0,
+    "why": "bhozn ke binpce resho ko rukshansh khte hai zo pacn me mdd krta hai."
+  },
+  {
+    "q": "urza dene wale mukhy poshk ttw kaun se hai?",
+    "options": [
+      "karbohaidret xur wsa",
+      "witamin xur zl",
+      "khniz lwn",
+      "rukshansh"
+    ],
+    "answer": 0,
+    "why": "karbohaidret xur wsa hmare shrir ko kam krne ke lie urza dete hai."
+  },
+  {
+    "q": "zis bhozn me sbhi poshk ttw ucit matra me ho use kya khte hai?",
+    "options": [
+      "sntulit xahar",
+      "tla hua bhozn",
+      "basi bhozn",
+      "mitha bhozn"
+    ],
+    "answer": 0,
+    "why": "sbhi poshk ttwo se yukt bhozn ko sntulit xahar khte hai."
+  },
+  {
+    "q": "wrddhi shbd ka kya xrth hai?",
+    "options": [
+      "bddhna ya wikas",
+      "km hona",
+      "ruk zana",
+      "bimar hona"
+    ],
+    "answer": 0,
+    "why": "shrir ke xakar xur wzn me bddhotri ko wrddhi khte hai."
+  }
+]
