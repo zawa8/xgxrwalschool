@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bhktin path ki lekhika kaun hai?",
+    "options": [
+      "mhadewi wrma",
+      "krishna sobti",
+      "subhdra kumari cauhan",
+      "mnnu bhndari"
+    ],
+    "answer": 0,
+    "why": "yh snsmrn prasiddh kwyitri xur lekhika mhadewi wrma ne likha hai."
+  },
+  {
+    "q": "bhktin ka xsli nam kya tha?",
+    "options": [
+      "lkshmi",
+      "radha",
+      "sita",
+      "gnga"
+    ],
+    "answer": 0,
+    "why": "bhktin ka bcpn ka nam lkshmi tha, lekin gale me knthi mala dekh kr lekhika ne uska nam bhktin rkha."
+  },
+  {
+    "q": "lekhika ne lkshmi ka nam bhktin kyo rkha?",
+    "options": [
+      "gale me knthi mala xur sadhuo zaisa wesh dekh kr",
+      "bhut zyada bolne ke karn",
+      "sundr gana gane ke karn",
+      "khana pkane ke karn"
+    ],
+    "answer": 0,
+    "why": "uske gale me knthi mala xur sadhuo zaisi sadgi dekh kr lekhika ne use bhktin nam diya."
+  },
+  {
+    "q": "gaw me bhktin ko kis ne bhut preshan kiya?",
+    "options": [
+      "uske zeth xur zethani ne",
+      "gaw ke mukhiya ne",
+      "pddosiyo ne",
+      "dukanqar ne"
+    ],
+    "answer": 0,
+    "why": "pti ki mrtyu ke bad zeth xur zethani ne uski zmin hddpne ke lie use bhut preshan kiya."
+  },
+  {
+    "q": "zeth xur zethani bhktin ki kya ciz hddpna cahte the?",
+    "options": [
+      "uski zmin xur zaydad",
+      "uske ghne",
+      "uske brtn",
+      "uske kpde"
+    ],
+    "answer": 0,
+    "why": "zeth xur zethani uski kheti ki zmin hddpna cahte the."
+  },
+  {
+    "q": "shhr xa kr bhktin ne kya kam shuru kiya?",
+    "options": [
+      "mhadewi wrma ke ghr sewika ke rup me kam krne lgi",
+      "dukan khol li",
+      "school me pdhane lgi",
+      "bazar me sabzi becne lgi"
+    ],
+    "answer": 0,
+    "why": "shhr xa kr bhktin lekhika mhadewi wrma ke ghr sewika ke rup me kam krne lgi."
+  },
+  {
+    "q": "bhktin ke swbhaw ki mukhy wisheshja kya thi?",
+    "options": [
+      "swabhimani, mehnti xur lekhika ke prti smrpit",
+      "alsi xur laparwah",
+      "gussail xur zhgddalu",
+      "lalci xur swarthi"
+    ],
+    "answer": 0,
+    "why": "bhktin bhut swabhimani, mehnti, imandar xur lekhika ke prti puri trvh smrpit thi."
+  },
+  {
+    "q": "snsmrn shbd ka kya xrth hai?",
+    "options": [
+      "yado pr xadharit lekh",
+      "klpna ki khani",
+      "kwita",
+      "natk"
+    ],
+    "answer": 0,
+    "why": "ziwon ki scchi yado pr xadharit lekh ko snsmrn khte hai."
+  },
+  {
+    "q": "swabhimani shbd ka kya xrth hai?",
+    "options": [
+      "aatmsmman rkhne wala",
+      "ghmndi",
+      "drpok",
+      "kmzor"
+    ],
+    "answer": 0,
+    "why": "xapne aatmsmman ki rksha krne wale wykti ko swabhimani khte hai."
+  },
+  {
+    "q": "is path se hme kya shiksha milti hai?",
+    "options": [
+      "kthin pristhitiyo me bhi swabhiman n khona xur krtwy nibhana cahie",
+      "musibt me har man leni cahie",
+      "dusro ka hk chin lena cahie",
+      "apne malik ko dhokha dena cahie"
+    ],
+    "answer": 0,
+    "why": "bhktin ka snghrshmay ziwon hme swabhiman xur smrpn ki prerna deta hai."
+  }
+]
