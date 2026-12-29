@@ -1,0 +1,112 @@
+[
+  {
+    "q": "zo ziw xapna bhozn khud bnate hai unhe kya khte hai?",
+    "options": [
+      "swposhi",
+      "prziwi",
+      "mritziwi",
+      "mansahari"
+    ],
+    "answer": 0,
+    "why": "hre paudhe xapna bhozn khud bnate hai, islie unhe swposhi khte hai."
+  },
+  {
+    "q": "hre paudho ki pttiyo me paye zane wale hre wrnk ko kya khte hai?",
+    "options": [
+      "klorofil",
+      "glukoz",
+      "starch",
+      "xoksizn"
+    ],
+    "answer": 0,
+    "why": "pttiyo me klorofil namk hra wrnk hota hai zo sury ki urza ko pkddta hai."
+  },
+  {
+    "q": "prkash snshleshn ke lie paudhe hwa se kaun si gais lete hai?",
+    "options": [
+      "karbn dai xoksaid",
+      "xoksizn",
+      "naitrozn",
+      "haidrozn"
+    ],
+    "answer": 0,
+    "why": "paudhe pttiyo ke randhro se hwa ki karbn dai xoksaid gais lete hai."
+  },
+  {
+    "q": "prkash snshleshn ki prikriya me paudhe kaun si gais bahr chodte hai?",
+    "options": [
+      "xoksizn",
+      "karbn dai xoksaid",
+      "mithen",
+      "hilium"
+    ],
+    "answer": 0,
+    "why": "bhozn bnane ke sath paudhe shuddh xoksizn gais bahr chodte hai."
+  },
+  {
+    "q": "paudhe ke kis bhag ko paudhe ki rsoi ghr kha zata hai?",
+    "options": [
+      "pttiyo ko",
+      "zddo ko",
+      "tne ko",
+      "phulo ko"
+    ],
+    "answer": 0,
+    "why": "pttiyo me hi klorofil hota hai xur wha paudhe ka bhozn bnta hai."
+  },
+  {
+    "q": "paudhe mitti se zl xur khniz kis bhag se sokhte hai?",
+    "options": [
+      "zddo se",
+      "pttiyo se",
+      "phlo se",
+      "bizo se"
+    ],
+    "answer": 0,
+    "why": "paudhe zddo ki mdd se mitti se zl xur khniz lete hai."
+  },
+  {
+    "q": "xmrbel kis prkar ka paudha hai?",
+    "options": [
+      "prziwi paudha",
+      "swposhi paudha",
+      "kitbhkshi paudha",
+      "zliy paudha"
+    ],
+    "answer": 0,
+    "why": "xmrbel me klorofil nhi hota, wh dusre paudho se bhozn leta hai islie prziwi hai."
+  },
+  {
+    "q": "prkash snshleshn ke lie kis ki urza xawshyk hoti hai?",
+    "options": [
+      "sury ke prkash ki",
+      "cand ki roshni ki",
+      "hawa ki",
+      "bijli ki"
+    ],
+    "answer": 0,
+    "why": "sury ke prkash ki upsthiti me hi hre paudhe bhozn bna skte hai."
+  },
+  {
+    "q": "prkash snshleshn me paudhe kaun sa bhozn bnate hai?",
+    "options": [
+      "glukoz",
+      "nmk",
+      "tel",
+      "dudh"
+    ],
+    "answer": 0,
+    "why": "paudhe zl xur karbn dai xoksaid ko milakr glukoz ruppi bhozn bnate hai."
+  },
+  {
+    "q": "klorofil shbd ka kya xrth hai?",
+    "options": [
+      "pttiyo me paya zane wala hra wrnk",
+      "zdd ka ek bhag",
+      "ek khniz",
+      "ek gais"
+    ],
+    "answer": 0,
+    "why": "pttiyo ko hra rng dene wale wrnk ko klorofil khte hai."
+  }
+]
