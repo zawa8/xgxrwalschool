@@ -1,0 +1,112 @@
+[
+  {
+    "q": "zin bhautik rashiyo me kevl priman hota hai xur disha nhi, unhe kya khte hai?",
+    "options": [
+      "xdish rashiya",
+      "sdish rashiya",
+      "mul rashiya",
+      "purk rashiya"
+    ],
+    "answer": 0,
+    "why": "xdish rashiyo ko wykt krne ke lie kevl priman ki xawshykta hoti hai."
+  },
+  {
+    "q": "zin bhautik rashiyo me priman xur disha dono hote hai, unhe kya khte hai?",
+    "options": [
+      "sdish rashiya",
+      "xdish rashiya",
+      "sthir rashiya",
+      "shuny rashiya"
+    ],
+    "answer": 0,
+    "why": "sdish rashiyo me priman ke sath disha bhi hoti hai xur wey sdish yog ke niymo ka paln krti hai."
+  },
+  {
+    "q": "inme se kaun si ek sdish rashi hai?",
+    "options": [
+      "bl",
+      "duri",
+      "drwyman",
+      "smy"
+    ],
+    "answer": 0,
+    "why": "bl me priman xur disha dono hote hai, islie yh sdish rashi hai."
+  },
+  {
+    "q": "inme se kaun si ek xdish rashi hai?",
+    "options": [
+      "kary xur urza",
+      "wisthapn",
+      "weg",
+      "twrn"
+    ],
+    "answer": 0,
+    "why": "kary xur urza me kevl priman hota hai, islie ye xdish rashiya hai."
+  },
+  {
+    "q": "zis sdish ka priman ek (1) hota hai use kya khte hai?",
+    "options": [
+      "ekank sdish",
+      "shuny sdish",
+      "xdish rashi",
+      "sthir sdish"
+    ],
+    "answer": 0,
+    "why": "ek (1) priman wale sdish ko ekank sdish khte hai."
+  },
+  {
+    "q": "do sdisho ko zodne ke lie kis niym ka upyog kiya zata hai?",
+    "options": [
+      "tribhuz niym ya smantr caturbhuz niym",
+      "om ka niym",
+      "parawrtn ka niym",
+      "drwyman snrkshn niym"
+    ],
+    "answer": 0,
+    "why": "do sdisho ke yog ke lie tribhuz niym ya smantr caturbhuz niym ka upyog hota hai."
+  },
+  {
+    "q": "widhyut dhara me disha hone pr bhi use xdish rashi kyo mana zata hai?",
+    "options": [
+      "kyoki yh sdish yog ke tribhuz niym ka paln nhi krti",
+      "kyoki iska matrk empiyr hai",
+      "kyoki isme priman nhi hota",
+      "kyoki yh shuny hoti hai"
+    ],
+    "answer": 0,
+    "why": "widhyut dhara sadharn bizgnit ke yog se zudti hai, islie yh xdish rashi hai."
+  },
+  {
+    "q": "smweg (p = m x v) kis prkar ki rashi hai?",
+    "options": [
+      "sdish rashi",
+      "xdish rashi",
+      "mul rashi",
+      "sthirank"
+    ],
+    "answer": 0,
+    "why": "smweg drwyman xur weg ka gunnfl hai xur iski disha weg ki disha me hoti hai."
+  },
+  {
+    "q": "xdish rashiyo ko kis widhi se zoda ya ghtaya zata hai?",
+    "options": [
+      "sadharn bizgnit ke niymo se",
+      "tribhuz niym se",
+      "smantr caturbhuz niym se",
+      "sdish gunn se"
+    ],
+    "answer": 0,
+    "why": "xdish rashiyo me disha nhi hoti, islie inhe sadharn bizgnit se zoda zata hai."
+  },
+  {
+    "q": "ekank sdish ka mukhy upyog kya hota hai?",
+    "options": [
+      "kisi sdish ki disha btana",
+      "drwyman mapna",
+      "tapman mapna",
+      "smy mapna"
+    ],
+    "answer": 0,
+    "why": "ekank sdish ka priman 1 hota hai xur yh kevl disha wykt krne ke kam aata hai."
+  }
+]
