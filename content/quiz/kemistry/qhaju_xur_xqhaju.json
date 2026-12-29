@@ -1,0 +1,112 @@
+[
+  {
+    "q": "dhajuo ko pit kr ptli cadr bnane ke gun ko kya khte hai?",
+    "options": [
+      "xaghatwrdhnyta",
+      "tnyta",
+      "bhngurta",
+      "calkta"
+    ],
+    "answer": 0,
+    "why": "dhajuo ko hthode se pit kr ptli cadre bnai za skti hai, ise xaghatwrdhnyta khte hai."
+  },
+  {
+    "q": "dhajuo ko khic kr lmbe tar bnane ke gun ko kya khte hai?",
+    "options": [
+      "tnyta",
+      "xaghatwrdhnyta",
+      "kucalkta",
+      "washpn"
+    ],
+    "answer": 0,
+    "why": "dhajuo ko khic kr ptla xur lmba tar bnane ke gun ko tnyta khte hai."
+  },
+  {
+    "q": "kaun si dhaju kmre ke tapman pr drw xwstha me pai zati hai?",
+    "options": [
+      "para (mrkri)",
+      "loha",
+      "tanba",
+      "sona"
+    ],
+    "answer": 0,
+    "why": "para (mrkri) ek xisi dhaju hai zo kmre ke tapman pr drw xwstha me rvhti hai."
+  },
+  {
+    "q": "kaun si xdhaju widhyut ki sucalk hoti hai?",
+    "options": [
+      "grefait",
+      "slfr",
+      "xoksizn",
+      "naitrozn"
+    ],
+    "answer": 0,
+    "why": "grefait (karbn ka xprup) ek xisi xdhaju hai zo widhyut ki sucalk hoti hai."
+  },
+  {
+    "q": "cot marne pr tukddo me tut zane wale gun ko kya khte hai?",
+    "options": [
+      "bhngurta",
+      "tnyta",
+      "xaghatwrdhnyta",
+      "cmk"
+    ],
+    "answer": 0,
+    "why": "xdhajue bhngur hoti hai xur hthoda marne pr tukddo me tut zati hai."
+  },
+  {
+    "q": "bijli ke tar bnane ke lie kis ka upyog kiya zata hai?",
+    "options": [
+      "tanba xur xelyuminiym",
+      "slfr xur karbn",
+      "lkddi xur plastik",
+      "koyla"
+    ],
+    "answer": 0,
+    "why": "tanba xur xelyuminiym widhyut ke xcchhe sucalk xur tny dhajue hoti hai."
+  },
+  {
+    "q": "inme se kaun si ek xdhaju hai?",
+    "options": [
+      "slfr xur xoksizn",
+      "loha",
+      "candi",
+      "sona"
+    ],
+    "answer": 0,
+    "why": "slfr, karbn, xoksizn xur naitrozn xdhajue hai."
+  },
+  {
+    "q": "dhajue ushma xur widhyut ki kaisi hoti hai?",
+    "options": [
+      "sucalk",
+      "kucalk",
+      "udasin",
+      "bhngur"
+    ],
+    "answer": 0,
+    "why": "dhajue ushma xur widhyut ko xapne me se xasani se guzrne deti hai."
+  },
+  {
+    "q": "koyla ya slfr ko hthode se pitne pr kya hota hai?",
+    "options": [
+      "wh tukddo me tut kr bikhr zata hai",
+      "ptli cadr bn zati hai",
+      "lmba tar bn zata hai",
+      "cmkne lgta hai"
+    ],
+    "answer": 0,
+    "why": "bhngurta ke karn xdhajue pitne pr tut zati hai."
+  },
+  {
+    "q": "sbse xdhik tny dhaju kaun si mani zati hai?",
+    "options": [
+      "sona",
+      "loha",
+      "para",
+      "slfr"
+    ],
+    "answer": 0,
+    "why": "sona sbse xdhik tny dhaju hai zisse bhut hi ptla tar khica za skta hai."
+  }
+]
