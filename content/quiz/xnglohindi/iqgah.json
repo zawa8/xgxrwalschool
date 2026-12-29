@@ -1,0 +1,112 @@
+[
+  {
+    "q": "rmzan ke kitne rozo ke bad id xai hai?",
+    "options": [
+      "tis",
+      "bis",
+      "pndrh",
+      "ds"
+    ],
+    "answer": 0,
+    "why": "rmzan ke pure tis rozo ke bad id ka tyohar xaya hai."
+  },
+  {
+    "q": "hamid kis ke sath rvhta tha?",
+    "options": [
+      "xpni budhi dadi xmina ke sath",
+      "xpne mama ke sath",
+      "xpne dost ke sath",
+      "xkele"
+    ],
+    "answer": 0,
+    "why": "hamid xpni budhi dadi xmina ke sath rvhta tha."
+  },
+  {
+    "q": "hamid ke pas mele me khrc krne ke lie kitne paise the?",
+    "options": [
+      "tin paise",
+      "pndrh paise",
+      "bis paise",
+      "ek rupya"
+    ],
+    "answer": 0,
+    "why": "gaw ke dusre bcco ke pas pndrh bis paise the, lekin hamid ke pas sirf tin paise the."
+  },
+  {
+    "q": "hamid ne mele me mithai xur khilaune kyo nhi khride?",
+    "options": [
+      "uske pas paise km the xur usne xpni icchao pr kabu rkha",
+      "use mithai psnd nhi thi",
+      "dukan bnd thi",
+      "uske paise kho gye the"
+    ],
+    "answer": 0,
+    "why": "paise km hone ke karn hamid ne khilaono ke lalch pr kabu rkha."
+  },
+  {
+    "q": "xnt me hamid kis dukan pr ruka?",
+    "options": [
+      "lohe ki dukan pr",
+      "mithai ki dukan pr",
+      "kpdo ki dukan pr",
+      "kitabo ki dukan pr"
+    ],
+    "answer": 0,
+    "why": "xnt me hamid lohe ki dukan pr ruka zha cimte rkhe hue the."
+  },
+  {
+    "q": "hamid ko cimta dekhkr kiska khyal xaya?",
+    "options": [
+      "dadi xmina ke hath zlne ka",
+      "khelne ka",
+      "mitro ko dikhane ka",
+      "bechne ka"
+    ],
+    "answer": 0,
+    "why": "hamid ko khyal xaya ki roti pkate smy dadi ki uglia twe se zl zati hai."
+  },
+  {
+    "q": "hamid ne tin paise me kya khrida?",
+    "options": [
+      "ek lohe ka cimta",
+      "mitti ka sipahi",
+      "gulaab zamun",
+      "bansi"
+    ],
+    "answer": 0,
+    "why": "hamid ne tin paise me dadi ke lie ek lohe ka cimta khrida."
+  },
+  {
+    "q": "ghr phucne pr dadi xmina phle cimta dekhkr kya hui?",
+    "options": [
+      "gussa ho gyi",
+      "nancne lgi",
+      "so gyi",
+      "bazar cli gyi"
+    ],
+    "answer": 0,
+    "why": "dadi ne soca ki hamid ne dophr jk kuch khaya piya nhi xur cimta le xaya, islie we phle gussa hui."
+  },
+  {
+    "q": "dadi ka gussa sneh me kaise bdl gya?",
+    "options": [
+      "zb hamid ne btaya ki tumhari uglia twe se zl zati thi islie cimta laya hu",
+      "hamid ke rone pr",
+      "pddosiyo ke khne pr",
+      "mithai khane pr"
+    ],
+    "answer": 0,
+    "why": "hamid ka tyag xur prem dekhkr dadi bhawuk ho gyi xur unka gussa sneh me bdl gya."
+  },
+  {
+    "q": "sneh shbd ka kya xrth hai?",
+    "options": [
+      "prem ya mmta",
+      "krodh",
+      "dr",
+      "lalch"
+    ],
+    "answer": 0,
+    "why": "sneh ka xrth prem ya mmta hota hai."
+  }
+]
