@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bazar drshn path ke lekhk kaun hai?",
+    "options": [
+      "zainendr kumar",
+      "hrishnkr prsai",
+      "premcnd",
+      "mhadewi wrma"
+    ],
+    "answer": 0,
+    "why": "is wicarprdhn nibndh ke lekhk prasiddh sahitykar zainendr kumar hai."
+  },
+  {
+    "q": "lekhk ke phle mitr mamuli ciz lene bazar gye to waps kya lekr xaye?",
+    "options": [
+      "bhut sare bndl",
+      "khali hath",
+      "kevl ek kitab",
+      "kevl ek fl"
+    ],
+    "answer": 0,
+    "why": "bazar ki ckacaundh me aakr we bhut sara faltu saman lekr loute."
+  },
+  {
+    "q": "lekhk ke phle mitr ne faltu khridari ka dosh kis pr diya?",
+    "options": [
+      "xapni ptni pr",
+      "dukanqar pr",
+      "lekhk pr",
+      "pddosiyo pr"
+    ],
+    "answer": 0,
+    "why": "unhone faltu khridari ka dosh xapni ptni pr mdh diya."
+  },
+  {
+    "q": "lekhk ke dusre mitr bazar se khali hath kyo loute?",
+    "options": [
+      "wey ty nhi kr paye ki kya khride xur kya chode",
+      "unke pas paise nhi the",
+      "bazar bnd tha",
+      "barish ho gyi thi"
+    ],
+    "answer": 0,
+    "why": "bazar me sb kuch lene ke mn ke karn we kuch bhi nhi khrid paye xur khali hath loute."
+  },
+  {
+    "q": "bazar ka zadu kb clta hai?",
+    "options": [
+      "zb zeb bhri ho xur mn khali ho",
+      "zb zeb khali ho",
+      "zb bazar bnd ho",
+      "zb mn bhra ho"
+    ],
+    "answer": 0,
+    "why": "lekhk khte hai ki zb mn khali ho xur zeb bhri ho, tbhi bazar ka zadu xsr krta hai."
+  },
+  {
+    "q": "bhgt zi bazar se kya saman lekr lout xate the?",
+    "options": [
+      "kevl xapni zrurt ka zira xur nmk",
+      "mhngi mithaiya",
+      "sone ke ghne",
+      "bhut sare kpde"
+    ],
+    "answer": 0,
+    "why": "bhgt zi ka mn sntoshi tha, islie we sirf zrurt ka zira xur nmk lekr lout xate the."
+  },
+  {
+    "q": "bhgt zi pr bazar ka zadu kyo nhi clta tha?",
+    "options": [
+      "kyoki unka mn sntoshi xur bhra hua tha",
+      "kyoki we bazar nhi zate the",
+      "kyoki unhe dikhai nhi deta tha",
+      "kyoki we grib the"
+    ],
+    "answer": 0,
+    "why": "mn me sntosh hone ke karn bazar ki ckacaundh unhe bhtka nhi pati thi."
+  },
+  {
+    "q": "sntoshi shbd ka kya xrth hai?",
+    "options": [
+      "sntosh rkhne wala",
+      "lalci wykti",
+      "gussail wykti",
+      "alsi wykti"
+    ],
+    "answer": 0,
+    "why": "zo wykti xapne pas mojud cizo me khush xur sntusht rvhta hai use sntoshi khte hai."
+  },
+  {
+    "q": "bazar ki sarthkta kis me hai?",
+    "options": [
+      "mnushy ki xawshyktao ko pura krne me",
+      "ckacaundh bddhane me",
+      "dikhawa krne me",
+      "paisa brbad krne me"
+    ],
+    "answer": 0,
+    "why": "bazar ki xsli sarthkta logo ki zrurto ko pura krne me hai."
+  },
+  {
+    "q": "is path se hme kya shiksha milti hai?",
+    "options": [
+      "dikhawe se bcc kr sntosh rkhna xur zrurt ke xnusar hi khrc krna cahie",
+      "hmesha faltu khridari krni cahie",
+      "bazar se sb kuch khrid lena cahie",
+      "mn ko khali rkhna cahie"
+    ],
+    "answer": 0,
+    "why": "yh path hme sntosh, sngym xur wiwekpurn khridari ki sikh deta hai."
+  }
+]
