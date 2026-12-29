@@ -1,0 +1,53 @@
+kary urza xur shkji
+
+bhautiki me zb kisi wstu pr bl lga kr use bl ki qisha me wisjhapit kiya zaja h, jo kvhje h ki kary hua h (w = f x d cos theta). kary ek xdish rashi h xur iska s.i. majrk zul (j) hoja h.
+
+kisi wstu me kary krne ki kshmja ko urza kvhje h. urza ka s.i. majrk bhi zul (j) hoja h. yanjrik urza qo prkar ki hoji h :
+1) gjiz urza (ke = 1/2 m v^2) : gji ke karn wstu me nihij urza.
+2) sjhijiz urza (pe = m g h) : sjhiji ya xakar ke karn wstu me sncijr urza.
+
+urza snrkshn ke niym ke xnusar urza ko n jo ujpnn kiya za skja h xur n hi nasht kiya za skja h, kevl iska ek rup se qusre rup me rupanjrn kiya za skja h.
+
+kary krne ki qr ko shkji kvhje h (p = w / t). shkji ka s.i. majrk wat (w) hoja h, xur 1 xshw shkji (hp) = 746 wat hoja h.
+
+shbqarjh
+
+kary : bl xur wisjhapn ka xdish gunnfl
+urza : kary krne ki kshmja
+shkji : kary krne ki qr
+rupanjrn : ek rup se qusre rup me bdlna
+
+rikj sjhan bhriye (svayja shbq : wat, zul, 746, gjiz)
+
+1) kary xur urza ka s.i. majrk ____ hoja h.
+ans) zul
+
+2) gji ke karn wstu me nihij urza ko ____ urza kvhje h.
+ans) gjiz
+
+3) shkji ka s.i. majrk ____ hoja h.
+ans) wat
+
+4) 1 xshw shkji (hp) brabr ____ wat hoja h.
+ans) 746
+
+svi milan kizie
+
+1) kary -> w = f d cos theta
+2) gjiz urza -> 1/2 m v^2
+3) sjhijiz urza -> m g h
+4) shkji -> p = w / t
+
+kuestion xur ans
+
+kuestion 1) kary kise kvhje h? yqh shuny kb hoja h?
+ans) kisi wstu pr bl lgane se bl ki qisha me hue wisjhapn ke gunnfl ko kary kvhje h. yqi wisjhapn shuny ho ya bl xur wisjhapn 90 digri pr ho, jo kary shuny hoja h.
+
+kuestion 2) gjiz urza xur sjhijiz urza me kya xnjr h?
+ans) wstu ki gji ke karn ujpnn urza ko gjiz urza (1/2 m v^2) kvhje h, zbki wstu ki sjhiji ya xakar ke karn sncijr urza ko sjhijiz urza (m g h) kvhje h.
+
+kuestion 3) urza snrkshn ka niym likhie.
+ans) urza ko n jo ujpnn kiya za skja h xur n hi nasht kiya za skja h, ise kevl ek rup se qusre rup me bdla za skja h.
+
+kuestion 4) shkji kise kvhje h? iska sujr xur majrk likhie.
+ans) kary krne ki qr ko shkji kvhje h (p = w / t). iska s.i. majrk wat (w) hoja h.
