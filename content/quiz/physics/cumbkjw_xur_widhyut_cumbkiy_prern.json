@@ -1,0 +1,112 @@
+[
+  {
+    "q": "cumbkiy kshetr ki tiwrta ka s.i. matrk kya hota hai?",
+    "options": [
+      "tesla",
+      "webr",
+      "wolt",
+      "om"
+    ],
+    "answer": 0,
+    "why": "cumbkiy kshetr ki tiwrta ka s.i. matrk tesla (t) hota hai."
+  },
+  {
+    "q": "kisi sth se lmbwt guzrne wali cumbkiy bl rekhao ki kul snkhya ko kya khte hai?",
+    "options": [
+      "cumbkiy flks",
+      "widhyut dhara",
+      "prtirodh",
+      "wibhwantr"
+    ],
+    "answer": 0,
+    "why": "sth se lmbwt guzrne wali cumbkiy bl rekhao ki kul snkhya cumbkiy flks khlati hai."
+  },
+  {
+    "q": "cumbkiy flks ka s.i. matrk kya hota hai?",
+    "options": [
+      "webr",
+      "tesla",
+      "empiyr",
+      "zul"
+    ],
+    "answer": 0,
+    "why": "cumbkiy flks (phi = b a cos theta) ka s.i. matrk webr (wb) hota hai."
+  },
+  {
+    "q": "widhyut cumbkiy prern ki khoz kis waigyanik ne ki thi?",
+    "options": [
+      "maikl fairade",
+      "xizk nyutn",
+      "zorz om",
+      "kulam"
+    ],
+    "answer": 0,
+    "why": "maikl fairade ne widhyut cumbkiy prern ki khoz ki thi."
+  },
+  {
+    "q": "zb kisi kundli se bddh cumbkiy flks me priwrtn hota hai to kundli me kya utpnn hota hai?",
+    "options": [
+      "prerit widhyut wahk bl xur prerit dhara",
+      "kevl tapman",
+      "kevl drwyman",
+      "kuch nhi"
+    ],
+    "answer": 0,
+    "why": "cumbkiy flks me priwrtn hone se kundli me prerit dhara utpnn ho zati hai."
+  },
+  {
+    "q": "lenz ka niym kis snrkshn ke siddhant pr xadharit hai?",
+    "options": [
+      "urza snrkshn",
+      "drwyman snrkshn",
+      "xawesh snrkshn",
+      "smweg snrkshn"
+    ],
+    "answer": 0,
+    "why": "lenz ka niym urza snrkshn ke niym ke xnurup kary krta hai."
+  },
+  {
+    "q": "lenz ke niym ke xnusar prerit dhara ki disha kaisi hoti hai?",
+    "options": [
+      "us karn ka wirodh krti hai zisse wh khud utpnn hui hai",
+      "flks priwrtn ko bddhati hai",
+      "sdaiv ek hi disha me rvhti hai",
+      "shuny hoti hai"
+    ],
+    "answer": 0,
+    "why": "prerit dhara sdaiv xapni utptti ke karn ka wirodh krti hai."
+  },
+  {
+    "q": "widhyut znitr (znretr) kis siddhant pr kary krta hai?",
+    "options": [
+      "widhyut cumbkiy prern",
+      "parawrtn",
+      "xpwrtn",
+      "udasini krn"
+    ],
+    "answer": 0,
+    "why": "widhyut znretr widhyut cumbkiy prern ke siddhant pr yantrik urza ko widhyut urza me bdlta hai."
+  },
+  {
+    "q": "calk tar me widhyut dhara prwahit krne pr caaro xor cumbkiy kshetr utpnn hone ki khoz kisne ki?",
+    "options": [
+      "xorsted ne",
+      "nyutn ne",
+      "fairade ne",
+      "kulam ne"
+    ],
+    "answer": 0,
+    "why": "waigyanik xorsted ne widhyut dhara ke cumbkiy prbhaw ki khoz ki thi."
+  },
+  {
+    "q": "widhyut znitr (znretr) kis urza ko kis urza me bdlta hai?",
+    "options": [
+      "yantrik urza ko widhyut urza me",
+      "widhyut urza ko yantrik urza me",
+      "rasaynik urza ko prkash urza me",
+      "ushma urza ko dhwni urza me"
+    ],
+    "answer": 0,
+    "why": "znretr ghumne ki yantrik urza ko widhyut urza me rupantrit krta hai."
+  }
+]
