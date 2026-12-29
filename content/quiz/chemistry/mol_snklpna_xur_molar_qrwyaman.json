@@ -1,0 +1,112 @@
+[
+  {
+    "q": "pdarth ki matra mapne ki s.i. ikai kya hoti hai?",
+    "options": [
+      "mol",
+      "gram",
+      "litr",
+      "mitr"
+    ],
+    "answer": 0,
+    "why": "rsayn wigyan me pdarth ki matra mapne ki s.i. ikai mol hoti hai."
+  },
+  {
+    "q": "ek mol pdarth me kno ki snkhya kitni hoti hai?",
+    "options": [
+      "6.022 x 10^23",
+      "6.022 x 10^20",
+      "3.14 x 10^23",
+      "1.6 x 10^19"
+    ],
+    "answer": 0,
+    "why": "ek mol me 6.022 x 10^23 kn (prmanu, xnu ya aayn) hote hai, zise xawogadro snkhya khte hai."
+  },
+  {
+    "q": "6.022 x 10^23 snkhya ko kis nam se zana zata hai?",
+    "options": [
+      "xawogadro snkhya",
+      "prmanu snkhya",
+      "drwyman snkhya",
+      "kwantm snkhya"
+    ],
+    "answer": 0,
+    "why": "itli ke waigyanik xawogadro ke smman me ise xawogadro snkhya khte hai."
+  },
+  {
+    "q": "kisi pdarth ke ek mol ke gram me wykt drwyman ko kya khte hai?",
+    "options": [
+      "molar drwyman",
+      "prmanu bhar",
+      "ghntw",
+      "xaytn"
+    ],
+    "answer": 0,
+    "why": "ek mol pdarth ke gram me drwyman ko molar drwyman (g/mol) khte hai."
+  },
+  {
+    "q": "zl (h2o) ka molar drwyman kitna hota hai?",
+    "options": [
+      "18 g/mol",
+      "16 g/mol",
+      "20 g/mol",
+      "44 g/mol"
+    ],
+    "answer": 0,
+    "why": "h2o me 2 haidrozn (2x1) + 1 xoksizn (16) = 18 g/mol hota hai."
+  },
+  {
+    "q": "karbn dai xoksaid (co2) ka molar drwyman kitna hota hai?",
+    "options": [
+      "44 g/mol",
+      "28 g/mol",
+      "32 g/mol",
+      "18 g/mol"
+    ],
+    "answer": 0,
+    "why": "co2 me 1 karbn (12) + 2 xoksizn (32) = 44 g/mol hota hai."
+  },
+  {
+    "q": "36 gram zl (h2o) me kitne mol honge?",
+    "options": [
+      "2 mol",
+      "1 mol",
+      "3 mol",
+      "4 mol"
+    ],
+    "answer": 0,
+    "why": "molo ki snkhya n = diya gya drwyman / molar drwyman = 36 / 18 = 2 mol."
+  },
+  {
+    "q": "xawogadro snkhya karbn ke kis smsthanik ke 12 gram me upsthit prmanuo ke brabr hoti hai?",
+    "options": [
+      "karbn-12",
+      "karbn-14",
+      "karbn-13",
+      "karbn-10"
+    ],
+    "answer": 0,
+    "why": "karbn-12 ke thik 12 gram me 6.022 x 10^23 prmanu hote hai."
+  },
+  {
+    "q": "molar drwyman ka matrk kya hota hai?",
+    "options": [
+      "gram prti mol (g/mol)",
+      "kilogram",
+      "mitr prti seknd",
+      "nyutn"
+    ],
+    "answer": 0,
+    "why": "molar drwyman ko gram prti mol (g/mol) me wykt kiya zata hai."
+  },
+  {
+    "q": "molo ki snkhya (n) gyat krne ka sutr kya hai?",
+    "options": [
+      "n = diya gya drwyman / molar drwyman",
+      "n = diya gya drwyman x molar drwyman",
+      "n = molar drwyman / diya gya drwyman",
+      "n = drwyman + xaytn"
+    ],
+    "answer": 0,
+    "why": "diya gya drwyman (w) ko molar drwyman (m) se bhag dene pr molo ki snkhya milti hai."
+  }
+]
