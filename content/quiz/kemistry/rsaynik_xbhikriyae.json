@@ -1,0 +1,112 @@
+[
+  {
+    "q": "rsaynik xbhikriya me bhag lene wale pdartho ko kya khte hai?",
+    "options": [
+      "xbhikark",
+      "utpad",
+      "mishrn",
+      "sucak"
+    ],
+    "answer": 0,
+    "why": "rsaynik xbhikriya me bhag lene wale pdartho ko xbhikark khte hai."
+  },
+  {
+    "q": "rsaynik xbhikriya ke flswrup bnne wale nye pdartho ko kya khte hai?",
+    "options": [
+      "utpad",
+      "xbhikark",
+      "dhaju",
+      "lwn"
+    ],
+    "answer": 0,
+    "why": "xbhikriya ke bad bnne wale nye guno wale pdartho ko utpad khte hai."
+  },
+  {
+    "q": "zb do ya xdhik xbhikark mil kr ek hi utpad bnate hai to use kya khte hai?",
+    "options": [
+      "snyozn xbhikriya",
+      "wiyozn xbhikriya",
+      "wisthapn xbhikriya",
+      "washpn"
+    ],
+    "answer": 0,
+    "why": "do ya xdhik xbhikarko ke zudd kr ek utpad bnane ko snyozn xbhikriya khte hai."
+  },
+  {
+    "q": "c + o2 -> co2 kis prkar ki rsaynik xbhikriya hai?",
+    "options": [
+      "snyozn xbhikriya",
+      "wiyozn xbhikriya",
+      "wisthapn xbhikriya",
+      "udasini krn"
+    ],
+    "answer": 0,
+    "why": "karbn xur xoksizn mil kr ek hi utpad co2 bna rhe hai, islie yh snyozn xbhikriya hai."
+  },
+  {
+    "q": "zb ek xbhikark tut kr do ya xdhik utpad bnata hai to use kya khte hai?",
+    "options": [
+      "wiyozn xbhikriya",
+      "snyozn xbhikriya",
+      "snghn",
+      "caln"
+    ],
+    "answer": 0,
+    "why": "ek xbhikark ke tut kr chote utpado me bntne ko wiyozn xbhikriya khte hai."
+  },
+  {
+    "q": "caco3 -> cao + co2 kis prkar ki xbhikriya ka udahrn hai?",
+    "options": [
+      "wiyozn xbhikriya",
+      "snyozn xbhikriya",
+      "wisthapn xbhikriya",
+      "ghrshn"
+    ],
+    "answer": 0,
+    "why": "kelsiym karboent (caco3) grm krne pr do utpado me tut zata hai, islie yh wiyozn hai."
+  },
+  {
+    "q": "zb xdhik kriyashil ttw km kriyashil ttw ko uske yaugik se htha deta hai to use kya khte hai?",
+    "options": [
+      "wisthapn xbhikriya",
+      "snyozn xbhikriya",
+      "wiyozn xbhikriya",
+      "washpn"
+    ],
+    "answer": 0,
+    "why": "xdhik kriyashil ttw dwara km kriyashil ttw ko hthane ki kriya wisthapn khlati hai."
+  },
+  {
+    "q": "rsaynik smikrn ko sntulit krna kis niym pr xadharit hai?",
+    "options": [
+      "drwyman snrkshn ke niym pr",
+      "gti ke niym pr",
+      "om ke niym pr",
+      "parawrtn ke niym pr"
+    ],
+    "answer": 0,
+    "why": "drwyman snrkshn ke niym ke xnusar xbhikark xur utpad ke prmanuo ki snkhya brabr honi cahie."
+  },
+  {
+    "q": "inme se kaun sa ek rsaynik priwrtn ka udahrn hai?",
+    "options": [
+      "lohe pr zng lgna",
+      "brf ka pighlna",
+      "pani ka ublna",
+      "kagz modd kr naw bnana"
+    ],
+    "answer": 0,
+    "why": "lohe pr zng lgne se nya pdarth bnta hai, islie yh rsaynik priwrtn hai."
+  },
+  {
+    "q": "utpad shbd ka kya xrth hai?",
+    "options": [
+      "xbhikriya ke bad bnne wale nye pdarth",
+      "xbhikriya me bhag lene wale pdarth",
+      "ek yntr",
+      "ek gais"
+    ],
+    "answer": 0,
+    "why": "rsaynik xbhikriya ke flswrup prapt nye pdartho ko utpad khte hai."
+  }
+]
