@@ -39,7 +39,7 @@ const fromFiles = (subj: string, chapterTitle: string): Chapter => ({
     .map((k) => ({ title: titles[k], lesson: lessons[k].replace(/^[^\n]*\n+/, ""), quiz: quizzes[k], links: links[k] })),
 });
 
-// xnglohindi: class-wise reader (paathmala) + chapter wyakrn (hindi grammar), class 1-10
+// xnglohindi: class-wise reader (paathmala) for class 1-12 + chapter wyakrn (hindi grammar) for class 1-10
 const GRAMMAR = ["sngya", "srwnam", "wisheshn", "karxk", "praywaci", "muhawre"];
 const READER_BY_CLASS: Record<number, string[]> = {
   1: ["pyasa_kxua", "kchua_xur_khrgosh"],
@@ -48,6 +48,12 @@ const READER_BY_CLASS: Record<number, string[]> = {
   4: ["bnqr_xur_lkddi_ka_khuta", "siyar_xur_dhol"],
   5: ["birbl_ki_khicddi", "kisan_xur_caar_alsi_bete"],
   6: ["iqgah", "har_ki_ziij"],
+  7: ["2_byelo_ki_kvani", "himaly_ki_betiya"],
+  8: ["laakh_ki_cuddiya", "bs_ki_yajra"],
+  9: ["kbiir_ki_sakhiya", "prem_ke_phte_zuje"],
+  10: ["nejazi_ka_csma", "balgobin_bhgj"],
+  11: ["nmk_ka_qroga", "miya_nsiruqqin"],
+  12: ["bhkjin", "bazar_qrshn"],
 };
 const hindi = (withGrammar: boolean, classNum?: number) => {
   const readerLessons = classNum ? READER_BY_CLASS[classNum] : undefined;
@@ -104,8 +110,10 @@ const middle = (n: number) => [
   hindi(true, n),
 ];
 // class 11-12
-const senior = () =>
-  ["xccountxncy", "economics", "chemistry", "physics", "biology", "mxths5", "gnit4", "python", "ai", "computer"].map((t) => subject(t));
+const senior = (n: number) => [
+  ...["xccountxncy", "economics", "chemistry", "physics", "biology", "mxths5", "gnit4", "python", "ai", "computer"].map((t) => subject(t)),
+  hindi(false, n),
+];
 
 const range = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
 
@@ -118,7 +126,7 @@ export const curriculum: SchoolClass[] = [
   { title: "class 3", subjects: [...little(true, [DAYS, MONTHS, VOWELS, WORDS, JOBS], 3), ...values()] },
   { title: "class 4", subjects: [...little(true, [DAYS, MONTHS, VOWELS, WORDS], 4), ...values()] },
   ...range(5, 10).map((n) => ({ title: `class ${n}`, subjects: [...middle(n), ...(n <= 8 ? values() : [])] })),
-  ...range(11, 12).map((n) => ({ title: `class ${n}`, subjects: senior() })),
+  ...range(11, 12).map((n) => ({ title: `class ${n}`, subjects: senior(n) })),
   // subjects of these are not decided yet
   ...["commerce", "it", "zudicial", "pharmesi", "nursing", "medisin", "bsc-mlt"].map((title) => ({ title, subjects: [] as Subject[] })),
 ];
