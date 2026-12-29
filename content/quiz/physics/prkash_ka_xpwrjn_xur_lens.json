@@ -1,0 +1,112 @@
+[
+  {
+    "q": "ek pardrshi madhym se dusre pardrshi madhym me zane pr prkash ke muddne ko kya khte hai?",
+    "options": [
+      "prkash ka xpwrtn",
+      "prkash ka parawrtn",
+      "prkash ka wikshepn",
+      "prkash ka caln"
+    ],
+    "answer": 0,
+    "why": "madhym bdlne pr prkash ki kirn ke disha bdlne ki ghtna ko xpwrtn khte hai."
+  },
+  {
+    "q": "zb prkash wirl madhym se sghn madhym me zata hai to wh kis xor zhukta hai?",
+    "options": [
+      "xbhilmb ki xor",
+      "xbhilmb se dur",
+      "sidha nikl zata hai",
+      "waps lout xata hai"
+    ],
+    "answer": 0,
+    "why": "hwa se kanc ya pani me prwesh krne pr prkash kirn xbhilmb ki xor zhuk zati hai."
+  },
+  {
+    "q": "kaun sa lens bic se mota xur kinaro se ptla hota hai?",
+    "options": [
+      "utttl lens",
+      "xwtl lens",
+      "smtl drpn",
+      "belnakar lens"
+    ],
+    "answer": 0,
+    "why": "utttl lens bic se ubhra (mota) xur kinaro se ptla hota hai."
+  },
+  {
+    "q": "utttl lens ko kis dusre nam se bhi zana zata hai?",
+    "options": [
+      "xbhisari lens",
+      "xpsari lens",
+      "smtl lens",
+      "goliy drpn"
+    ],
+    "answer": 0,
+    "why": "utttl lens prkash kirno ko ek bindu pr ikttha krta hai, islie ise xbhisari lens khte hai."
+  },
+  {
+    "q": "xwtl lens prkash ki kirno ke sath kya krta hai?",
+    "options": [
+      "kirno ko failata hai",
+      "kirno ko ek bindu pr milata hai",
+      "kirno ko rok leta hai",
+      "kirno ka rng bdlta hai"
+    ],
+    "answer": 0,
+    "why": "xwtl lens kirno ko failata hai, islie ise xpsari lens bhi khte hai."
+  },
+  {
+    "q": "lens ki kshmta ka s.i. matrk kya hota hai?",
+    "options": [
+      "daioptr",
+      "mitr",
+      "wolt",
+      "om"
+    ],
+    "answer": 0,
+    "why": "lens ki kshmta (p = 1 / f) ka s.i. matrk daioptr (d) hota hai."
+  },
+  {
+    "q": "pani se bhri balti ka tla upar utha hua kyo dikhai deta hai?",
+    "options": [
+      "prkash ke xpwrtn ke karn",
+      "prkash ke parawrtn ke karn",
+      "ghrshn ke karn",
+      "dab ke karn"
+    ],
+    "answer": 0,
+    "why": "pani se hwa me aate smy kirno ke xpwrtn ke karn balti ka tla upar utha dikhta hai."
+  },
+  {
+    "q": "kaun sa lens bic se ptla xur kinaro se mota hota hai?",
+    "options": [
+      "xwtl lens",
+      "utttl lens",
+      "utttl drpn",
+      "kanc ki silli"
+    ],
+    "answer": 0,
+    "why": "xwtl lens bic se dsa (ptla) xur kinaro se mota hota hai."
+  },
+  {
+    "q": "sghn madhym se wirl madhym me zane pr prkash kirn kis xor muddti hai?",
+    "options": [
+      "xbhilmb se dur",
+      "xbhilmb ki xor",
+      "ruk zati hai",
+      "gol ghumti hai"
+    ],
+    "answer": 0,
+    "why": "pani ya kanc se hwa me zane pr prkash kirn xbhilmb se dur hth zati hai."
+  },
+  {
+    "q": "parqrshi shbd ka kya xrth hai?",
+    "options": [
+      "ziske xar par dekha za ske",
+      "ziske xar par n dekha za ske",
+      "zo cmkdar ho",
+      "zo kala ho"
+    ],
+    "answer": 0,
+    "why": "saf kanc, hwa xur pani parqrshi madhym hote hai."
+  }
+]
