@@ -55,6 +55,12 @@ const READER_BY_CLASS: Record<number, string[]> = {
   11: ["nmk_ka_qroga", "miya_nsiruqqin"],
   12: ["bhkjin", "bazar_qrshn"],
 };
+const SCIENCE_BY_CLASS: Record<number, string[]> = {
+  5: ["paudho_me_poshn", "bhozn_ke_ghtk"],
+  6: ["pqarjh_ka_prthkkrn", "hmare_caro_xor_ke_priwrjn"],
+  7: ["xmxl_kshrk_xur_lwn", "ushma_xur_japman"],
+  8: ["bl_xur_qab", "prkash_xur_parawrjn"],
+};
 const hindi = (withGrammar: boolean, classNum?: number) => {
   const readerLessons = classNum ? READER_BY_CLASS[classNum] : undefined;
   const chapters: Chapter[] = [];
@@ -105,7 +111,7 @@ const middle = (n: number) => [
         subject("kemistry", n === 9 ? [chapter("kemistry", "xnion kxtion", ["xnion kxtion chart"])] : []),
         subject("biology"),
       ]
-    : [subject("science")]),
+      : [subject("science", SCIENCE_BY_CLASS[n]?.length ? [chapter("science", "wigyan", SCIENCE_BY_CLASS[n])] : [])]),
   subject("social-science"),
   hindi(true, n),
 ];
