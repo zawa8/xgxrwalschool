@@ -1,0 +1,112 @@
+[
+  {
+    "q": "baba bharti ke ghode ka nam kya tha?",
+    "options": [
+      "sultan",
+      "cetak",
+      "badl",
+      "pwn"
+    ],
+    "answer": 0,
+    "why": "baba bharti ke sundr xur blwan ghode ka nam sultan tha."
+  },
+  {
+    "q": "us ilake ke prsiddh daku ka nam kya tha?",
+    "options": [
+      "khddgsingh",
+      "gbbarsingh",
+      "mansingh",
+      "shersingh"
+    ],
+    "answer": 0,
+    "why": "ilake ka prsiddh daku khddgsingh bhi sultan ko pana cahta tha."
+  },
+  {
+    "q": "raste me daku ne kis ka rup dharn kiya tha?",
+    "options": [
+      "ek xpahiz wykti ka",
+      "ek sadhu ka",
+      "ek wyapari ka",
+      "ek sipahi ka"
+    ],
+    "answer": 0,
+    "why": "khddgsingh ne ek xpahiz wykti ka bhes bnakr pedd ke nice baithne ka natk kiya."
+  },
+  {
+    "q": "baba bharti ne xpahiz ki mdd kaise ki?",
+    "options": [
+      "use ghode pr baithaya xur khud lgam pkdd kr clne lge",
+      "use paise die",
+      "use bhozn diya",
+      "use ghr bhez diya"
+    ],
+    "answer": 0,
+    "why": "dya aane pr baba bharti ne xpahiz ko ghode pr baithaya xur khud paidl clne lge."
+  },
+  {
+    "q": "khddgsingh ne ghoda kaise hthiya liya?",
+    "options": [
+      "xcanak zhtka mar kr lgam chin li xur ghoda daudane lga",
+      "baba bharti ko bandh kr",
+      "ghoda khrid kr",
+      "rat ko chori krke"
+    ],
+    "answer": 0,
+    "why": "xpahiz bne khddgsingh ne zhtka mar kr lgam chin li xur sultan ko bhaga le gya."
+  },
+  {
+    "q": "baba bharti ne khddgsingh ko xawaz lga kr kya winti ki?",
+    "options": [
+      "is ghtna ka zikr kisi ke samne mt krna",
+      "mera ghoda waps kr do",
+      "muje bhi sath le clo",
+      "gaw chodd kr cle zao"
+    ],
+    "answer": 0,
+    "why": "baba ne kha ki is ghtna ka zikr kisi se mt krna wrna log kisi xpahiz pr wishwas krna chodd denge."
+  },
+  {
+    "q": "baba bharti ke shbdo ka khddgsingh pr kya xsr hua?",
+    "options": [
+      "uska hrdy bdl gya xur uski akho me asu xa gye",
+      "wh hnsne lga",
+      "wh gussa ho gya",
+      "wh so gya"
+    ],
+    "answer": 0,
+    "why": "baba bharti ki mhan soc xur dya bhawna sunkr khddgsingh ka hrdy priwrtn ho gya."
+  },
+  {
+    "q": "rat ke xndhere me khddgsingh ne sultan ko kha bandh diya?",
+    "options": [
+      "baba bharti ke xstbl me",
+      "zngl ke ek pedd se",
+      "ndi ke kinare",
+      "bazar me"
+    ],
+    "answer": 0,
+    "why": "rat ke xndhere me khddgsingh cupcap sultan ko baba bharti ke xstbl me bandh kr cl diya."
+  },
+  {
+    "q": "xstbl shbd ka kya xrth hai?",
+    "options": [
+      "ghode bandhne ka sthan",
+      "gay bandhne ka sthan",
+      "anaz rkhne ka ghr",
+      "bcco ka school"
+    ],
+    "answer": 0,
+    "why": "ghodo ke rvhne xur bandhne ke sthan ko xstbl khte hai."
+  },
+  {
+    "q": "is khani se hme kya shiksha milti hai?",
+    "options": [
+      "prem xur mhan wicaro se kthor hrdy ko bhi bdla za skta hai",
+      "kisi ki mdd nhi krni cahie",
+      "dhokha dena xccha hota hai",
+      "ghode pr nhi baithna cahie"
+    ],
+    "answer": 0,
+    "why": "baba bharti ki mhanja ne ek daku ke hrdy ko bhi bdl diya xur we har kr bhi zit gye."
+  }
+]
