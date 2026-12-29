@@ -1,0 +1,112 @@
+[
+  {
+    "q": "priwrtn mukhy rup se kitne prkar ke hote hai?",
+    "options": [
+      "do",
+      "tin",
+      "car",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "priwrtn do prkar ke hote hai: utkrmniy priwrtn xur xnutkrmniy priwrtn."
+  },
+  {
+    "q": "zin priwrtno ko ulta krke waps phle zaisi xwstha me laya za skta hai unhe kya khte hai?",
+    "options": [
+      "utkrmniy priwrtn",
+      "xnutkrmniy priwrtn",
+      "rasaynik priwrtn",
+      "sthai priwrtn"
+    ],
+    "answer": 0,
+    "why": "utkrmniy priwrtno ko ulta krke punvh purani xwstha me laya za skta hai."
+  },
+  {
+    "q": "brf ka pighl kr pani bnna kaisa priwrtn hai?",
+    "options": [
+      "utkrmniy priwrtn",
+      "xnutkrmniy priwrtn",
+      "khrab priwrtn",
+      "kthin priwrtn"
+    ],
+    "answer": 0,
+    "why": "pani ko thnda krke waps brf bnaya za skta hai, islie yh utkrmniy priwrtn hai."
+  },
+  {
+    "q": "dudh se dhi bnna kis prkar ka priwrtn hai?",
+    "options": [
+      "xnutkrmniy priwrtn",
+      "utkrmniy priwrtn",
+      "bhautik priwrtn",
+      "xsthai priwrtn"
+    ],
+    "answer": 0,
+    "why": "dhi ko waps dudh nhi bnaya za skta, islie yh xnutkrmniy priwrtn hai."
+  },
+  {
+    "q": "kagz ka zlna kaisa priwrtn hai?",
+    "options": [
+      "xnutkrmniy priwrtn",
+      "utkrmniy priwrtn",
+      "khel priwrtn",
+      "shant priwrtn"
+    ],
+    "answer": 0,
+    "why": "zlne ke bad kagz rakh bn zata hai xur waps kagz nhi bn skta."
+  },
+  {
+    "q": "grm krne pr dhatuo me kya priwrtn hota hai?",
+    "options": [
+      "wey failti hai",
+      "wey sikuddti hai",
+      "wey tut zati hai",
+      "koi bdlaw nhi hota"
+    ],
+    "answer": 0,
+    "why": "grm krne pr dhatuo ka xakar fail kr thoda bddh zata hai."
+  },
+  {
+    "q": "thnda krne pr dhatuo me kya priwrtn hota hai?",
+    "options": [
+      "wey sikuddti hai",
+      "wey failti hai",
+      "wey pighl zati hai",
+      "wey udd zati hai"
+    ],
+    "answer": 0,
+    "why": "thnda krne pr dhatue sikudd kr waps xapne purane xakar me xaa zati hai."
+  },
+  {
+    "q": "bailgaddi ke lkddi ke phie pr lohe ka rim kaise cdhaya zata hai?",
+    "options": [
+      "rim ko grm krke phie pr cdhate hai xur phir thnda pani dalte hai",
+      "rim ko kat kr",
+      "gond se cipka kr",
+      "hathode se todd kr"
+    ],
+    "answer": 0,
+    "why": "grm krne pr rim failta hai xur thnda krne pr sikudd kr phie ko kss kr pkdd leta hai."
+  },
+  {
+    "q": "gubbare me hwa bhrna kaisa priwrtn hai?",
+    "options": [
+      "utkrmniy priwrtn",
+      "xnutkrmniy priwrtn",
+      "sthai priwrtn",
+      "rasaynik priwrtn"
+    ],
+    "answer": 0,
+    "why": "hwa nikalne pr gubbara waps phle zaisa ho zata hai, islie yh utkrmniy hai."
+  },
+  {
+    "q": "priwrtn shbd ka kya xrth hai?",
+    "options": [
+      "bdlaw",
+      "rukawat",
+      "shuruat",
+      "xnt"
+    ],
+    "answer": 0,
+    "why": "kisi wstu ke rup, xakar ya gun me hone wale bdlaw ko priwrtn khte hai."
+  }
+]
