@@ -1,0 +1,112 @@
+[
+  {
+    "q": "padp zgt ko mukhy kitne smuho me banta gya hai?",
+    "options": [
+      "pac",
+      "tin",
+      "car",
+      "sat"
+    ],
+    "answer": 0,
+    "why": "shaiwal, brayofaita, teridofaita, zimnosprm xur enziosprm pac mukhy smuh hai."
+  },
+  {
+    "q": "kis smuh ko padp zgt ka ubhycr kha zata hai?",
+    "options": [
+      "brayofaita",
+      "shaiwal",
+      "zimnosprm",
+      "enziosprm"
+    ],
+    "answer": 0,
+    "why": "brayofaita zmin pr uggte hai lekin nishchn ke lie zl pr nirbhr rvhte hai."
+  },
+  {
+    "q": "swwhn utk (zailm xur floym) wale phle sthliy paudhe kaun se hai?",
+    "options": [
+      "teridofaita",
+      "shaiwal",
+      "brayofaita",
+      "kwk"
+    ],
+    "answer": 0,
+    "why": "teridofaita (zaise frn) phle sthliy paudhe hai zinme zailm xur floym paye zate hai."
+  },
+  {
+    "q": "nagn biz wale paudho ko kis smuh me rkha gya hai?",
+    "options": [
+      "zimnosprm",
+      "enziosprm",
+      "brayofaita",
+      "shaiwal"
+    ],
+    "answer": 0,
+    "why": "zimnosprm (xnawrtbizi) me biz fl ke xndr dhke nhi hote, blki nagn rvhte hai."
+  },
+  {
+    "q": "fl ke xndr biz rkhne wale pushpi paudhe kya khlate hai?",
+    "options": [
+      "enziosprm",
+      "zimnosprm",
+      "teridofaita",
+      "brayofaita"
+    ],
+    "answer": 0,
+    "why": "enziosprm (aawrtbizi) pushpi paudhe hai zinme biz fl ke bhitri surkshit rvhte hai."
+  },
+  {
+    "q": "spairogyra xur klemaidomonas kis smuh ke udahrn hai?",
+    "options": [
+      "shaiwal (elgi)",
+      "zimnosprm",
+      "enziosprm",
+      "teridofaita"
+    ],
+    "answer": 0,
+    "why": "spairogyra xur klemaidomonas klorofil yukt srl zliy shaiwal hai."
+  },
+  {
+    "q": "pain xur saiks kis padp smuh me aate hai?",
+    "options": [
+      "zimnosprm",
+      "brayofaita",
+      "shaiwal",
+      "enziosprm"
+    ],
+    "answer": 0,
+    "why": "pain xur saiks nagn biz wale zimnosprm paudhe hai."
+  },
+  {
+    "q": "mos kis padp smuh ka udahrn hai?",
+    "options": [
+      "brayofaita",
+      "zimnosprm",
+      "enziosprm",
+      "teridofaita"
+    ],
+    "answer": 0,
+    "why": "mos nam xur chhayadar sthanon pr uggne wala brayofaita hai."
+  },
+  {
+    "q": "shaiwal apna bhozn kaise bnate hai?",
+    "options": [
+      "prkash snshleshn dwara (klorofil ke karn)",
+      "dusre ziwon ko kha kr",
+      "mitti sokh kr",
+      "bina sury ke prkash ke"
+    ],
+    "answer": 0,
+    "why": "shaiwal me klorofil paya zata hai zisse wey swposhi hote hai."
+  },
+  {
+    "q": "frn kis padp smuh ka pramukh udahrn hai?",
+    "options": [
+      "teridofaita",
+      "shaiwal",
+      "brayofaita",
+      "zimnosprm"
+    ],
+    "answer": 0,
+    "why": "frn swwhn utk yukt teridofaita smuh ka paudha hai."
+  }
+]
