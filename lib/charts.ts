@@ -245,4 +245,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "ews/hmare_shhayk_xur_tyohar": {
+    kind: "cards",
+    sections: [
+      {
+        title: "hmare shhayk",
+        cards: [
+          { text: "kisan", note: "xnaz ugata h", pic: { emoji: "\u{1F33E}" } },
+          { text: "doktr", note: "ilaz krta h", pic: { emoji: "\u{1FA7A}" } },
+          { text: "xdhyapk", note: "prhate h", pic: { emoji: "\u{1F4DA}" } },
+          { text: "pulis", note: "surksha", pic: { emoji: "\u{1F46E}" } },
+        ],
+      },
+      {
+        title: "hmare tyohar",
+        cards: [
+          { text: "15 xgxst", note: "swtantrta diws", pic: { emoji: "\u{1F1EE}\u{1F1F3}" } },
+          { text: "26 znwri", note: "gntntr diws", pic: { emoji: "\u{1F38A}" } },
+          { text: "diwali", note: "diye xur roshni", pic: { emoji: "\u{1FA94}" } },
+          { text: "holi", note: "rngo ka tyohar", pic: { emoji: "\u{1F3A8}" } },
+        ],
+      },
+    ],
+  },
 };
