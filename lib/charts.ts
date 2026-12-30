@@ -152,4 +152,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "ews/hmara_bhozn_xur_pani": {
+    kind: "cards",
+    sections: [
+      {
+        title: "paushjik bhozn",
+        cards: [
+          { text: "roti-cawl", note: "xnaz", pic: { emoji: "\u{1F35A}" } },
+          { text: "fl", note: "aam, seb", pic: { emoji: "\u{1F34E}" } },
+          { text: "sbziyan", note: "gazr, alu", pic: { emoji: "\u{1F955}" } },
+          { text: "qudh", note: "jakj", pic: { emoji: "\u{1F95B}" } },
+        ],
+      },
+      {
+        title: "pani ke sroj",
+        cards: [
+          { text: "barish", note: "mukhy sroj", pic: { emoji: "\u{1F327}\uFE0F" } },
+          { text: "nqi", note: "bvhja pani", pic: { emoji: "\u{1F3DE}\uFE0F" } },
+          { text: "nl", note: "saf pani", pic: { emoji: "\u{1F6B0}" } },
+          { text: "haqv dhona", note: "safai", pic: { emoji: "\u{1F9FC}" } },
+        ],
+      },
+    ],
+  },
 };
