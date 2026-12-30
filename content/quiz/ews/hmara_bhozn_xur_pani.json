@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bhozn hme kya deta h?",
+    "options": [
+      "kam krne xur khelne ki takt",
+      "bimari",
+      "nind",
+      "thkan"
+    ],
+    "answer": 0,
+    "why": "bhozn hme urza xur takt deta h xur hme swsth rkhta h."
+  },
+  {
+    "q": "paudho se hme kya prapt hota h?",
+    "options": [
+      "xnaz, dal, fl xur sbziyan",
+      "dudh xur xnda",
+      "shvhad",
+      "mkhn"
+    ],
+    "answer": 0,
+    "why": "xnaz, dal, fl xur sbziyan hme paudho se milte h."
+  },
+  {
+    "q": "hme kaisa bhozn khana cahiye?",
+    "options": [
+      "taza xur paushtik bhozn",
+      "basi khana",
+      "khule me rkha khana",
+      "gnda khana"
+    ],
+    "answer": 0,
+    "why": "taza xur paushtik bhozn hmare shrir ko mzbut bnata h."
+  },
+  {
+    "q": "khana khane se phle hme kya krna cahiye?",
+    "options": [
+      "sabun se hath dhona",
+      "sona",
+      "khelna",
+      "daurna"
+    ],
+    "answer": 0,
+    "why": "khana khane se phle sabun se hath dhone se kitano pet me nhi zate."
+  },
+  {
+    "q": "inme se pani ka mukhy srot kaun sa h?",
+    "options": [
+      "barish xur ndi",
+      "srk",
+      "pthr",
+      "miti"
+    ],
+    "answer": 0,
+    "why": "barish, ndi, kua xur talab pani ke mukhy srot h."
+  },
+  {
+    "q": "khule me rkhe khane pr kya bth zati h?",
+    "options": [
+      "mkkhiyan",
+      "titliyan",
+      "ciriyan",
+      "mor"
+    ],
+    "answer": 0,
+    "why": "khule khane pr mkkhiyan bthkr use gnda xur bimar krne wala bna deti h."
+  },
+  {
+    "q": "fl xur sbziyon ko khane se phle kya krna cahiye?",
+    "options": [
+      "saf pani se dhona",
+      "dhup me rkhna",
+      "bina dhoye khana",
+      "miti lgana"
+    ],
+    "answer": 0,
+    "why": "fl xur sbziyon ko saf pani se dhokr hi khana cahiye."
+  },
+  {
+    "q": "pyas lgne pr hme kaisa pani pina cahiye?",
+    "options": [
+      "saf xur shuddh pani",
+      "gnda pani",
+      "nale ka pani",
+      "khara pani"
+    ],
+    "answer": 0,
+    "why": "saf xur shuddh pani pine se hm bimariyon se bce rhte h."
+  },
+  {
+    "q": "pani ka upyog krne ke bad nl ko kya krna cahiye?",
+    "options": [
+      "bnd kr dena cahiye",
+      "khula chor dena cahiye",
+      "tor dena cahiye",
+      "kuch nhi krna"
+    ],
+    "answer": 0,
+    "why": "pani bcane ke liye upyog ke bad nl bnd kr dena cahiye."
+  },
+  {
+    "q": "gay xur bhains se hme kya milta h?",
+    "options": [
+      "dudh",
+      "xnaz",
+      "fl",
+      "sbzi"
+    ],
+    "answer": 0,
+    "why": "gay xur bhains zise zantuon se hme dudh milta h."
+  }
+]
