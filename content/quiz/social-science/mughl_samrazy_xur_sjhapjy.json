@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bhrt me mughl samrazy ki sthapna sn 1526 me kis ne ki thi?",
+    "options": [
+      "babr",
+      "xkbr",
+      "shahzhan",
+      "humayun"
+    ],
+    "answer": 0,
+    "why": "sn 1526 me panipt ke phle yuddh me babr ne mughl samrazy ki sthapna ki thi."
+  },
+  {
+    "q": "panipt ke phle yuddh me babr ne kis ko hraya tha?",
+    "options": [
+      "ibrahim lodhi ko",
+      "hemu ko",
+      "rana sanga ko",
+      "shershah suri ko"
+    ],
+    "answer": 0,
+    "why": "1526 me panipt ke phle yuddh me babr ne ibrahim lodhi ko hraya tha."
+  },
+  {
+    "q": "sulh-e-kul (sbhi dhrmo ke sath shanti) ki niti kis mughl shask ne xpnai thi?",
+    "options": [
+      "xkbr",
+      "babr",
+      "xurngzeb",
+      "zhangir"
+    ],
+    "answer": 0,
+    "why": "smrat xkbr ne sbhi dhrmo me bhaicare ke lie sulh-e-kul ki niti xpnai thi."
+  },
+  {
+    "q": "xagra ka tazmhl kis mughl smrat ne bnaaya tha?",
+    "options": [
+      "shahzhan",
+      "xkbr",
+      "babr",
+      "humayun"
+    ],
+    "answer": 0,
+    "why": "shahzhan ne xapni begm mumtaz mhl ki yad me xagra me tazmhl bnaaya tha."
+  },
+  {
+    "q": "dilli ka lal kila xur zama mszid kis ke shasnkal me bne the?",
+    "options": [
+      "shahzhan",
+      "babr",
+      "humayun",
+      "xurngzeb"
+    ],
+    "answer": 0,
+    "why": "shahzhan ke kal ko mughl sthapty kla ka swrn yug kha zata hai."
+  },
+  {
+    "q": "bulnd drwaza kha sthit hai?",
+    "options": [
+      "ftehpur sikri me",
+      "dilli me",
+      "laahor me",
+      "xzmerr me"
+    ],
+    "answer": 0,
+    "why": "bulnd drwaza uttr prdesh ke ftehpur sikri me sthit hai zise xkbr ne bnaaya tha."
+  },
+  {
+    "q": "din-e-ilahi namk dhrm kis ne claya tha?",
+    "options": [
+      "xkbr",
+      "zhangir",
+      "shahzhan",
+      "babr"
+    ],
+    "answer": 0,
+    "why": "xkbr ne sbhi dhrmo ki xcchhi bato ko milakr din-e-ilahi claya tha."
+  },
+  {
+    "q": "sthapty kla shbd ka kya xrth hai?",
+    "options": [
+      "bhwn nirman ki kla",
+      "citr bnane ki kla",
+      "sngit kla",
+      "yuddh kla"
+    ],
+    "answer": 0,
+    "why": "imarte, kile xur mhl bnane ki kla ko sthapty kla khte hai."
+  },
+  {
+    "q": "babr ke bad mughl gddi pr kaun baitha?",
+    "options": [
+      "humayun",
+      "xkbr",
+      "shahzhan",
+      "xurngzeb"
+    ],
+    "answer": 0,
+    "why": "1530 me babr ke bad unka putr humayun mughl shask bna."
+  },
+  {
+    "q": "tazmhl kis ptthr se bna hua hai?",
+    "options": [
+      "sfed sngmrmr se",
+      "lal blua ptthr se",
+      "kale ptthr se",
+      "cune se"
+    ],
+    "answer": 0,
+    "why": "xagra ka tazmhl sfed sngmrmr se bna wishw prsiddh smark hai."
+  }
+]
