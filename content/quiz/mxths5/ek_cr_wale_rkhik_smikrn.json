@@ -1,0 +1,112 @@
+[
+  {
+    "q": "rkhik smikrn me cr ki xdhiktm ghat kitni hoti h?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "answer": 0,
+    "why": "rkhik smikrn me cr ki xdhiktm ghat hmesha 1 hoti h."
+  },
+  {
+    "q": "inme se kaun sa ek cr wala rkhik smikrn h?",
+    "options": [
+      "3x - 5 = 10",
+      "x^2 + 2 = 6",
+      "x + y = 8",
+      "y^3 = 27"
+    ],
+    "answer": 0,
+    "why": "3x - 5 = 10 me kewl ek cr x h xur uski ghat 1 h."
+  },
+  {
+    "q": "smikrn me brabri (=) ke baye bhag ko kya khte h?",
+    "options": [
+      "baya pksh (l.h.s.)",
+      "daya pksh (r.h.s.)",
+      "xcr pd",
+      "gunank"
+    ],
+    "answer": 0,
+    "why": "brabri ke cihn ke baye or wale bhag ko baya pksh kha zata h."
+  },
+  {
+    "q": "pkshantrn krne pr (+) ka cihn dusri or zane pr kya bn zata h?",
+    "options": [
+      "-",
+      "x",
+      "/",
+      "="
+    ],
+    "answer": 0,
+    "why": "pkshantrn me (+) ka (-) xur (-) ka (+) ho zata h."
+  },
+  {
+    "q": "smikrn x + 7 = 15 me x ka man kya hoga?",
+    "options": [
+      "8",
+      "22",
+      "7",
+      "-8"
+    ],
+    "answer": 0,
+    "why": "7 ko dayi or le zane pr x = 15 - 7 = 8 prapt hota h."
+  },
+  {
+    "q": "smikrn 4x = 24 ko hl krne pr x ka man kitna aayega?",
+    "options": [
+      "6",
+      "20",
+      "28",
+      "96"
+    ],
+    "answer": 0,
+    "why": "4 se bhag dene pr x = 24 / 4 = 6 prapt hoga."
+  },
+  {
+    "q": "smikrn 2x - 5 = 9 me x ka man kya h?",
+    "options": [
+      "7",
+      "2",
+      "14",
+      "4"
+    ],
+    "answer": 0,
+    "why": "2x = 9 + 5 = 14, isliye x = 14 / 2 = 7."
+  },
+  {
+    "q": "smikrn x / 4 = 3 me x ka man kya hoga?",
+    "options": [
+      "12",
+      "7",
+      "1",
+      "0.75"
+    ],
+    "answer": 0,
+    "why": "bhag wala 4 dayi or zakr guna hoga: x = 3 x 4 = 12."
+  },
+  {
+    "q": "zin rashiyon ka man sthitiyon ke xnusar bdlta rhta h, unhe kya khte h?",
+    "options": [
+      "cr",
+      "xcr",
+      "purnank",
+      "sheshfl"
+    ],
+    "answer": 0,
+    "why": "x, y, z zisi bdlne wali rashiyon ko cr kha zata h."
+  },
+  {
+    "q": "ydi kisi snkhya ke dugne me 3 zorne pr 13 milta h, to wvh snkhya kya h?",
+    "options": [
+      "5",
+      "8",
+      "10",
+      "6"
+    ],
+    "answer": 0,
+    "why": "2x + 3 = 13 -> 2x = 10 -> x = 5."
+  }
+]
