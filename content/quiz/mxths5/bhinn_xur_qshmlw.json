@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bhinn 3/4 me 3 kya kvlata h?",
+    "options": [
+      "xnsh",
+      "hr",
+      "dshmlw",
+      "purnank"
+    ],
+    "answer": 0,
+    "why": "bhinn me upri snkhya ko xnsh khte h."
+  },
+  {
+    "q": "bhinn 5/8 me 8 kya kvlata h?",
+    "options": [
+      "hr",
+      "xnsh",
+      "ikayi",
+      "gunk"
+    ],
+    "answer": 0,
+    "why": "bhinn me nice wali snkhya ko hr khte h."
+  },
+  {
+    "q": "2/7 xur 3/7 ka yog kya hoga?",
+    "options": [
+      "5/7",
+      "5/14",
+      "6/7",
+      "1/7"
+    ],
+    "answer": 0,
+    "why": "sman hr hone pr xnsho ko sidha zor dete h: 2 + 3 = 5, isliye 5/7."
+  },
+  {
+    "q": "7/9 me se 4/9 ghatane pr kya bcega?",
+    "options": [
+      "3/9",
+      "11/9",
+      "3/0",
+      "4/9"
+    ],
+    "answer": 0,
+    "why": "sman hr wali bhinno me 7 - 4 = 3 hoga, xth 3/9 bcega."
+  },
+  {
+    "q": "bhinn 6/12 ka srljm rup kya h?",
+    "options": [
+      "1/2",
+      "2/3",
+      "3/4",
+      "1/6"
+    ],
+    "answer": 0,
+    "why": "xnsh xur hr dono ko 6 se bhag dene pr 1/2 prapt hota h."
+  },
+  {
+    "q": "1/2 ke smtuly bhinn kaun si h?",
+    "options": [
+      "4/8",
+      "2/5",
+      "3/4",
+      "1/3"
+    ],
+    "answer": 0,
+    "why": "4/8 ko 4 se srl krne pr 1/2 hi milta h."
+  },
+  {
+    "q": "bhinn 3/10 ko dshmlw rup me kaise likhte h?",
+    "options": [
+      "0.3",
+      "0.03",
+      "3.0",
+      "0.33"
+    ],
+    "answer": 0,
+    "why": "3 ko 10 se bhag dene pr ek xnk phle dshmlw lgta h, yani 0.3."
+  },
+  {
+    "q": "dshmlw 0.75 ka bhinn rup kya hoga?",
+    "options": [
+      "75/100",
+      "75/10",
+      "7/5",
+      "75/1000"
+    ],
+    "answer": 0,
+    "why": "dshmlw ke bad do xnk h, isliye hr me 100 aayega: 75/100."
+  },
+  {
+    "q": "2.4 xur 1.3 ko zorne pr kya prapt hoga?",
+    "options": [
+      "3.7",
+      "3.1",
+      "2.7",
+      "4.7"
+    ],
+    "answer": 0,
+    "why": "dshmlw ke nice dshmlw rkhkr zorne pr 2.4 + 1.3 = 3.7 hota h."
+  },
+  {
+    "q": "0.5 xur 0.05 me kaun si snkhya bri h?",
+    "options": [
+      "0.5",
+      "0.05",
+      "dono brabr h",
+      "pja nhi"
+    ],
+    "answer": 0,
+    "why": "0.5 ka xth 0.50 h, zo 0.05 se bra hota h."
+  }
+]
