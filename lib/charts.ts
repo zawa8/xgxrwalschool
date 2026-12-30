@@ -129,4 +129,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "ews/mera_priwar_xur_ghr": {
+    kind: "cards",
+    sections: [
+      {
+        title: "mera priwar",
+        cards: [
+          { text: "mami-papa", note: "mata-pija", pic: { emoji: "\u{1F46B}" } },
+          { text: "bhai-bvn", note: "bcche", pic: { emoji: "\u{1F9D2}" } },
+          { text: "qaqa-qaqi", note: "bzzurg", pic: { emoji: "\u{1F474}" } },
+          { text: "snyukj priwar", note: "bra priwar", pic: { emoji: "\u{1F46A}" } },
+        ],
+      },
+      {
+        title: "hmara ghr",
+        cards: [
+          { text: "ghr", note: "surksha", pic: { emoji: "\u{1F3E0}" } },
+          { text: "rsoighr", note: "bhozn", pic: { emoji: "\u{1F373}" } },
+          { text: "snanghr", note: "safai", pic: { emoji: "\u{1F6BF}" } },
+          { text: "kcreqan", note: "kcra dalen", pic: { emoji: "\u{1F5D1}\uFE0F" } },
+        ],
+      },
+    ],
+  },
 };
