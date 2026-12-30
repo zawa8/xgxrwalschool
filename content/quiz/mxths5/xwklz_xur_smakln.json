@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi fln f(x) ke x ke sapeksh priwrtn ki dr ko kya khte hai?",
+    "options": [
+      "xwklz",
+      "smakln",
+      "sarnik",
+      "prayikta"
+    ],
+    "answer": 0,
+    "why": "x ke sapeksh priwrtn ki dr ko xwklz (dy/dx) khte hai."
+  },
+  {
+    "q": "zyamitiy rup se xwklz kisi wkr ke kisi bindu pr kya wykt krta hai?",
+    "options": [
+      "sprsh rekha ki dhal (prwnta)",
+      "wkr ka xaytn",
+      "wrtt ki trizhya",
+      "kendr bindu"
+    ],
+    "answer": 0,
+    "why": "dy/dx kisi wkr ke bindu pr khici gyi sprsh rekha ki dhal ko btaata hai."
+  },
+  {
+    "q": "kisi xcr rashi (k) ka xwklz sdaiv kitna hota hai?",
+    "options": [
+      "shuny (0)",
+      "ek (1)",
+      "xnnj",
+      "k"
+    ],
+    "answer": 0,
+    "why": "xcr rashi me koi priwrtn nhi hota islie iska xwklz sdaiv shuny hota hai."
+  },
+  {
+    "q": "x^n ka x ke sapeksh xwklz kya hota hai?",
+    "options": [
+      "n x^(n-1)",
+      "x^(n+1)",
+      "n x^n",
+      "x^(n-1)"
+    ],
+    "answer": 0,
+    "why": "ghat niym ke xnusar d/dx (x^n) = n x^(n-1) hota hai."
+  },
+  {
+    "q": "sin x ka x ke sapeksh xwklz kya hota hai?",
+    "options": [
+      "cos x",
+      "-cos x",
+      "-sin x",
+      "tan x"
+    ],
+    "answer": 0,
+    "why": "d/dx (sin x) = cos x hota hai."
+  },
+  {
+    "q": "cos x ka x ke sapeksh xwklz kya hota hai?",
+    "options": [
+      "-sin x",
+      "sin x",
+      "sec x",
+      "-cos x"
+    ],
+    "answer": 0,
+    "why": "d/dx (cos x) = -sin x hota hai."
+  },
+  {
+    "q": "e^x ka x ke sapeksh xwklz kya hota hai?",
+    "options": [
+      "e^x",
+      "x e^x",
+      "1 / x",
+      "0"
+    ],
+    "answer": 0,
+    "why": "crghatanki fln e^x ka xwklz swym e^x hi hota hai."
+  },
+  {
+    "q": "smakln (intigreshn) kis ki wyutkrm (ulti) prikriya hai?",
+    "options": [
+      "xwkln ki",
+      "gunn ki",
+      "bhag ki",
+      "snyozn ki"
+    ],
+    "answer": 0,
+    "why": "smakln ko prti-xwklz (anti-derivative) bhi khte hai."
+  },
+  {
+    "q": "y = x^3 + 5x + 7 ka x ke sapeksh xwklz kya hoga?",
+    "options": [
+      "3x^2 + 5",
+      "3x^2 + 7",
+      "x^2 + 5",
+      "3x + 5"
+    ],
+    "answer": 0,
+    "why": "x^3 ka 3x^2, 5x ka 5 xur xcr 7 ka 0 hota hai, islie 3x^2 + 5."
+  },
+  {
+    "q": "smakln ka ek mukhy bhautik ya zyamitiy upyog kya hai?",
+    "options": [
+      "wkro ke nice ka kshetrfl gyat krna",
+      "sprsh rekha ki dhal gyat krna",
+      "kon mapna",
+      "snkhya ginna"
+    ],
+    "answer": 0,
+    "why": "nishcit smakln dwara wkro se ghire kshetr ka kshetrfl nikala zata hai."
+  }
+]
