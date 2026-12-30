@@ -1,0 +1,112 @@
+[
+  {
+    "q": "1857 ki kranti ko bhrt me kis nam se zana zata hai?",
+    "options": [
+      "prthm swtntrta sngram",
+      "hrit kranti",
+      "shwet kranti",
+      "audhyogik kranti"
+    ],
+    "answer": 0,
+    "why": "1857 ke mhan widroh ko bhrt ka prthm swtntrta sngram kha zata hai."
+  },
+  {
+    "q": "1857 ki kranti ka tatkalik karn kya tha?",
+    "options": [
+      "enfilq raifl me crbi wale kartuso ka upyog",
+      "rail line bichana",
+      "naya kr lgana",
+      "school kholna"
+    ],
+    "answer": 0,
+    "why": "gay xur suxr ki crbi lge kartuso ko muh se katne ke wirodh me sainiko ne widroh kiya."
+  },
+  {
+    "q": "29 marc 1857 ko bairnkpure me crbi wale kartuso ka wirodh kis ne kiya?",
+    "options": [
+      "mngl panqe ne",
+      "bhgt singh ne",
+      "subhash cndr bos ne",
+      "taty tope ne"
+    ],
+    "answer": 0,
+    "why": "bairnkpure chawni ke sipahi mngl panqe ne 29 marc 1857 ko widroh ki shuruat ki."
+  },
+  {
+    "q": "1857 ki kranti ki widhiwt shuruat 10 mai 1857 ko kha se hui?",
+    "options": [
+      "merth se",
+      "kanpur se",
+      "zhansi se",
+      "ptna se"
+    ],
+    "answer": 0,
+    "why": "10 mai 1857 ko merth ke sipahiyo ne widroh krke dilli ki xor kuc kiya."
+  },
+  {
+    "q": "zhansi me 1857 ki kranti ka netrtw kis ne kiya tha?",
+    "options": [
+      "rani lkshmibai ne",
+      "begm hzrt mhl ne",
+      "nana sahb ne",
+      "kunwr singh ne"
+    ],
+    "answer": 0,
+    "why": "zhansi ki rani lkshmibai ne angrezo ke khilaf wirta se yuddh kiya."
+  },
+  {
+    "q": "kanpur me kranti ka netrtw kis ne kiya tha?",
+    "options": [
+      "nana sahb xur taty tope ne",
+      "kunwr singh ne",
+      "mngl panqe ne",
+      "bhadur shah zfr ne"
+    ],
+    "answer": 0,
+    "why": "kanpur me nana sahb xur unke senapti taty tope ne kranti ki kman snbhali."
+  },
+  {
+    "q": "bihar me 1857 ki kranti ke pramukh neta kaun the?",
+    "options": [
+      "kunwr singh",
+      "nana sahb",
+      "bhadur shah zfr",
+      "mngl panqe"
+    ],
+    "answer": 0,
+    "why": "zgdishpur (bihar) ke zmindar kunwr singh ne wirta se netrtw kiya."
+  },
+  {
+    "q": "dilli me krantikariyo ne kis ko bhrt ka smrat ghoshit kiya?",
+    "options": [
+      "bhadur shah zfr ko",
+      "xkbr ko",
+      "shahzhan ko",
+      "babr ko"
+    ],
+    "answer": 0,
+    "why": "merth se dilli phuce sipahiyo ne bhadur shah zfr ko xapna neta ghoshit kiya."
+  },
+  {
+    "q": "1857 ki kranti ke bad sn 1858 me bhrt ka shasn kis ke hath me cla gya?",
+    "options": [
+      "sidhe british kraun ke",
+      "frans ke",
+      "purtgal ke",
+      "mughlo ke"
+    ],
+    "answer": 0,
+    "why": "1858 ke xdhiniym se isht inqiya kmpni ka shasn smapt hokr british kraun ke xadhin cla gya."
+  },
+  {
+    "q": "tatkalik karn shbd ka kya xrth hai?",
+    "options": [
+      "turnt hone wala karn",
+      "bhut purana karn",
+      "bhawishy ka karn",
+      "chota karn"
+    ],
+    "answer": 0,
+    "why": "kisi ghtna ko turnt shuru krne wale mukhy karn ko tatkalik karn khte hai."
+  }
+]
