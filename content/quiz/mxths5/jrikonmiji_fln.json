@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kon mapne ki s.i. ikai kya hoti hai?",
+    "options": [
+      "rediyn",
+      "digri",
+      "mitr",
+      "seknd"
+    ],
+    "answer": 0,
+    "why": "kon mapne ki s.i. ikai rediyn hoti hai xur pi rediyn = 180 digri hota hai."
+  },
+  {
+    "q": "pi rediyn kitne digri ke brabr hota hai?",
+    "options": [
+      "180 digri",
+      "90 digri",
+      "360 digri",
+      "45 digri"
+    ],
+    "answer": 0,
+    "why": "ek xrdh-wrtt ka kon pi rediyn ya 180 digri hota hai."
+  },
+  {
+    "q": "trikonmiti me kul kitne mukhy xnupat hote hai?",
+    "options": [
+      "chvh",
+      "tin",
+      "car",
+      "aath"
+    ],
+    "answer": 0,
+    "why": "sin, cos, tan, cot, sec xur cosec trikonmiti ke chvh mukhy xnupat hai."
+  },
+  {
+    "q": "sin^2 theta + cos^2 theta ka man kitna hota hai?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "-1"
+    ],
+    "answer": 0,
+    "why": "theta ke prtyek man ke lie sin^2 theta + cos^2 theta = 1 hota hai."
+  },
+  {
+    "q": "1 + tan^2 theta kis ke brabr hota hai?",
+    "options": [
+      "sec^2 theta",
+      "cosec^2 theta",
+      "sin^2 theta",
+      "cos^2 theta"
+    ],
+    "answer": 0,
+    "why": "mulbhut trikonmitiy srwsmika ke xnusar 1 + tan^2 theta = sec^2 theta hota hai."
+  },
+  {
+    "q": "90 digri ko rediyn me bdlne pr kya man milega?",
+    "options": [
+      "pi / 2",
+      "pi / 4",
+      "pi / 3",
+      "2 pi"
+    ],
+    "answer": 0,
+    "why": "90 x (pi / 180) = pi / 2 rediyn hota hai."
+  },
+  {
+    "q": "dusre caturthansh (90 se 180 digri) me kaun se trikonmitiy xnupat dhnatmk hote hai?",
+    "options": [
+      "kevl sin xur cosec",
+      "kevl tan xur cot",
+      "kevl cos xur sec",
+      "sbhi chvh xnupat"
+    ],
+    "answer": 0,
+    "why": "dusre caturthansh me kevl sin xur cosec dhnatmk hote hai, baki rinatmk."
+  },
+  {
+    "q": "sin 30 digri ka man kitna hota hai?",
+    "options": [
+      "1 / 2",
+      "1",
+      "0",
+      "sqrt(3) / 2"
+    ],
+    "answer": 0,
+    "why": "sin 30 digri ka man 1/2 (0.5) hota hai."
+  },
+  {
+    "q": "tisre caturthansh (180 se 270 digri) me kaun se xnupat dhnatmk hote hai?",
+    "options": [
+      "tan xur cot",
+      "sin xur cosec",
+      "cos xur sec",
+      "koi nhi"
+    ],
+    "answer": 0,
+    "why": "tisre caturthansh me tan theta xur cot theta dhnatmk hote hai."
+  },
+  {
+    "q": "1 + cot^2 theta kis ke brabr hota hai?",
+    "options": [
+      "cosec^2 theta",
+      "sec^2 theta",
+      "tan^2 theta",
+      "1"
+    ],
+    "answer": 0,
+    "why": "trikonmiti ki tisri mulbhut srwsmika 1 + cot^2 theta = cosec^2 theta hai."
+  }
+]
