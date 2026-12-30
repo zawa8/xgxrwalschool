@@ -222,4 +222,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "ews/yatayat_xur_sncar_ke_sadhn": {
+    kind: "cards",
+    sections: [
+      {
+        title: "yatayat ke sadhn",
+        cards: [
+          { text: "kar-bs", note: "sthl marg", pic: { emoji: "\u{1F68C}" } },
+          { text: "relgadi", note: "ptri pr", pic: { emoji: "\u{1F686}" } },
+          { text: "naw-zhhaz", note: "zl marg", pic: { emoji: "\u{1F6A2}" } },
+          { text: "hawai zhhaz", note: "wayu marg", pic: { emoji: "\u{2708}\uFE0F" } },
+        ],
+      },
+      {
+        title: "sncar ke sadhn",
+        cards: [
+          { text: "ptr", note: "citthi", pic: { emoji: "\u{2709}\uFE0F" } },
+          { text: "mobail fon", note: "turnt bat", pic: { emoji: "\u{1F4F1}" } },
+          { text: "teliwizn", note: "tiwi", pic: { emoji: "\u{1F4FA}" } },
+          { text: "intarnet", note: "sndesh", pic: { emoji: "\u{1F310}" } },
+        ],
+      },
+    ],
+  },
 };
