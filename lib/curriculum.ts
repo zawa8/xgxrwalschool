@@ -55,6 +55,12 @@ const READER_BY_CLASS: Record<number, string[]> = {
   11: ["nmk_ka_qroga", "miya_nsiruqqin"],
   12: ["bhkjin", "bazar_qrshn"],
 };
+const EWS_BY_CLASS: Record<number, string[]> = {
+  1: ["mera_priwar_xur_ghr", "hmara_bhozn_xur_pani"],
+  2: ["poudhe_xur_zntu", "hmare_shrir_ke_xng"],
+  3: ["yatayat_xur_sncar_ke_sadhn", "hmare_shhayk_xur_tyohar"],
+  4: ["pryawrn_xur_swcchta", "mosm_xur_ritue"],
+};
 const SCIENCE_BY_CLASS: Record<number, string[]> = {
   5: ["paudho_me_poshn", "bhozn_ke_ghtk"],
   6: ["pqarjh_ka_prthkkrn", "hmare_caro_xor_ke_priwrjn"],
@@ -134,7 +140,7 @@ const little = (grammar: boolean, chartList: string[], classNum?: number) => [
   chartsSubject(chartList),
   subject("mxths"),
   subject("poems"),
-  subject("ews"),
+  subject("ews", classNum && EWS_BY_CLASS[classNum]?.length ? [chapter("ews", "pryawrn xdhyyn", EWS_BY_CLASS[classNum])] : []),
   hindi(grammar, classNum),
 ];
 // class 5-10 (class 9-10: science is split into physics / kemistry / biology; class 9 kemistry has the xnion kxtion chart)
