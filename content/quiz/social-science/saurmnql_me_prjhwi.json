@@ -1,0 +1,112 @@
+[
+  {
+    "q": "hmare saurmnql me kul kitne grh hai?",
+    "options": [
+      "aath",
+      "sat",
+      "nau",
+      "chvh"
+    ],
+    "answer": 0,
+    "why": "buqh, shukr, prthwi, mngl, brhspti, shni, yurens xur nepcyun kul aath grh hai."
+  },
+  {
+    "q": "saurmnql ke kendr me kaun sthit hai?",
+    "options": [
+      "sury",
+      "prthwi",
+      "cndrma",
+      "mngl"
+    ],
+    "answer": 0,
+    "why": "sury saurmnql ke kendr me sthit hai xur sbhi grh iske caaro xor ckkr lgate hai."
+  },
+  {
+    "q": "sury ke sbse nzqik ka grh kaun sa hai?",
+    "options": [
+      "buqh",
+      "shukr",
+      "prthwi",
+      "shni"
+    ],
+    "answer": 0,
+    "why": "buqh sury ke sbse pas ka xur saurmnql ka sbse chota grh hai."
+  },
+  {
+    "q": "kis grh ko prthwi ka zuddwa grh kha zata hai?",
+    "options": [
+      "shukr",
+      "mngl",
+      "buqh",
+      "yurens"
+    ],
+    "answer": 0,
+    "why": "shukr ka xakar xur xakrti lgbhg prthwi ke sman hai, islie ise prthwi ka zuddwa grh khte hai."
+  },
+  {
+    "q": "saurmnql ka sbse bdda grh kaun sa hai?",
+    "options": [
+      "brhspti",
+      "shni",
+      "prthwi",
+      "nepcyun"
+    ],
+    "answer": 0,
+    "why": "brhspti xakar me saurmnql ka sbse bdda grh hai."
+  },
+  {
+    "q": "prthwi ka ekmatr prakrtik upgrh kaun sa hai?",
+    "options": [
+      "cndrma",
+      "sury",
+      "buqh",
+      "mngl"
+    ],
+    "answer": 0,
+    "why": "cndrma prthwi ka ekmatr prakrtik upgrh hai."
+  },
+  {
+    "q": "cndrma prthwi ka ek ckkr lgbhg kitne dino me pura krta hai?",
+    "options": [
+      "27 din",
+      "365 din",
+      "7 din",
+      "100 din"
+    ],
+    "answer": 0,
+    "why": "cndrma prthwi ke caaro xor ek ckkr lgbhg 27 dino me pura krta hai."
+  },
+  {
+    "q": "sury se duri ke krm me prthwi kaun se sthan pr aati hai?",
+    "options": [
+      "tisre sthan pr",
+      "phle sthan pr",
+      "dusre sthan pr",
+      "cauthe sthan pr"
+    ],
+    "answer": 0,
+    "why": "buqh xur shukr ke bad prthwi sury se duri ke krm me tisra grh hai."
+  },
+  {
+    "q": "sury kya hai?",
+    "options": [
+      "ek tara",
+      "ek grh",
+      "ek upgrh",
+      "ek kshudrgrh"
+    ],
+    "answer": 0,
+    "why": "sury xapne prkash xur ushma wala ek tara hai zo prthwi ke sbse nzdik hai."
+  },
+  {
+    "q": "sury se sbse dur sthit grh kaun sa hai?",
+    "options": [
+      "nepcyun",
+      "buqh",
+      "mngl",
+      "shni"
+    ],
+    "answer": 0,
+    "why": "sury se sbse dur aathwa grh nepcyun (wrun) hai."
+  }
+]
