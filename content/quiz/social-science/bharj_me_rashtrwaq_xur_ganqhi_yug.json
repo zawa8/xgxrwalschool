@@ -1,0 +1,112 @@
+[
+  {
+    "q": "mhatma gandhi sn 1915 me kis desh se bhrt loute the?",
+    "options": [
+      "dkshin xafrika",
+      "inglainq",
+      "xmerika",
+      "zapan"
+    ],
+    "answer": 0,
+    "why": "znwri 1915 me mhatma gandhi dkshin xafrika se bhrt loute the."
+  },
+  {
+    "q": "zliyawala bagh htyakanq kis tarikh ko xmritsr me hua tha?",
+    "options": [
+      "13 xpril 1919",
+      "15 xgst 1947",
+      "26 znwri 1930",
+      "8 xgst 1942"
+    ],
+    "answer": 0,
+    "why": "13 xpril 1919 ko baisakhi ke din xmritsr ke zliyawala bagh me znl dayr ne goli clwai thi."
+  },
+  {
+    "q": "mhatma gandhi ne xshyog xandoln kis wrsh shuru kiya tha?",
+    "options": [
+      "1920 me",
+      "1930 me",
+      "1942 me",
+      "1915 me"
+    ],
+    "answer": 0,
+    "why": "1920 me gandhi zi ne xngrezi shasn ke khilaf xshyog xandoln shuru kiya."
+  },
+  {
+    "q": "sn 1930 me gandhi zi ne kis yatra ke dwara nmk kanun todda tha?",
+    "options": [
+      "danqi yatra",
+      "bhrt chodo yatra",
+      "chmparn yatra",
+      "kheda yatra"
+    ],
+    "answer": 0,
+    "why": "sabrmti xashrm se danqi tk paidl yatra krke gandhi zi ne nmk kanun todda."
+  },
+  {
+    "q": "danqi yatra ke sath kaun sa xandoln shuru hua tha?",
+    "options": [
+      "swiny xwgya xandoln",
+      "xshyog xandoln",
+      "khilaft xandoln",
+      "swdeshi xandoln"
+    ],
+    "answer": 0,
+    "why": "6 xpril 1930 ko danqi me nmk bna kr swiny xwgya xandoln ki shuruat hui."
+  },
+  {
+    "q": "bhrt chodo xandoln kis tarikh ko shuru hua tha?",
+    "options": [
+      "8 xgst 1942",
+      "15 xgst 1947",
+      "26 znwri 1950",
+      "13 xpril 1919"
+    ],
+    "answer": 0,
+    "why": "8 xgst 1942 ko mumbai se bhrt chodo xandoln ki shuruat hui."
+  },
+  {
+    "q": "bhrt chodo xandoln me mhatma gandhi ne kaun sa prsiddh nara diya tha?",
+    "options": [
+      "kro ya mro",
+      "zy zwan zy kisan",
+      "tum muje khun do",
+      "inklab zindabad"
+    ],
+    "answer": 0,
+    "why": "1942 ke bhrt chodo xandoln me gandhi zi ne kro ya mro ka nara diya."
+  },
+  {
+    "q": "styagrh ka kya xrth hota hai?",
+    "options": [
+      "sty ke lie xagrh krna",
+      "yuddh krna",
+      "bazar bnd krna",
+      "desh choddna"
+    ],
+    "answer": 0,
+    "why": "gandhi zi ke xnusar sty xur xhinsa ke bl pr xnyay ke khilaf lddna styagrh hai."
+  },
+  {
+    "q": "bhrt kis tarikh ko xazad hua tha?",
+    "options": [
+      "15 xgst 1947",
+      "26 znwri 1950",
+      "2 xktubr 1947",
+      "8 xgst 1942"
+    ],
+    "answer": 0,
+    "why": "15 xgst 1947 ko bhrt british shasn se swtntr hua."
+  },
+  {
+    "q": "rashtrwad shbd ka kya xrth hai?",
+    "options": [
+      "xapne desh ke prti prem xur smrpn ki bhawna",
+      "xapne gaw se nafrt krna",
+      "kevl wyapar krna",
+      "widesh zana"
+    ],
+    "answer": 0,
+    "why": "rashtr ke prti ekta, prem xur gaurw ki bhawna ko rashtrwad khte hai."
+  }
+]
