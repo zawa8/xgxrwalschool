@@ -147,9 +147,10 @@ const middle = (n: number) => [
 ];
 // class 11-12
 const senior = (n: number) => [
-  ...["xccountxncy", "economics", "biology", "mxths5", "gnit4", "python", "ai", "computer"].map((t) => subject(t)),
+  ...["xccountxncy", "economics", "mxths5", "gnit4", "python", "ai", "computer"].map((t) => subject(t)),
   subject("physics", PHYSICS_BY_CLASS[n]?.length ? [chapter("physics", "bhautiki", PHYSICS_BY_CLASS[n])] : []),
   subject("chemistry", CHEMISTRY_BY_CLASS[n]?.length ? [chapter("chemistry", "rsayn", CHEMISTRY_BY_CLASS[n])] : []),
+  subject("biology", BIOLOGY_BY_CLASS[n]?.length ? [chapter("biology", "ziw wigyan", BIOLOGY_BY_CLASS[n])] : []),
   hindi(false, n),
 ];
 
