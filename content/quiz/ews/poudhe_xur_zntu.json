@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bre xur mzbut tne wale poudho ko kya khte h?",
+    "options": [
+      "perr",
+      "shak",
+      "zhari",
+      "bel"
+    ],
+    "answer": 0,
+    "why": "aam, nim, pipl xur brgd zise bre xur mzbut tne wale poudho ko perr khte h."
+  },
+  {
+    "q": "tulsi xur pudina kis prkar ke poudhe h?",
+    "options": [
+      "shak",
+      "perr",
+      "zhari",
+      "kanta"
+    ],
+    "answer": 0,
+    "why": "chote xur koml tne wale poudho ko shak khte h."
+  },
+  {
+    "q": "poudhe ka kaun sa bhag miti se pani sokhta h?",
+    "options": [
+      "zr",
+      "ful",
+      "fl",
+      "ptti"
+    ],
+    "answer": 0,
+    "why": "zr poudhe ko miti me pkrr kr rkhti h xur pani sokhti h."
+  },
+  {
+    "q": "surz ki roshni me poudhe ke liye bhozn kaun bnata h?",
+    "options": [
+      "pttiyan",
+      "zr",
+      "ful",
+      "biz"
+    ],
+    "answer": 0,
+    "why": "pttiyan surz ki roshni me poudhe ke liye bhozn bnati h."
+  },
+  {
+    "q": "poudho se hme kon si pran wayu milti h?",
+    "options": [
+      "oksizn",
+      "karbn dayoksaid",
+      "naitrozn",
+      "dhuan"
+    ],
+    "answer": 0,
+    "why": "poudhe hme xoksizn, fl, sbziyan xur xnaz dete h."
+  },
+  {
+    "q": "gay, bhains xur bkri kaise zntu h?",
+    "options": [
+      "paltu zntu",
+      "zngli zntu",
+      "zliy zntu",
+      "pkshi"
+    ],
+    "answer": 0,
+    "why": "zin zanwro ko log ghr ya khet me palte h, unhe paltu zntu khte h."
+  },
+  {
+    "q": "sher, cita xur hathi khan rhte h?",
+    "options": [
+      "zngl me",
+      "ghr me",
+      "pani me",
+      "aasman me"
+    ],
+    "answer": 0,
+    "why": "sher, cita, hathi xur bhalu zngl me rhte h, isliye inhe zngli zntu khte h."
+  },
+  {
+    "q": "inme se kaun sa zntu pani me rhta h?",
+    "options": [
+      "mchli",
+      "kbutr",
+      "hiran",
+      "kutta"
+    ],
+    "answer": 0,
+    "why": "mchli pani me rhti h xur pankho se tairti h."
+  },
+  {
+    "q": "gulab xur mhndi kis prkar ke poudhe h?",
+    "options": [
+      "zhariyan",
+      "perr",
+      "shak",
+      "ghas"
+    ],
+    "answer": 0,
+    "why": "zhariyan mdhym aakar ke poudhe hote h, zise gulab xur mhndi."
+  },
+  {
+    "q": "inme se kaun sa aasman me urrne wala pkshi h?",
+    "options": [
+      "tota",
+      "billi",
+      "bhalu",
+      "gay"
+    ],
+    "answer": 0,
+    "why": "ciriya, kbutr, tota xur mor aasman me urrne wale pkshi h."
+  }
+]
