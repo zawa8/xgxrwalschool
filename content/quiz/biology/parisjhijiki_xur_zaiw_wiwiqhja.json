@@ -1,0 +1,112 @@
+[
+  {
+    "q": "ziwdhariyo xur unke caaro xor ke pryawrn ke bic parsprik smbndho ke xdhhyyn ko kya khte hai?",
+    "options": [
+      "paristhitiki (ikolozi)",
+      "xnuwanshiki",
+      "koshika wigyan",
+      "bhugol"
+    ],
+    "answer": 0,
+    "why": "ziwon xur unke pryawrn ke smbndho ka xdhhyyn paristhitiki khlata hai."
+  },
+  {
+    "q": "paritntr me prkash snshleshn krne wale hre paudho ko kya khte hai?",
+    "options": [
+      "utpadk",
+      "upbhokta",
+      "xpghtk",
+      "prziwi"
+    ],
+    "answer": 0,
+    "why": "hre paudhe sury ki urza se bhozn bnate hai islie wey utpadk khlate hai."
+  },
+  {
+    "q": "mrit paudho xur zntuon ke xwshesho ko sddane wale sukshmziwo ko kya khte hai?",
+    "options": [
+      "xpghtk",
+      "utpadk",
+      "shakahari",
+      "prbhkshi"
+    ],
+    "answer": 0,
+    "why": "ziwanu xur kwk ztil karbnik pdartho ko sdda kr mitti me milate hai, inhe xpghtk khte hai."
+  },
+  {
+    "q": "paritntr me urza ka prwah kaisa hota hai?",
+    "options": [
+      "sdaiv ekdishiy",
+      "dwishiy",
+      "ckriy",
+      "shuny"
+    ],
+    "answer": 0,
+    "why": "urza sury se utpadk xur phir upbhokta ki xor kevl ek disha me bwhti hai."
+  },
+  {
+    "q": "linqeman ke 10 prtishat niym ke xnusar ek poshi str se xgle poshi str me kitni urza zati hai?",
+    "options": [
+      "kevl 10 prtishat",
+      "90 prtishat",
+      "50 prtishat",
+      "100 prtishat"
+    ],
+    "answer": 0,
+    "why": "linqeman ke niym ke xnusar xgle poshi str me kevl 10 prtishat urza hi sthanantrit hoti hai."
+  },
+  {
+    "q": "inme se kaun sa paritntr ka xzaiwik ghtk hai?",
+    "options": [
+      "prkash, tapman xur zl",
+      "hre paudhe",
+      "shakahari ziw",
+      "ziwanu xur kwk"
+    ],
+    "answer": 0,
+    "why": "prkash, tapman, zl, wayu xur mrda nirziw (xzaiwik) ghtk hai."
+  },
+  {
+    "q": "prthwi pr payi zane wali ziw-zntuon xur paudho ki wibhinn przatiyo ki smrddhta ko kya khte hai?",
+    "options": [
+      "zaiw wiwiddhta",
+      "prdushn",
+      "xnuwanshikta",
+      "shwsn"
+    ],
+    "answer": 0,
+    "why": "kisi kshetr me paye zane wale ziwon ki wibhinn przatiyo ko zaiw wiwiddhta khte hai."
+  },
+  {
+    "q": "rashtriy udhyan xur wnyziw xbhayarny zaiw wiwiddhta snrkshn ke kis trike ke udahrn hai?",
+    "options": [
+      "sw-sthane snrkshn",
+      "bahy-sthane snrkshn",
+      "kritrim snrkshn",
+      "prayogshala snrkshn"
+    ],
+    "answer": 0,
+    "why": "ziwon ko unke prakrtik xawas me hi bca kr rkhna sw-sthane (in-situ) snrkshn khlata hai."
+  },
+  {
+    "q": "cidiyaghr xur biz baink kis prkar ke snrkshn ke udahrn hai?",
+    "options": [
+      "bahy-sthane snrkshn",
+      "sw-sthane snrkshn",
+      "prakrtik wn",
+      "paritntr"
+    ],
+    "answer": 0,
+    "why": "ziwon ko unke prakrtik xawas se bahr surkshit sthan pr rkhna bahy-sthane (ex-situ) snrkshn hai."
+  },
+  {
+    "q": "khadhy shrnkhla me shakahari ziw kis poshi str pr aate hai?",
+    "options": [
+      "prathmik upbhokta (dusra poshi str)",
+      "utpadk (phla poshi str)",
+      "xpghtk",
+      "shirsh mansahari"
+    ],
+    "answer": 0,
+    "why": "paudho ko khane wale shakahari ziw prathmik upbhokta hote hai."
+  }
+]
