@@ -1,0 +1,112 @@
+[
+  {
+    "q": "wstuon ke su-pribhashit sngrh ko kya khte hai?",
+    "options": [
+      "smuccy",
+      "fln",
+      "awiyuh",
+      "sarnik"
+    ],
+    "answer": 0,
+    "why": "wstuon ke su-pribhashit sngrh ko smuccy (set) khte hai."
+  },
+  {
+    "q": "smuccy ke prtyek sdsy ko kya kha zata hai?",
+    "options": [
+      "xwyw",
+      "prant",
+      "prisar",
+      "ghat"
+    ],
+    "answer": 0,
+    "why": "smuccy ke bhitri likhe gye sdsyo ko uske xwyw (elements) khte hai."
+  },
+  {
+    "q": "zis smuccy me ek bhi xwyw nhi hota use kya khte hai?",
+    "options": [
+      "rikt smuccy",
+      "primit smuccy",
+      "xprimit smuccy",
+      "ekl smuccy"
+    ],
+    "answer": 0,
+    "why": "bina kisi xwyw wale smuccy ko rikt smuccy { } ya phi khte hai."
+  },
+  {
+    "q": "prakrtik snkhyaon ka smuccy {1, 2, 3, ...} kis prkar ka smuccy hai?",
+    "options": [
+      "xprimit smuccy",
+      "primit smuccy",
+      "rikt smuccy",
+      "ekl smuccy"
+    ],
+    "answer": 0,
+    "why": "prakrtik snkhyae xnnj hoti hai, islie yh xprimit smuccy hai."
+  },
+  {
+    "q": "yadi a = {1, 2, 3} xur b = {3, 4, 5} hai, to smmiln (a u b) kya hoga?",
+    "options": [
+      "{1, 2, 3, 4, 5}",
+      "{3}",
+      "{1, 2}",
+      "{4, 5}"
+    ],
+    "answer": 0,
+    "why": "smmiln (a u b) me dono smuccyo ke sbhi xwywo ko ek bar likha zata hai."
+  },
+  {
+    "q": "yadi a = {1, 2, 3} xur b = {3, 4, 5} hai, to srwnisht (a n b) kya hoga?",
+    "options": [
+      "{3}",
+      "{1, 2, 3, 4, 5}",
+      "{1, 5}",
+      "{ }"
+    ],
+    "answer": 0,
+    "why": "srwnisht (a n b) me kevl dono smuccyo ke ubhynishth (sman) xwyw aate hai."
+  },
+  {
+    "q": "smuccy ko kin koshthko ke xndr likha zata hai?",
+    "options": [
+      "mzle koshthk { }",
+      "chote koshthk ( )",
+      "bdde koshthk [ ]",
+      "rekha koshthk"
+    ],
+    "answer": 0,
+    "why": "roster rup me smuccy ke xwywo ko mzle koshthk { } ke bhitri likha zata hai."
+  },
+  {
+    "q": "zis smuccy me xwywo ki snkhya nishcit xur ginne yogy hoti hai use kya khte hai?",
+    "options": [
+      "primit smuccy",
+      "xprimit smuccy",
+      "rikt smuccy",
+      "srwatrik smuccy"
+    ],
+    "answer": 0,
+    "why": "nishcit xwywo wale smuccy ko primit smuccy khte hai."
+  },
+  {
+    "q": "yadi kisi smuccy me n xwyw hai, to uske kul upsmuccyo ki snkhya kitni hogi?",
+    "options": [
+      "2^n",
+      "n^2",
+      "2n",
+      "n + 2"
+    ],
+    "answer": 0,
+    "why": "n xwywo wale smuccy ke kul upsmuccyo ki snkhya 2^n hoti hai."
+  },
+  {
+    "q": "kisi wishesh smbndh ko fln (fnkshn) kb kha zata hai?",
+    "options": [
+      "zb smuccy a ke prtyek xwyw ka smuccy b me kevl ek hi prtibimb ho",
+      "zb a rikt ho",
+      "zb b rikt ho",
+      "zb koi smbndh n ho"
+    ],
+    "answer": 0,
+    "why": "fln me prant ke hr xwyw ka sah-prant me ek xdwitiy prtibimb hota hai."
+  }
+]
