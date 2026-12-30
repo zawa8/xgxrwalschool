@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bhrt ki razdhani kya hai?",
+    "options": [
+      "nyi dilli",
+      "mumbai",
+      "kolkata",
+      "cennai"
+    ],
+    "answer": 0,
+    "why": "hmare desh bhrt ki razdhani nyi dilli hai."
+  },
+  {
+    "q": "kshetrfl ki drshti se bhrt wishw ka kaun sa sbse bdda desh hai?",
+    "options": [
+      "satwa",
+      "phla",
+      "dusra",
+      "dsawa"
+    ],
+    "answer": 0,
+    "why": "kshetrfl ke xadhar pr bhrt wishw ka satwa sbse bdda desh hai."
+  },
+  {
+    "q": "bhrt me kul kitne razy xur kendr shasit prdesh hai?",
+    "options": [
+      "28 razy xur 8 kendr shasit prdesh",
+      "29 razy xur 7 kendr shasit prdesh",
+      "25 razy xur 5 kendr shasit prdesh",
+      "30 razy xur 9 kendr shasit prdesh"
+    ],
+    "answer": 0,
+    "why": "prshasnik wywstha ke lie bhrt ko 28 razy xur 8 kendr shasit prdesho me banta gya hai."
+  },
+  {
+    "q": "kshetrfl ki drshti se bhrt ka sbse bdda razy kaun sa hai?",
+    "options": [
+      "razsthan",
+      "mdhy prdesh",
+      "mharashtr",
+      "uttr prdesh"
+    ],
+    "answer": 0,
+    "why": "razsthan kshetrfl ke xadhar pr bhrt ka sbse bdda razy hai."
+  },
+  {
+    "q": "kshetrfl ki drshti se bhrt ka sbse chota razy kaun sa hai?",
+    "options": [
+      "gowa",
+      "sikkim",
+      "tripura",
+      "keral"
+    ],
+    "answer": 0,
+    "why": "gowa kshetrfl ke xadhar pr bhrt ka sbse chota razy hai."
+  },
+  {
+    "q": "bhrt ke uttr me kaun si prwt shrnkhla sthit hai?",
+    "options": [
+      "himaly prwt",
+      "xrawli prwt",
+      "windhyacl prwt",
+      "nilgiri prwt"
+    ],
+    "answer": 0,
+    "why": "bhrt ke uttr me wishal himaly prwt shrnkhla sthit hai."
+  },
+  {
+    "q": "bhrt ke pshcim me kaun sa sagr sthit hai?",
+    "options": [
+      "xrb sagr",
+      "bngal ki khaddi",
+      "lal sagr",
+      "kala sagr"
+    ],
+    "answer": 0,
+    "why": "bhrt ke pshcim me xrb sagr xur purw me bngal ki khaddi sthit hai."
+  },
+  {
+    "q": "bhrt ka rashtriy pshu kaun sa hai?",
+    "options": [
+      "bagh",
+      "sher",
+      "hathi",
+      "hiran"
+    ],
+    "answer": 0,
+    "why": "bhrt ka rashtriy pshu bagh (tiger) hai."
+  },
+  {
+    "q": "bhrt ka rashtriy pkshi kaun sa hai?",
+    "options": [
+      "mor",
+      "tota",
+      "koyla",
+      "hns"
+    ],
+    "answer": 0,
+    "why": "bhrt ka rashtriy pkshi mor (peacock) hai."
+  },
+  {
+    "q": "bhrt ka rashtriy pushp kaun sa hai?",
+    "options": [
+      "kml",
+      "gulab",
+      "genda",
+      "surzmukhi"
+    ],
+    "answer": 0,
+    "why": "bhrt ka rashtriy pushp kml (lotus) hai."
+  }
+]
