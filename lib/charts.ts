@@ -198,4 +198,28 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "ews/hmare_shrir_ke_xng": {
+    kind: "cards",
+    sections: [
+      {
+        title: "panc gyanendriyan",
+        cards: [
+          { text: "aakhen", note: "dekhna", pic: { emoji: "\u{1F441}\uFE0F" } },
+          { text: "kan", note: "sunna", pic: { emoji: "\u{1F442}" } },
+          { text: "nak", note: "sunghna", pic: { emoji: "\u{1F443}" } },
+          { text: "zibh", note: "swad lena", pic: { emoji: "\u{1F445}" } },
+          { text: "twca", note: "chukr mhhsus", pic: { emoji: "\u{270B}" } },
+        ],
+      },
+      {
+        title: "xndr ke xng",
+        cards: [
+          { text: "dimag", note: "socna", pic: { emoji: "\u{1F9E0}" } },
+          { text: "dil", note: "dhrkna", pic: { emoji: "\u{2764}\uFE0F" } },
+          { text: "fefre", note: "sans lena", pic: { emoji: "\u{1FAC1}" } },
+          { text: "dant", note: "brsh kren", pic: { emoji: "\u{1F9B7}" } },
+        ],
+      },
+    ],
+  },
 };
