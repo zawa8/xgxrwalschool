@@ -1,0 +1,41 @@
+qwighaj smikrn
+
+aiesa smikrn zisme cr x ki xdhikjm ghaj 2 ho, use qwighaj smikrn kvje h. qwighaj smikrn ka mank rup ax^2 + bx + c = 0 hoja h, zvan a, b xur c wasjwik snkhyaen h jvha a != 0 h. uqahrn ke liye, 2x^2 + 3x - 5 = 0 ek qwighaj smikrn h, zisme a = 2, b = 3 xur c = -5 h.
+
+kisi qwighaj smikrn ke mul ya hvl njkalne ki mukhy jhin widhiyan h: gunnkhnd widhi, purn wrg bnakr hvl krna, xur qwighaji sujr (shriqvracary sujr). qwighaji sujr ke xnusar, x = (-b +- sqrt(b^2 - 4ac)) / 2a hoja h. is sujr me b^2 - 4ac ko smikrn ka wiwikjkr (d) kvje h, zo mulon ki prikriji bjaja h.
+
+yqi wiwikjkr d > 0 ho, jo smikrn ke qo bhinn wasjwik mul hoje h. yqi d = 0 ho, jo qo brabr wasjwik mul hoje h. xur yqi d < 0 ho, jo koi wasjwik mul nhi hoja h. qnik ziwn me kshetrfl, gji xur aayu se smbnqij smsyon ko hvl krne ke liye qwighaj smikrn ka upyog kiya zaja h.
+
+shbqarjh
+qwighaj smikrn : ax^2 + bx + c = 0 ke rup ka smikrn, zvan a != 0
+wiwikjkr : b^2 - 4ac ka man, zo mulon ki prikriji bjaja h
+mul : cr x ke we man zo qwighaj smikrn ko snjusht krje h
+qwighaji sujr : x = (-b +- sqrt(b^2 - 4ac)) / 2a
+mank rup : cr ki ghaj ke gvtje crm me likha gya smikrn
+
+rikj sjhan bhriye
+1. qwighaj smikrn me cr ki xdhikjm ghaj _______ hoji h. (2)
+2. qwighaj smikrn ka mank rup ax^2 + bx + c = _______ hoja h. (0)
+3. b^2 - 4ac ko qwighaj smikrn ka _______ kvje h. (wiwikjkr)
+4. yqi d = 0 ho, jo smikrn ke qo _______ wasjwik mul hoje h. (brabr)
+5. x^2 - 9 = 0 ke mul 3 xur _______ h. (-3)
+
+svi milan kizie
+1. d > 0 -> qo bhinn wasjwik mul
+2. d = 0 -> qo brabr wasjwik mul
+3. d < 0 -> koi wasjwik mul nhi
+4. x^2 - 5x + 6 = 0 -> mul 2 xur 3
+5. ax^2 + bx + c = 0 -> mank rup
+
+kuestion xur ans
+prshn 1: qwighaj smikrn kise kvje h?
+ujjr: wvh smikrn zise ax^2 + bx + c = 0 ke rup me likha za skja h, zvan a, b, c wasjwik snkhyaen h xur a != 0 h, qwighaj smikrn kvlaja h.
+
+prshn 2: smikrn x^2 - 4x + 4 = 0 ka wiwikjkr njkalie.
+ujjr: yhan a = 1, b = -4, c = 4 h, isliye d = b^2 - 4ac = (-4)^2 - 4(1)(4) = 16 - 16 = 0.
+
+prshn 3: gunnkhnd widhi se x^2 - 5x + 6 = 0 ke mul njkalie.
+ujjr: x^2 - 3x - 2x + 6 = 0, x(x - 3) - 2(x - 3) = 0, (x - 3)(x - 2) = 0, xrjhat mul 3 xur 2 h.
+
+prshn 4: yqi kisi qwighaj smikrn ka wiwikjkr -5 h, jo uske mul kaise honge?
+ujjr: kyonki d = -5 < 0 h, isliye smikrn ka koi wasjwik mul nhi hoga.
