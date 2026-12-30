@@ -1,0 +1,112 @@
+[
+  {
+    "q": "snkhyaon ki aisi suci zisme lgatar pdo ka xntr sman ho, use kya khte h?",
+    "options": [
+      "smantr shreni (a.p.)",
+      "gunottr shreni",
+      "bhupd",
+      "primiy shreni"
+    ],
+    "answer": 0,
+    "why": "smantr shreni me prtyek xgle pd xur pichle pd ka xntr hmesha ek nishcit snkhya hoti h."
+  },
+  {
+    "q": "smantr shreni ke prthm pd ko kis xkshr se drshaya zata h?",
+    "options": [
+      "a",
+      "d",
+      "n",
+      "l"
+    ],
+    "answer": 0,
+    "why": "smantr shreni ke sbse phle pd ko 'a' se likha zata h."
+  },
+  {
+    "q": "do lgatar pdo ke bic ke nishcit xntr ko kya khte h?",
+    "options": [
+      "sarw xntr (d)",
+      "prthm pd (a)",
+      "xntim pd (l)",
+      "yogfl (s)"
+    ],
+    "answer": 0,
+    "why": "do lgatar pdo ka xntr (a2 - a1) sarw xntr 'd' khlata h."
+  },
+  {
+    "q": "smantr shreni ka n-wa pd (an) nikalne ka sutr kya h?",
+    "options": [
+      "a + (n - 1)d",
+      "a + nd",
+      "a - (n - 1)d",
+      "2a + (n - 1)d"
+    ],
+    "answer": 0,
+    "why": "n-wa pd nikalne ke liye an = a + (n - 1)d sutr ka upyog hota h."
+  },
+  {
+    "q": "smantr shreni 4, 9, 14, 19... ka sarw xntr (d) kitna h?",
+    "options": [
+      "5",
+      "4",
+      "-5",
+      "9"
+    ],
+    "answer": 0,
+    "why": "d = 9 - 4 = 5 hota h."
+  },
+  {
+    "q": "smantr shreni ka sarw xntr (d) kaisa ho skta h?",
+    "options": [
+      "dhnatmk, rinatmk ya shuny",
+      "kewl dhnatmk",
+      "kewl rinatmk",
+      "kbhi shuny nhi"
+    ],
+    "answer": 0,
+    "why": "sarw xntr 'd' dhnatmk, rinatmk ya shuny kuch bhi ho skta h."
+  },
+  {
+    "q": "smantr shreni 12, 8, 4, 0... ka sarw xntr (d) kya hoga?",
+    "options": [
+      "-4",
+      "4",
+      "12",
+      "0"
+    ],
+    "answer": 0,
+    "why": "d = 8 - 12 = -4 hota h."
+  },
+  {
+    "q": "a.p. 3, 6, 9, 12... ka 8-wa pd kya hoga?",
+    "options": [
+      "24",
+      "21",
+      "27",
+      "18"
+    ],
+    "answer": 0,
+    "why": "a8 = 3 + (8 - 1) x 3 = 3 + 21 = 24."
+  },
+  {
+    "q": "smantr shreni ke phle n pdo ka yog (sn) nikalne ka sutr kya h?",
+    "options": [
+      "(n / 2) x [2a + (n - 1)d]",
+      "n x [2a + (n - 1)d]",
+      "(n / 2) x [a + (n - 1)d]",
+      "a + (n - 1)d"
+    ],
+    "answer": 0,
+    "why": "phle n pdo ke yog ka sutr sn = (n / 2) x [2a + (n - 1)d] hota h."
+  },
+  {
+    "q": "ydi prthm pd 'a' xur xntim pd 'l' gyat ho, to n pdo ka yog kya hoga?",
+    "options": [
+      "(n / 2) x (a + l)",
+      "n x (a + l)",
+      "(n / 2) x (l - a)",
+      "a + l"
+    ],
+    "answer": 0,
+    "why": "xntim pd 'l' hone pr yog sn = (n / 2) x (a + l) hota h."
+  }
+]
