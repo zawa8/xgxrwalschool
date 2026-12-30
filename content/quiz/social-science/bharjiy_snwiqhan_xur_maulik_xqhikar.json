@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi desh ko clane ke lie bnaye gye buniyadi niymo xur kanuno ke sngrh ko kya khte hai?",
+    "options": [
+      "snwidhan",
+      "bzt",
+      "itihas",
+      "bhugol"
+    ],
+    "answer": 0,
+    "why": "desh ke srwocca kanuno xur niymo ke sngrh ko snwidhan khte hai."
+  },
+  {
+    "q": "bhrt ka snwidhan kis tarikh ko puri trh lagu hua tha?",
+    "options": [
+      "26 znwri 1950",
+      "15 xgst 1947",
+      "26 nwmbr 1949",
+      "2 xktubr 1950"
+    ],
+    "answer": 0,
+    "why": "26 znwri 1950 ko bhrtiy snwidhan lagu hua xur bhrt ek gntntr bna."
+  },
+  {
+    "q": "bhrtiy snwidhan ka znk kis ko kha zata hai?",
+    "options": [
+      "doktr bhimraw xambedkr ko",
+      "mhatma gandhi ko",
+      "zwahrlal nehru ko",
+      "srdar ptel ko"
+    ],
+    "answer": 0,
+    "why": "prarup smiti ke xdhyksh doktr bhimraw xambedkr ko snwidhan ka znk khte hai."
+  },
+  {
+    "q": "bhrtiy snwidhan ne nagriko ko kitne maulik xdhikar die hai?",
+    "options": [
+      "chvh",
+      "sat",
+      "pac",
+      "aath"
+    ],
+    "answer": 0,
+    "why": "wrtman me bhrtiy nagriko ko chvh maulik xdhikar prapt hai."
+  },
+  {
+    "q": "bhrtiy snwidhan me kul kitne maulik krtwy die gye hai?",
+    "options": [
+      "11",
+      "6",
+      "10",
+      "15"
+    ],
+    "answer": 0,
+    "why": "snwidhan me nagriko ke lie 11 maulik krtwy shamil kiye gye hai."
+  },
+  {
+    "q": "gntntr (rippblik) desh ka kya xrth hota hai?",
+    "options": [
+      "rashtr ka mukhiya znta dwara cuna zata hai",
+      "raja ka beta raja bnta hai",
+      "koi kanun nhi hota",
+      "sena ka shasn hota hai"
+    ],
+    "answer": 0,
+    "why": "gntntr me desh ka srwocca pddhikari wnshanugt n hokr znta dwara cuna zata hai."
+  },
+  {
+    "q": "snwidhan sbha ki prarup smiti ke xdhyksh kaun the?",
+    "options": [
+      "doktr bhimraw xambedkr",
+      "doktr razendr prsad",
+      "subhash cndr bos",
+      "lal bhadur shastri"
+    ],
+    "answer": 0,
+    "why": "doktr bhimraw xambedkr snwidhan ki prarup smiti ke xdhyksh the."
+  },
+  {
+    "q": "bhrt ka snwidhan kb bn kr tyyar hua tha?",
+    "options": [
+      "26 nwmbr 1949 ko",
+      "26 znwri 1950 ko",
+      "15 xgst 1947 ko",
+      "26 znwri 1948 ko"
+    ],
+    "answer": 0,
+    "why": "26 nwmbr 1949 ko snwidhan sbha ne snwidhan ko xngikrt kiya tha."
+  },
+  {
+    "q": "chhuachhut ya bhedbhaw ko smapt krna kis maulik xdhikar ke xntrgat aata hai?",
+    "options": [
+      "smanta ka xdhikar",
+      "dharmik swtntrta ka xdhikar",
+      "shiksha ka xdhikar",
+      "shoshn ke wiruddh xdhikar"
+    ],
+    "answer": 0,
+    "why": "smanta ke xdhikar ke tht kanun ke samne sbhi nagrik brabr hai."
+  },
+  {
+    "q": "26 znwri ko hm kis rashtriy prw ke rup me mnate hai?",
+    "options": [
+      "gntntr diws",
+      "swtntrta diws",
+      "gandhi zynti",
+      "shikshk diws"
+    ],
+    "answer": 0,
+    "why": "26 znwri 1950 ko snwidhan lagu hone ki khushi me gntntr diws mnaya zata hai."
+  }
+]
