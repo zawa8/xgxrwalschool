@@ -87,6 +87,16 @@ const BIOLOGY_BY_CLASS: Record<number, string[]> = {
   11: ["paqp_zgt_ka_wrgikrn", "prkash_snshleshn_xur_shwsn"],
   12: ["xnuwanshiki_xur_mendel_ke_niym", "parisjhijiki_xur_zaiw_wiwiqhja"],
 };
+const MATHS_BY_CLASS: Record<number, string[]> = {
+  5: ["bhinn_xur_qshmlw", "kshetrfl_xur_primap"],
+  6: ["purnank", "xnupaj_xur_smanupaj"],
+  7: ["primiy_snkhyaen", "ghajank_xur_ghaj"],
+  8: ["ek_cr_wale_rkhik_smikrn", "wrg_xur_wrgmul"],
+  9: ["snkhya_pqqhji", "bvupq"],
+  10: ["qwighaj_smikrn", "smanjr_shreniya"],
+  11: ["smuccy_xur_fln", "jrikonmiji_fln"],
+  12: ["xwklz_xur_smakln", "awiyuh_xur_sarnik"],
+};
 const hindi = (withGrammar: boolean, classNum?: number) => {
   const readerLessons = classNum ? READER_BY_CLASS[classNum] : undefined;
   const chapters: Chapter[] = [];
@@ -129,7 +139,7 @@ const little = (grammar: boolean, chartList: string[], classNum?: number) => [
 ];
 // class 5-10 (class 9-10: science is split into physics / kemistry / biology; class 9 kemistry has the xnion kxtion chart)
 const middle = (n: number) => [
-  subject("mxths5"),
+  subject("mxths5", MATHS_BY_CLASS[n]?.length ? [chapter("mxths5", "gnij", MATHS_BY_CLASS[n])] : []),
   subject("gnit4"),
   ...(n >= 9
     ? [
@@ -147,7 +157,9 @@ const middle = (n: number) => [
 ];
 // class 11-12
 const senior = (n: number) => [
-  ...["xccountxncy", "economics", "mxths5", "gnit4", "python", "ai", "computer"].map((t) => subject(t)),
+  ...["xccountxncy", "economics"].map((t) => subject(t)),
+  subject("mxths5", MATHS_BY_CLASS[n]?.length ? [chapter("mxths5", "gnij", MATHS_BY_CLASS[n])] : []),
+  ...["gnit4", "python", "ai", "computer"].map((t) => subject(t)),
   subject("physics", PHYSICS_BY_CLASS[n]?.length ? [chapter("physics", "bhautiki", PHYSICS_BY_CLASS[n])] : []),
   subject("chemistry", CHEMISTRY_BY_CLASS[n]?.length ? [chapter("chemistry", "rsayn", CHEMISTRY_BY_CLASS[n])] : []),
   subject("biology", BIOLOGY_BY_CLASS[n]?.length ? [chapter("biology", "ziw wigyan", BIOLOGY_BY_CLASS[n])] : []),
