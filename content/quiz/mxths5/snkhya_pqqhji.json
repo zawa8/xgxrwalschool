@@ -1,0 +1,112 @@
+[
+  {
+    "q": "sbhi primiy xur xprimiy snkhyaon ke smuh ko kya khte h?",
+    "options": [
+      "wastwik snkhyaen",
+      "prakrit snkhyaen",
+      "purn snkhyaen",
+      "bhaziy snkhyaen"
+    ],
+    "answer": 0,
+    "why": "primiy xur xprimiy dono snkhyaon ko milakr wastwik snkhyaen bnti h."
+  },
+  {
+    "q": "inme se kaun si ek xprimiy snkhya h?",
+    "options": [
+      "sqrt(2)",
+      "sqrt(4)",
+      "sqrt(9)",
+      "0.5"
+    ],
+    "answer": 0,
+    "why": "2 ek purn wrg nhi h, isliye sqrt(2) ko p/b ke rup me nhi likha za skta xur yvh xprimiy h."
+  },
+  {
+    "q": "do primiy snkhyaon ke bic kitni primiy snkhyaen hoti h?",
+    "options": [
+      "xprimit rup se xnek",
+      "kewl ek",
+      "shuny",
+      "kewl do"
+    ],
+    "answer": 0,
+    "why": "kisi bhi do primiy snkhyaon ke bic xsnkhy primiy snkhyaen sthit hoti h."
+  },
+  {
+    "q": "pi kaisi snkhya h?",
+    "options": [
+      "xprimiy snkhya",
+      "primiy snkhya",
+      "purnank",
+      "prakrit snkhya"
+    ],
+    "answer": 0,
+    "why": "pi ka dshmlw prsar xnwshani xnawrti hota h, isliye pi ek xprimiy snkhya h."
+  },
+  {
+    "q": "3/4 ka dshmlw prsar kaisa hoga?",
+    "options": [
+      "shant",
+      "xnwshani aawrti",
+      "xnwshani xnawrti",
+      "xpribhashit"
+    ],
+    "answer": 0,
+    "why": "3 ko 4 se bhag dene pr 0.75 aata h xur sheshfl shuny ho zata h, xth yvh shant h."
+  },
+  {
+    "q": "xprimiy snkhyaon ka dshmlw prsar hmesha kaisa hota h?",
+    "options": [
+      "xnwshani xnawrti",
+      "shant",
+      "xnwshani aawrti",
+      "purnank"
+    ],
+    "answer": 0,
+    "why": "xprimiy snkhyaon ka dshmlw prsar n to rukta h xur n hi koi xnk smuh dohrata h."
+  },
+  {
+    "q": "1 / sqrt(3) ke hr ka primiykrn krne pr kya prapt hoga?",
+    "options": [
+      "sqrt(3) / 3",
+      "3 / sqrt(3)",
+      "1 / 3",
+      "sqrt(3)"
+    ],
+    "answer": 0,
+    "why": "xnsh xur hr ko sqrt(3) se guna krne pr sqrt(3) / 3 prapt hota h."
+  },
+  {
+    "q": "sqrt(16) kaisi snkhya h?",
+    "options": [
+      "primiy snkhya",
+      "xprimiy snkhya",
+      "rinatmk snkhya",
+      "kalpnik snkhya"
+    ],
+    "answer": 0,
+    "why": "sqrt(16) = 4 hota h, zise 4/1 likha za skta h, isliye yvh primiy snkhya h."
+  },
+  {
+    "q": "1/3 ka dshmlw prsar kaisa hota h?",
+    "options": [
+      "xnwshani aawrti",
+      "shant",
+      "xnwshani xnawrti",
+      "shuny"
+    ],
+    "answer": 0,
+    "why": "1/3 = 0.333... me 3 ki punrawritti hoti rhti h, xth yvh xnwshani aawrti h."
+  },
+  {
+    "q": "ek primiy xur ek xprimiy snkhya ka yog hmesha kaisa hota h?",
+    "options": [
+      "xprimiy snkhya",
+      "primiy snkhya",
+      "purn snkhya",
+      "shuny"
+    ],
+    "answer": 0,
+    "why": "kisi primiy snkhya me xprimiy snkhya zorne ya ghatane pr hmesha xprimiy snkhya hi milti h."
+  }
+]
