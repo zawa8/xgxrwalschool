@@ -1,0 +1,41 @@
+primiy snkhyaen
+
+pichli kkshao me hmne prakrij snkhyaen, purn snkhyaen, purnank xur bhinno ke bare me prha h. zis prkar purnank me rinajmk snkhyaen shamil hoji h, usi prkar bhinno me bhi rinajmk man ki aawshykja prji h. uqahrn ke liye, smunqr jl se 3/4 kilomitr nice ki gvhrayi ko -3/4 se qrshaya zaja h. aisi snkhyaon ko smzvhne ke liye primiy snkhyaon ka upyog kiya zaja h.
+
+koi bhi snkhya zise p/q ke rup me likha za skja h, zvhn p xur q purnank h jvha q shuny ke brabr nhi h (q != 0), use primiy snkhya kvje h. uqahrn ke liye, 2/3, -4/5, 7/-9 xur 0 primiy snkhyaen h. svbi purnank xur bhinn primiy snkhyaen hoje h, kyonki kisi bhi purnank zise 5 ko 5/1 ke rup me likha za skja h. shuny bhi ek primiy snkhya h kyonki ise 0/1 likha za skja h.
+
+zvb kisi primiy snkhya ke xnsh xur hr ka mvhjjm smapwrjyk (h.c.f.) 1 ho xur uska hr dhnajmk ho, jo use mank rup kvje h. uqahrn ke liye, -12/18 ka mank rup -2/3 hoga. sman hr wali qo primiy snkhyaon ko zorne ya gvtane ke liye unke xnsho ko zora ya gvtaya zaja h xur hr wvhi rvhja h. guna krje smy xnsh ko xnsh se xur hr ko hr se guna kiya zaja h, zvbki bhag krne ke liye qusri snkhya ke wiyujkrm se guna krje h.
+
+shbqarjh
+primiy snkhya : wvh snkhya zise p/q ke rup me likha za ske, zvhn q != 0
+mank rup : primiy snkhya ka wvh srljm rup zisme hr dhnajmk ho xur koi ubynisht gunnkhnd n ho
+dhnajmk primiy snkhya : ziska xnsh xur hr dono dhnajmk ya dono rinajmk ho
+rinajmk primiy snkhya : ziske xnsh xur hr me se koi ek rinajmk ho
+wiyujkrm : kisi snkhya ka ulta rup, zise a/b ka wiyujkrm b/a
+
+rikj sjhan bhriye
+1. koi bhi snkhya zise p/q ke rup me likha za ske, zvhn q != _______ ho, primiy snkhya kvlaji h. (0)
+2. svbi purnank xur bhinn _______ snkhyaen hoji h. (primiy)
+3. -6/9 ka mank rup _______ hoga. (-2/3)
+4. 3/5 ka wiyujkrm _______ hoja h. (5/3)
+5. shuny ek _______ snkhya h. (primiy)
+
+svi milan kizie
+1. 4/7 ka wiyujkrm -> 7/4
+2. -8/12 ka mank rup -> -2/3
+3. 0/5 ka man -> 0
+4. (-3)/(-5) -> dhnajmk primiy snkhya
+5. 2/9 + 5/9 -> 7/9
+
+kuestion xur ans
+prshn 1: primiy snkhya kise kvje h?
+ujjr: wvh snkhya zise p/q ke rup me likha za skja h, zvhn p xur q purnank h xur q shuny ke brabr nhi h, use primiy snkhya kvje h.
+
+prshn 2: kya 0 ek primiy snkhya h?
+ujjr: han, 0 ek primiy snkhya h kyonki ise 0/1 ke rup me likha za skja h, zvhn hr 1 shuny ke brabr nhi h.
+
+prshn 3: -15/25 ko mank rup me likhie.
+ujjr: -15 xur 25 dono ko 5 se bhag qene pr mank rup -3/5 prapj hoga.
+
+prshn 4: 2/3 xur 4/5 ka gunnfl njkalie.
+ujjr: xnsh ka guna (2 x 4 = 8) xur hr ka guna (3 x 5 = 15) krne pr gunnfl 8/15 prapj hoga.
