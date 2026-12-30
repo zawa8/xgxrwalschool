@@ -1,0 +1,41 @@
+purnank
+
+qnik ziwn me hm bvhuj si snkhyaon ka upyog krje h. zvb hm kisi cij ko ginje h, jo 1, 2, 3, 4... zisi prakrij snkhyaon ka upyog krje h. yqi in snkhyaon me shuny (0) ko bhi shamil kr liya zaye, jo ye purn snkhyaen (0, 1, 2, 3...) kvlaji h. lekin bvhuj si sjhijiyon me hme shuny se choti snkhyaon ki bhi zrrj prji h, zise jampan ka shuny digri se nice zana ya bank khaje se rashi nikalna.
+
+shuny se bri snkhyaon ko dhnajmk snkhyaen (+1, +2, +3...) xur shuny se choti snkhyaon ko rinajmk snkhyaen (-1, -2, -3...) kvje h. dhnajmk snkhyaon, shuny xur rinajmk snkhyaon ke smuh ko purnank kvje h. snkhya rekha pr shuny ko bic me rkha zaja h, uske qayi or dhnajmk purnank xur bayi or rinajmk purnank hije h.
+
+snkhya rekha pr kisi bhi snkhya ke qayi or zane pr snkhya ka man brvja h, xur bayi or zane pr snkhya ka man gvtja h. isliye 0 svbi rinajmk purnanko se bra hoja h, xur -1 svbi xny rinajmk purnanko (-2, -3, -4...) me svbse bra hoja h. qo purnanko ko zorje smy yqi dono ke cihvn sman h, jo unhe zorkr wvhi cihvn lga qiya zaja h. yqi cihvn xlg-xlg h, jo bre snkhyajmk man me se chote man ko gvtakr bri snkhya ka cihvn lgaje h.
+
+shbqarjh
+purnank : dhnajmk snkhyaon, shuny xur rinajmk snkhyaon ka smuh
+dhnajmk : shuny se bri snkhyaen zinke aage (+) ka cihvn hoja h
+rinajmk : shuny se choti snkhyaen zinke aage (-) ka cihvn hoja h
+snkhya rekha : wvh rekha zis pr purnanko ko brabr quri pr qrshaya zaja h
+shuny : n dhnajmk xur n hi rinajmk purnank
+
+rikj sjhan bhriye
+1. shuny se choti snkhyaon ko _______ purnank kvje h. (rinajmk)
+2. snkhya rekha pr shuny ke _______ or dhnajmk purnank hije h. (qayi)
+3. svbi rinajmk purnanko me _______ svbse bra hoja h. (-1)
+4. shuny n jo dhnajmk h xur n hi _______. (rinajmk)
+5. (+5) + (-3) ka man _______ hoja h. (+2)
+
+svi milan kizie
+1. 0 se choti snkhya -> rinajmk purnank
+2. 0 se bri snkhya -> dhnajmk purnank
+3. 1, 2, 3, 4... -> prakrij snkhyaen
+4. 0, 1, 2, 3... -> purn snkhyaen
+5. (-4) + (-2) -> -6
+
+kuestion xur ans
+prshn 1: purnank kise kvje h?
+ujjr: dhnajmk snkhyaon, shuny xur rinajmk snkhyaon ke smuh ko purnank kvje h.
+
+prshn 2: -5 xur -2 me kaun sa purnank bra h xur kyon?
+ujjr: -2 bra h, kyonki snkhya rekha pr -2, -5 ke qayi or sjhij h.
+
+prshn 3: (-7) + (+4) ko hvl kizie.
+ujjr: yhan cihvn xlg-xlg h, isliye 7 me se 4 gvtane pr 3 aayega xur bri snkhya ka cihvn (-) lgega, xrjhat ujjr -3 hoga.
+
+prshn 4: -10 ke tkik qayi or kaun sa purnank hoja h?
+ujjr: -10 ke tkik qayi or -9 hoja h.
