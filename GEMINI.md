@@ -1,45 +1,53 @@
-# xgxrwalschool — Project Rules & Progress (`zemini` branch)
+# xgxrwalschool — gemini content & curriculum guide
 
-Repo: `https://github.com` (branch: `zemini`, auto-deploys to Vercel).
+## 1. spelling & script rules (`xh23`)
+* **all lowercase only**: no capital letters anywhere in `.txt`, `.json`, or file paths.
+* **preferred `xh23` consonants (no `j`, `q`, `v` characters)**:
+  * `t` = ट (`tmatr`) and त (`trbuz`) — **`t` is preferred** (`j` is only for त, avoid `j`).
+  * `d` = ड (`doktr`) and द (`dwai`) — **`d` is preferred** (`q` is only for द, avoid `q`).
+  * `th` = ठ/थ, `dh` = ढ/ध
+  * `c` = च, `ch` = छ, `z` = ज, `zh` = झ
+  * `x` = अ (word-initial short a), `a` = आ (long आ only)
+  * `ou` = औ, `ai` / `ye` = ऐ
+* **H sound after hard/soft consonants**: use `hh` (preferable over `v`) after `k g c z t d p b s` / `kh gh ch zh th dh ph bh sh` (e.g., `bhhut`, `khhte`, `zghh`, `shhi`, `zhhaz`).
+* **exceptions**: standard english/math/code symbols inside formulas (`sqrt`, `sin`, `cos`, `tan`, `log`, `l.h.s.`, `r.h.s.`, `a.p.`) remain readable.
 
-## 1. Strict `xnglo` Spelling & Script Rules
-1. **Strictly lowercase everywhere (`no cxpitxl`):** Never use `A-Z` anywhere in `.txt` lessons, `.json` quizzes, titles, or `lib/curriculum.ts` (e.g., `s.i.`, `i = q / t`, `atp`, `dna`, `1857 ka swjnjrja sngram`).
-2. **`a` only for the long `आ` (aa) sound (`a onli used if aa sound`):**
-   - Use `a` ONLY where Hindi has an `आ` matra or `आ` vowel (e.g., `dhara`, `majrk`, `smanupaji`, `qhaju`, `zgt`, `rsaynik`, `paqp`).
-   - Never put `a` for short `अ` (use `x` at word-start like `xnu`, `xdish`, `xbhikriya`, `xqhaju`, `xnuwanshiki`, or omit inside words like `niym`, `zgt`, `prmanu`, `srl`, `smuccy`).
-3. **Two alphabets (`xh26` vs `xh23`):**
-   - **Lesson `.txt` files (`content/xnglohindi/<subject>/<slug>.txt`) → pure `xh26`:**
-     - `j` = त (`kvhje`, `hoja`, `bharj`), `q` = द (`pqarjh`, `quniya`, `qisha`), `v` = silent spacer (`rvhje`, `kvhje`, `bqqhv`), `x` = अ (`xur`, `xgar`, `xdish`), `z` = ज (`ziwn`, `zaja`, `znk`).
-     - Line 1 is the lesson title (shown in the dropdown). Include sections: explanation paragraphs, `shbqarjh`, `rikj sjhan bhriye`, `svi milan kizie`, and `kuestion xur ans`.
-   - **Quiz `.json` files (`content/quiz/<subject>/<slug>.json`) → pure `xh23`:**
-     - **NO `j`, `q`, `v` allowed** (`t` = त, `d` = द, `c` = च, `z` = ज, `x` = अ).
-     - Format: JSON array of 10 objects `[{"q": "...", "options": ["...", "...", "...", "..."], "answer": 0, "why": "..."}]` (`answer` is always `0` unless randomized; the UI shuffles options).
+## 2. file structure & format
+* **lesson text**: `content/xnglohindi/<subject>/<slug>.txt`
+  * line 1: lesson title
+  * 3 short paragraphs explaining the concept
+  * `shbdarth` (5 key terms)
+  * `rikt sthan bhriye` (5 fill-in-the-blanks with answers in parentheses)
+  * `shhi milan kizie` (5 matching pairs using `->`)
+  * `kuestion xur ans` (4 Q&As using `prshn 1:` / `uttr:`)
+* **quiz mcks**: `content/quiz/<subject>/<slug>.json`
+  * JSON array of 10 objects: `{"q": "...", "options": ["...", "...", "...", "..."], "answer": 0, "why": "..."}`
+  * always keep the correct option at index `0` (`"answer": 0`).
+* **picture charts (optional, for classes 1–4)**: `lib/charts.ts`
+  * key `"<subject>/<slug>"` with `kind: "cards"` and emoji/svg cards.
+* **curriculum wiring**: `lib/curriculum.ts`
+  * map `<SUBJECT>_BY_CLASS` to `chapter("<subject>", "<chapter_title>", <slugs>)`.
 
-## 2. Architecture & Wiring (`lib/curriculum.ts`)
-- Build script reads `content/xnglohindi/<subject>/<slug>.txt` and `content/quiz/<subject>/<slug>.json` into `lib/lessons.generated.ts`.
-- Subject folder names must match `lib/curriculum.ts` keys:
-  - Classes 1–12 Hindi: `xnglohindi`
-  - Classes 5–8 Science: `science`
-  - Classes 5–10 Social Science: `social-science`
-  - Classes 9–10 Chemistry: `kemistry` (keep Class 9 `xnion kxtion chart` intact!)
-  - Classes 11–12 Chemistry: `chemistry`
-  - Classes 9–12 Physics: `physics`
-  - Classes 9–12 Biology: `biology`
-  - Classes 5–12 Maths: `mxths5`
+## 3. completed subjects
+* **`xnglohindi`**: `paathmala` (classes 1–12) + `wyakrn` (classes 1–10)
+* **`science` / `physics` / `kemistry` / `biology` / `social-science`**: classes 5–12
+* **`mxths5` (`gnij`)**: classes 5–12 (16 lessons + 160 mcks)
+  * class 5: `bhinn_xur_qshmlw`, `kshetrfl_xur_primap`
+  * class 6: `purnank`, `xnupaj_xur_smanupaj`
+  * class 7: `primiy_snkhyaen`, `ghajank_xur_ghaj`
+  * class 8: `ek_cr_wale_rkhik_smikrn`, `wrg_xur_wrgmul`
+  * class 9: `snkhya_pqqhji`, `bvupq`
+  * class 10: `qwighaj_smikrn`, `smanjr_shreniya`
+  * class 11: `smuccy_xur_fln`, `jrikonmiji_fln`
+  * class 12: `xwklz_xur_smakln`, `awiyuh_xur_sarnik`
+* **`ews` (`pryawrn xdhyyn`)**: classes 1–4 (8 lessons + 80 mcks + 8 picture card charts in `lib/charts.ts`)
+  * class 1: `mera_priwar_xur_ghr`, `hmara_bhozn_xur_pani`
+  * class 2: `poudhe_xur_zntu`, `hmare_shrir_ke_xng`
+  * class 3: `yatayat_xur_sncar_ke_sadhn`, `hmare_shhayk_xur_tyohar`
+  * class 4: `pryawrn_xur_swcchta`, `mosm_xur_ritue`
 
-## 3. Completed & Live on `zemini` (68 Wired Lessons + 680 MCKs)
-- **`xnglohindi` (Classes 1–12 `paathmala`):** 24 lessons + 240 MCKs (wired).
-- **`science` (Classes 5–8 `wigyan`):** 8 lessons + 80 MCKs (wired).
-- **`physics` (Classes 9–12 `bhautiki`):** 8 lessons + 80 MCKs (wired).
-- **`kemistry` / `chemistry` (Classes 9–12 `rsayn`):** 8 lessons + 80 MCKs (wired, plus `xnion kxtion chart`).
-- **`social-science` (Classes 5–10 `samazik wigyan`):** 12 lessons + 120 MCKs (wired).
-- **`biology` (Classes 9–12 `ziw wigyan`):** 8 lessons + 80 MCKs (wired).
-
-## 4. In Progress — Next Resume Point (`mxths5`)
-Already committed on `zemini` (not yet wired into `lib/curriculum.ts`):
-- Class 11 `mxths5`: `smuccy_xur_fln` (`.txt` + `.json` done) and `jrikonmiji_fln` (`.txt` + `.json` done).
-- Class 12 `mxths5`: `xwklz_xur_smakln` (`.txt` + `.json` done) and `awiyuh_xur_sarnik` (`.txt` + `.json` done).
-- Class 5 `mxths5`: `bhinn_xur_qshmlw.txt` (done) → **Next file to create is `content/quiz/mxths5/bhinn_xur_qshmlw.json`**, followed by Class 5 Lesson 2 and Classes 6–10 `mxths5`, then wiring `MATHS_BY_CLASS` into `lib/curriculum.ts`.
-
-## 5. Workflow Style
-- Give **one file at a time** (exact GitHub path + copy-pasteable content). Wait for user reply `d` before sending the next file.
+## 4. upcoming subjects (next in queue)
+* **`mxths`** (classes 1–4)
+* **`gnit4`** (4-fingers + 1-thumb base-5/16 math system, classes 5–12)
+* **`python`**, **`ai`**, **`computer`** (classes 11–12)
+* **`xccountxncy`**, **`economics`** (classes 11–12)
