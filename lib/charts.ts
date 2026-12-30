@@ -291,4 +291,25 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "ews/mosm_xur_ritue": {
+    kind: "cards",
+    sections: [
+      {
+        title: "tin mukhy ritue",
+        cards: [
+          { text: "grishm ritu", note: "tez dhhup xur lu", pic: { emoji: "\u{2600}\uFE0F" } },
+          { text: "wrsha ritu", note: "kale badl xur barish", pic: { emoji: "\u{1F327}\uFE0F" } },
+          { text: "shit ritu", note: "thnd xur brf", pic: { emoji: "\u{2744}\uFE0F" } },
+        ],
+      },
+      {
+        title: "mosm ke xnusar cize",
+        cards: [
+          { text: "suuti kpre", note: "grmi me", pic: { emoji: "\u{1F455}" } },
+          { text: "chata-renkot", note: "barish me", pic: { emoji: "\u{2602}\uFE0F" } },
+          { text: "uni swetr", note: "srdi me", pic: { emoji: "\u{1F9E5}" } },
+        ],
+      },
+    ],
+  },
 };
