@@ -64,14 +64,14 @@ const SCIENCE_BY_CLASS: Record<number, string[]> = {
 const PHYSICS_BY_CLASS: Record<number, string[]> = {
   9: ["gti_xur_cal", "nyutn_ke_gti_ke_niym"],
   10: ["widhyut_dhara_xur_om_ka_niym", "prkash_ka_xpwrjn_xur_lens"],
-  11: ["sdish_xur_xdish_rashiya"],
-  12: ["kulam_ka_niym_xur_widhyut_kshejr"],
+  11: ["sdish_xur_xdish_rashiya", "kary_urza_xur_shkji"],
+  12: ["kulam_ka_niym_xur_widhyut_kshejr", "cumbkjw_xur_widhyut_cumbkiy_prern"],
 };
 const CHEMISTRY_BY_CLASS: Record<number, string[]> = {
   9: ["pqarjh_ki_xwsjhae", "prmanu_xur_xnu"],
   10: ["rsaynik_xbhikriyae", "qhaju_xur_xqhaju"],
-  11: ["mol_snklpna_xur_molar_qrwyaman"],
-  12: ["wilyn_xur_sanqrja"],
+  11: ["mol_snklpna_xur_molar_qrwyaman", "rsaynik_abnqhn_xur_anwik_snrcna"],
+  12: ["wilyn_xur_sanqrja", "widhyut_rsayn_xur_sel"],
 };
 const hindi = (withGrammar: boolean, classNum?: number) => {
   const readerLessons = classNum ? READER_BY_CLASS[classNum] : undefined;
