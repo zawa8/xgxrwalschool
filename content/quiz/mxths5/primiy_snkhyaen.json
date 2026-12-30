@@ -1,0 +1,112 @@
+[
+  {
+    "q": "wvh snkhya zise p/b ke rup me likha za ske, zhan b shuny ke brabr nhi ho, kya khlati h?",
+    "options": [
+      "primiy snkhya",
+      "prakrit snkhya",
+      "xprimiy snkhya",
+      "sm snkhya"
+    ],
+    "answer": 0,
+    "why": "p/b ke rup me likhi za skne wali snkhya, zhan b != 0 ho, primiy snkhya khlati h."
+  },
+  {
+    "q": "primiy snkhya ke hr me kaun si snkhya nhi ho skti?",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "5"
+    ],
+    "answer": 0,
+    "why": "shuny se bhag dena xpribhashit hota h, isliye hr kbhi 0 nhi ho skta."
+  },
+  {
+    "q": "inme se kaun si ek dhnatmk primiy snkhya h?",
+    "options": [
+      "-3/-4",
+      "-3/4",
+      "3/-4",
+      "-5/7"
+    ],
+    "answer": 0,
+    "why": "xnsh xur hr dono rinatmk hone pr minus cihn kt zate h xur snkhya dhnatmk bn zati h."
+  },
+  {
+    "q": "-12/18 ka mank rup kya hoga?",
+    "options": [
+      "-2/3",
+      "2/3",
+      "-6/9",
+      "-4/6"
+    ],
+    "answer": 0,
+    "why": "-12 xur 18 ko unke mhttm smapwrtk 6 se bhag dene pr -2/3 prapt hota h."
+  },
+  {
+    "q": "kisi primiy snkhya ke mank rup me uska hr kaisa hona cahiye?",
+    "options": [
+      "dhnatmk",
+      "rinatmk",
+      "shuny",
+      "dshmlw"
+    ],
+    "answer": 0,
+    "why": "mank rup me hr hmesha dhnatmk hota h xur xnsh w hr ka hcf 1 hota h."
+  },
+  {
+    "q": "3/7 ka wiyutkrm kya hoga?",
+    "options": [
+      "7/3",
+      "-3/7",
+      "-7/3",
+      "3/7"
+    ],
+    "answer": 0,
+    "why": "kisi snkhya ke xnsh xur hr ko plten se uska wiyutkrm prapt hota h."
+  },
+  {
+    "q": "shuny (0) ke bare me kaun sa kthn shi h?",
+    "options": [
+      "yvh ek primiy snkhya h",
+      "yvh primiy snkhya nhi h",
+      "iska hr 0 hota h",
+      "yvh rinatmk h"
+    ],
+    "answer": 0,
+    "why": "0 ko 0/1 ke rup me likha za skta h, isliye yvh ek primiy snkhya h."
+  },
+  {
+    "q": "2/5 + 1/5 ka man kitna hoga?",
+    "options": [
+      "3/5",
+      "3/10",
+      "2/25",
+      "1/5"
+    ],
+    "answer": 0,
+    "why": "sman hr hone pr xnsho ko zora zata h: 2 + 1 = 3, xth 3/5."
+  },
+  {
+    "q": "4/9 x 2/3 ka gunnfl kya hoga?",
+    "options": [
+      "8/27",
+      "6/12",
+      "8/12",
+      "12/18"
+    ],
+    "answer": 0,
+    "why": "xnsh ko xnsh se (4 x 2 = 8) xur hr ko hr se (9 x 3 = 27) guna krne pr 8/27 milta h."
+  },
+  {
+    "q": "kisi primiy snkhya ko uske wiyutkrm se guna krne pr kya prapt hota h?",
+    "options": [
+      "1",
+      "0",
+      "-1",
+      "whi snkhya"
+    ],
+    "answer": 0,
+    "why": "kisi bhi xshuny snkhya xur uske wiyutkrm ka gunnfl hmesha 1 hota h."
+  }
+]
