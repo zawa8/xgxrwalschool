@@ -1,0 +1,51 @@
+awiyuh xur sarnik
+
+snkhyaon ya flno ke ek aayjakar krm-winyas (pnkjiyo xur sjmbho me wywsjha) ko awiyuh (metriks) kvhje h. awiyuh ko bddhe koshthk [ ] me likha zaja h.
+
+yqi kisi awiyuh me m pnkjiya xur n sjmbh ho, jo uski kohti m x n hoji h. pnkjiyo xur sjmbho ki snkhya brabr (m = n) hone pr use wrg awiyuh kvhje h.
+
+kisi awiyuh ki pnkjiyo xur sjmbho ko xaps me bqlne pr prapj awiyuh ko priwrj awiyuh (a') kvhje h.
+
+prjyek wrg awiyuh ke sath ek xqwjiy snkhya smbnqhit hoji h zise us awiyuh ka sarnik (diterminant) kvhje h xur |a| se qrshaje h. sarnik kevl wrg awiyuh ka hi nikala za skja h.
+
+shbqarjh
+
+awiyuh : snkhyaon ka aayjakar krm-winyas
+pnkji : kshijiz (addi) rekha
+sjmbh : uqhwadhr (khddi) rekha
+sarnik : wrg awiyuh se smbnqhit snkhya
+
+rikj sjhan bhriye (svayja shbq : wrg, priwrj, sarnik, m x n)
+
+1) m pnkjiyo xur n sjmbho wale awiyuh ki kohti ____ hoji h.
+ans) m x n
+
+2) zis awiyuh me pnkjiya xur sjmbh brabr ho use ____ awiyuh kvhje h.
+ans) wrg
+
+3) pnkjiyo xur sjmbho ko xaps me bqlne pr ____ awiyuh milja h.
+ans) priwrj
+
+4) ____ kevl wrg awiyuh ka hi nikala za skja h.
+ans) sarnik
+
+svi milan kizie
+
+1) m = n -> wrg awiyuh
+2) a' -> priwrj awiyuh
+3) |a| -> sarnik
+4) wikrn me 1, baki 0 -> jjsmk awiyuh (i)
+
+kuestion xur ans
+
+kuestion 1) awiyuh kise kvhje h? kohti kya hoji h?
+ans) snkhyaon ya flno ki aayjakar sarini ko awiyuh kvhje h. m pnkjiyo xur n sjmbho wale awiyuh ki kohti m x n hoji h.
+
+kuestion 2) wrg awiyuh kya hoja h?
+ans) wh awiyuh zisme pnkjiyo ki snkhya (m) sjmbho ki snkhya (n) ke brabr hoji h, wrg awiyuh kvhlaaja h.
+
+kuestion 3) priwrj awiyuh kaise bnja h?
+ans) kisi awiyuh ki sbhi pnkjiyo ko sjmbho me xur sjmbho ko pnkjiyo me bql qene pr priwrj awiyuh prapj hoja h.
+
+kuestion 4) sarnik ka man shuny (|a| = 0) hone pr awiyuh ko kya kvhje h?
+ans) zis wrg awiyuh ke sarnik ka man shuny hoja h, use xwyujkrmniy awiyuh kvhje h.
