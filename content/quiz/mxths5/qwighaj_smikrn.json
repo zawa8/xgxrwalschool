@@ -1,0 +1,112 @@
+[
+  {
+    "q": "dwighat smikrn me cr x ki xdhiktm ghat kitni hoti h?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": 0,
+    "why": "dwighat smikrn me cr ki sbse bri ghat hmesha 2 hoti h."
+  },
+  {
+    "q": "dwighat smikrn ka mank rup kya hota h?",
+    "options": [
+      "ax^2 + bx + c = 0 (zhan a != 0)",
+      "ax + b = 0",
+      "ax^3 + bx^2 + c = 0",
+      "ax^2 + b = c"
+    ],
+    "answer": 0,
+    "why": "ax^2 + bx + c = 0, zhan a, b, c wastwik snkhyaen h xur a != 0 h, dwighat smikrn ka mank rup khlata h."
+  },
+  {
+    "q": "dwighat smikrn me b^2 - 4ac ko kya khte h?",
+    "options": [
+      "wiwiktkr (d)",
+      "shunyk",
+      "gunank",
+      "sheshfl"
+    ],
+    "answer": 0,
+    "why": "b^2 - 4ac ko wiwiktkr kha zata h, zo mulon ki prikriti btata h."
+  },
+  {
+    "q": "ydi wiwiktkr d > 0 ho, to smikrn ke mul kaise honge?",
+    "options": [
+      "do bhinn wastwik mul",
+      "do brabr wastwik mul",
+      "koi wastwik mul nhi",
+      "kewl ek mul"
+    ],
+    "answer": 0,
+    "why": "d > 0 hone pr dwighat smikrn ke do xlg-xlg wastwik mul hote h."
+  },
+  {
+    "q": "ydi wiwiktkr d = 0 ho, to dwighat smikrn ke mul kaise hote h?",
+    "options": [
+      "do brabr wastwik mul",
+      "do bhinn wastwik mul",
+      "koi wastwik mul nhi",
+      "kalpnik mul"
+    ],
+    "answer": 0,
+    "why": "d = 0 hone pr dono wastwik mul aaps me brabr hote h."
+  },
+  {
+    "q": "ydi d < 0 ho, to smikrn ke kitne wastwik mul hote h?",
+    "options": [
+      "koi wastwik mul nhi",
+      "do wastwik mul",
+      "ek wastwik mul",
+      "tin wastwik mul"
+    ],
+    "answer": 0,
+    "why": "rinatmk snkhya ka wrgmul wastwik nhi hota, isliye d < 0 pr koi wastwik mul nhi milta."
+  },
+  {
+    "q": "dwighat smikrn x^2 - 16 = 0 ke mul kya honge?",
+    "options": [
+      "4 xur -4",
+      "kewl 4",
+      "8 xur -8",
+      "16 xur -16"
+    ],
+    "answer": 0,
+    "why": "x^2 = 16 -> x = +-4, xth mul 4 xur -4 h."
+  },
+  {
+    "q": "smikrn x^2 - 5x + 6 = 0 ke mul kaun se h?",
+    "options": [
+      "2 xur 3",
+      "-2 xur -3",
+      "1 xur 6",
+      "-1 xur 6"
+    ],
+    "answer": 0,
+    "why": "(x - 2)(x - 3) = 0 rkhne pr mul 2 xur 3 prapt hote h."
+  },
+  {
+    "q": "smikrn 2x^2 - 4x + 2 = 0 ka wiwiktkr (d) kitna hoga?",
+    "options": [
+      "0",
+      "16",
+      "-16",
+      "8"
+    ],
+    "answer": 0,
+    "why": "d = (-4)^2 - 4(2)(2) = 16 - 16 = 0."
+  },
+  {
+    "q": "shridhracary sutr ke xnusar x ka man kya hota h?",
+    "options": [
+      "(-b +- sqrt(b^2 - 4ac)) / 2a",
+      "(b +- sqrt(b^2 - 4ac)) / 2a",
+      "(-b +- sqrt(b^2 + 4ac)) / 2a",
+      "(-b +- sqrt(b^2 - 4ac)) / a"
+    ],
+    "answer": 0,
+    "why": "dwighati sutr me x = (-b +- sqrt(b^2 - 4ac)) / 2a hota h."
+  }
+]
