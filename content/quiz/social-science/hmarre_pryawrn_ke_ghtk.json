@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi ziwit prani ke caaro xor paye zane wale sthan, log, wstuon xur prkrti ko kya khte hai?",
+    "options": [
+      "pryawrn",
+      "saurmnql",
+      "mhasagr",
+      "mhadwip"
+    ],
+    "answer": 0,
+    "why": "ziwit prani ke caaro xor ke xawrn ko pryawrn khte hai."
+  },
+  {
+    "q": "pryawrn ke mukhy kitne ghtk hote hai?",
+    "options": [
+      "tin",
+      "do",
+      "car",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "pryawrn ke tin mukhy ghtk prakrtik, manw nirmit xur manw hai."
+  },
+  {
+    "q": "prthwi ki kthor upri prt ya thos prpti ko kya khte hai?",
+    "options": [
+      "sthlmnql",
+      "zlmnql",
+      "wayumnql",
+      "ziwmnql"
+    ],
+    "answer": 0,
+    "why": "zmin, prwt xur mitti se bni kthor prt ko sthlmnql khte hai."
+  },
+  {
+    "q": "prthwi ke caaro xor faili wayu ki ptli prt ko kya khte hai?",
+    "options": [
+      "wayumnql",
+      "sthlmnql",
+      "zlmnql",
+      "mhasagr"
+    ],
+    "answer": 0,
+    "why": "prthwi ke gurutwakarshn se bndhi wayu ki prt ko wayumnql khte hai."
+  },
+  {
+    "q": "pul, sddke, park xur imarte kis prkar ke pryawrn ke udahrn hai?",
+    "options": [
+      "manw nirmit pryawrn",
+      "prakrtik pryawrn",
+      "zlmnql",
+      "wayumnql"
+    ],
+    "answer": 0,
+    "why": "zin cizo ka nirman mnushy ne kiya hai wey manw nirmit pryawrn khlate hai."
+  },
+  {
+    "q": "pedd-paudhe xur ziw-zntu mil kr kis ka nirman krte hai?",
+    "options": [
+      "ziwmnql ka",
+      "wayumnql ka",
+      "sthlmnql ka",
+      "saurmnql ka"
+    ],
+    "answer": 0,
+    "why": "sthl, zl xur wayu ke miln wale ziwon dayi kshetr ko ziwmnql khte hai."
+  },
+  {
+    "q": "prtiwrsh wishw pryawrn diws kb mnaya zata hai?",
+    "options": [
+      "5 zun ko",
+      "15 xgst ko",
+      "26 znwri ko",
+      "2 xktubr ko"
+    ],
+    "answer": 0,
+    "why": "pryawrn snrkshn ke prti zagrukta ke lie hr sal 5 zun ko wishw pryawrn diws mnaya zata hai."
+  },
+  {
+    "q": "ndi, zhil, smudr xur mhasagr kis mndl ke bhag hai?",
+    "options": [
+      "zlmnql",
+      "sthlmnql",
+      "wayumnql",
+      "xntriksh"
+    ],
+    "answer": 0,
+    "why": "prthwi ke sbhi zl srot mil kr zlmnql bnate hai."
+  },
+  {
+    "q": "inme se kaun sa prakrtik pryawrn ka hissa hai?",
+    "options": [
+      "prwt xur ndiya",
+      "sddke",
+      "pul",
+      "udyog"
+    ],
+    "answer": 0,
+    "why": "prwt, ndiya, pedd-paudhe xur hwa prkrti dwara bnaye gye hai."
+  },
+  {
+    "q": "pryawrn shbd ka kya xrth hai?",
+    "options": [
+      "caaro xor ka xawrn",
+      "kevl xakash",
+      "kevl mitti",
+      "kevl shhr"
+    ],
+    "answer": 0,
+    "why": "pri + xawrn = pryawrn, ziska xrth caaro xor ka xawrn hota hai."
+  }
+]
