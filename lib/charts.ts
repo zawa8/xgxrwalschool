@@ -268,4 +268,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "ews/pryawrn_xur_swcchta": {
+    kind: "cards",
+    sections: [
+      {
+        title: "prdushn ke prkar",
+        cards: [
+          { text: "wayu prdushn", note: "dhhuan xur gas", pic: { emoji: "\u{1F3ED}" } },
+          { text: "zl prdushn", note: "gnda pani", pic: { emoji: "\u{1F3DE}\uFE0F" } },
+          { text: "bhhumi prdushn", note: "plastic kcra", pic: { emoji: "\u{1F5D1}\uFE0F" } },
+          { text: "dhhwni prdushn", note: "tez shor", pic: { emoji: "\u{1F4E2}" } },
+        ],
+      },
+      {
+        title: "swcchta ke upay",
+        cards: [
+          { text: "perr lgaen", note: "shuddh hwa", pic: { emoji: "\u{1F333}" } },
+          { text: "gila kcredan", note: "chilke-bhozn", pic: { emoji: "\u{1F96C}" } },
+          { text: "sukha kcredan", note: "kagz-plastic", pic: { emoji: "\u{267B}\uFE0F" } },
+          { text: "kpre ka thla", note: "no plastic", pic: { emoji: "\u{1F6CD}\uFE0F" } },
+        ],
+      },
+    ],
+  },
 };
