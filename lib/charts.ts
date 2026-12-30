@@ -168,7 +168,7 @@ export const charts: Record<string, Chart> = {
         title: "pani ke sroj",
         cards: [
           { text: "barish", note: "mukhy sroj", pic: { emoji: "\u{1F327}\uFE0F" } },
-          { text: "nqi", note: "bvhja pani", pic: { emoji: "\u{1F3DE}\uFE0F" } },
+          { text: "nqi", note: "bvja pani", pic: { emoji: "\u{1F3DE}\uFE0F" } },
           { text: "nl", note: "saf pani", pic: { emoji: "\u{1F6B0}" } },
           { text: "haqv dhona", note: "safai", pic: { emoji: "\u{1F9FC}" } },
         ],
