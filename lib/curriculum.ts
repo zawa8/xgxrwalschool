@@ -81,6 +81,12 @@ const SOCIAL_BY_CLASS: Record<number, string[]> = {
   9: ["fransisi_kranji_xur_lokjnjr", "bharj_ka_bhautik_swrup"],
   10: ["bharj_me_rashtrwaq_xur_ganqhi_yug", "snsaqhn_xur_wikas"],
 };
+const BIOLOGY_BY_CLASS: Record<number, string[]> = {
+  9: ["koshika_ziwn_ki_ikai", "ujk_xur_unke_prkar"],
+  10: ["zaiw_prkrm_xur_pacn", "shwsn_xur_priwhn_jnjr"],
+  11: ["paqp_zgt_ka_wrgikrn", "prkash_snshleshn_xur_shwsn"],
+  12: ["xnuwanshiki_xur_mendel_ke_niym", "parisjhijiki_xur_zaiw_wiwiqhja"],
+};
 const hindi = (withGrammar: boolean, classNum?: number) => {
   const readerLessons = classNum ? READER_BY_CLASS[classNum] : undefined;
   const chapters: Chapter[] = [];
@@ -132,7 +138,7 @@ const middle = (n: number) => [
           ...(n === 9 ? [chapter("kemistry", "xnion kxtion", ["xnion kxtion chart"])] : []),
           ...(CHEMISTRY_BY_CLASS[n]?.length ? [chapter("kemistry", "rsayn", CHEMISTRY_BY_CLASS[n])] : []),
         ]),
-        subject("biology"),
+        subject("biology", BIOLOGY_BY_CLASS[n]?.length ? [chapter("biology", "ziw wigyan", BIOLOGY_BY_CLASS[n])] : []),
       ]
       : [
         subject("science", SCIENCE_BY_CLASS[n]?.length ? [chapter("science", "wigyan", SCIENCE_BY_CLASS[n])] : [])]),
