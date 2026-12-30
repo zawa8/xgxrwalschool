@@ -1,0 +1,112 @@
+[
+  {
+    "q": "sman snrcna xur kary krne wali koshikaon ke smuh ko kya khte hai?",
+    "options": [
+      "utk",
+      "xng",
+      "kendrk",
+      "koshika bhitti"
+    ],
+    "answer": 0,
+    "why": "ek hi prkar ke kary krne wali koshikaon ke smuh ko utk khte hai."
+  },
+  {
+    "q": "paudho me zddo se zl xur khniz ka swwhn kaun sa utk krta hai?",
+    "options": [
+      "zailm",
+      "floym",
+      "epithiliym",
+      "peshiy utk"
+    ],
+    "answer": 0,
+    "why": "zailm utk mitti se zl xur khniz lwno ko upar pttiyo tk phucata hai."
+  },
+  {
+    "q": "paudho me pttiyo se bhozn ko sbhi bhago tk kaun sa utk phucata hai?",
+    "options": [
+      "floym",
+      "zailm",
+      "xsthi",
+      "tntrika utk"
+    ],
+    "answer": 0,
+    "why": "floym utk pttiyo dwara bnaye gye bhozn ko paudhe ke sbhi hisso me bhezta hai."
+  },
+  {
+    "q": "rkt (khun) kis prkar ka utk hai?",
+    "options": [
+      "drw snyozi utk",
+      "peshiy utk",
+      "tntrika utk",
+      "epithiliym utk"
+    ],
+    "answer": 0,
+    "why": "rkt shrir ke sbhi xngo ko xaps me zoddta hai xur pdartho ka priwhn krta hai."
+  },
+  {
+    "q": "zntu utk kitne mukhy prkar ke hote hai?",
+    "options": [
+      "car",
+      "do",
+      "tin",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "epithiliym, snyozi, peshiy xur tntrika zntu utk ke car mukhy prkar hai."
+  },
+  {
+    "q": "mstishk se shrir ke sbhi bhago tk sndesh le zane wale utk ko kya khte hai?",
+    "options": [
+      "tntrika utk",
+      "snyozi utk",
+      "zailm",
+      "floym"
+    ],
+    "answer": 0,
+    "why": "tntrika utk (nyuron) shrir me sndesho ka tezi se sncrn krta hai."
+  },
+  {
+    "q": "paudhe ki lmbai xur motai bddhane wale utk ko kya khte hai?",
+    "options": [
+      "wibhzhyotk utk",
+      "sthai utk",
+      "xsthi",
+      "rkt"
+    ],
+    "answer": 0,
+    "why": "wibhzhyotk utk ki koshikae lgatar wibhazit hokr paudhe ki wrddhi krti hai."
+  },
+  {
+    "q": "shrir me gti krane wale utk ko kya khte hai?",
+    "options": [
+      "peshiy utk",
+      "epithiliym utk",
+      "zailm",
+      "floym"
+    ],
+    "answer": 0,
+    "why": "peshiy utk ke sikuddne xur failne se hmare shrir me gti hoti hai."
+  },
+  {
+    "q": "xsthi (hddi) kis prkar ka utk hai?",
+    "options": [
+      "snyozi utk",
+      "tntrika utk",
+      "epithiliym utk",
+      "padp utk"
+    ],
+    "answer": 0,
+    "why": "xsthi ek mzbut snyozi utk hai zo shrir ko dhanca prdan krta hai."
+  },
+  {
+    "q": "shrir ki bahri xur bhitri rkshatmk prt bnane wale utk ko kya khte hai?",
+    "options": [
+      "epithiliym utk",
+      "peshiy utk",
+      "zailm",
+      "floym"
+    ],
+    "answer": 0,
+    "why": "twca xur xngo ke xastr pr epithiliym utk rksha prt bnata hai."
+  }
+]
