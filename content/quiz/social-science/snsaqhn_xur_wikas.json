@@ -1,0 +1,112 @@
+[
+  {
+    "q": "hmare pryawrn me uplbdh prtyek wstu zo hmari xawshyktao ko pura krne me pryukt ho skti hai kya khlati hai?",
+    "options": [
+      "snsadhn",
+      "kacra",
+      "prdushn",
+      "mishrn"
+    ],
+    "answer": 0,
+    "why": "xawshyktao ko pura krne wali prtyek upyogi wstu ko snsadhn khte hai."
+  },
+  {
+    "q": "ziwmndl se prapt ziwit snsadhno ko kya khte hai?",
+    "options": [
+      "zaiw snsadhn",
+      "xzaiw snsadhn",
+      "kritrim snsadhn",
+      "saur snsadhn"
+    ],
+    "answer": 0,
+    "why": "mnushy, wnspti, pshudhn xur mtsy ziwon zaiw snsadhn khlate hai."
+  },
+  {
+    "q": "nirziw wstuon se bne snsadhno ko kya khte hai?",
+    "options": [
+      "xzaiw snsadhn",
+      "zaiw snsadhn",
+      "prakrtik ziw",
+      "wn"
+    ],
+    "answer": 0,
+    "why": "cttane xur dhajue nirziw wstuon se bne xzaiw snsadhn hai."
+  },
+  {
+    "q": "zin snsadhno ko bhautik ya rasaynik prikriyao dwara punvh utpnn kiya za skta hai unhe kya khte hai?",
+    "options": [
+      "nwikrniy yogy snsadhn",
+      "xnwikrniy yogy snsadhn",
+      "smapy snsadhn",
+      "durlbh snsadhn"
+    ],
+    "answer": 0,
+    "why": "saur urza, pwn urza, zl xur wn nwikrniy yogy snsadhn hai."
+  },
+  {
+    "q": "koyla xur petoliyam kis prkar ke snsadhn hai?",
+    "options": [
+      "xnwikrniy yogy snsadhn",
+      "nwikrniy yogy snsadhn",
+      "zaiw snsadhn",
+      "xsimit snsadhn"
+    ],
+    "answer": 0,
+    "why": "ziwashm indhn bnne me lakhon wrsh lgte hai xur ye ek bar upyog ke bad smapt ho zate hai."
+  },
+  {
+    "q": "saur urza xur pwn urza kis prkar ke snsadhn ke udahrn hai?",
+    "options": [
+      "nwikrniy yogy snsadhn",
+      "xnwikrniy yogy snsadhn",
+      "ziwashm indhn",
+      "khaniz"
+    ],
+    "answer": 0,
+    "why": "saur urza xur pwn urza punvh prapt kiye za skne wale nwikrniy snsadhn hai."
+  },
+  {
+    "q": "pryawrn ko bina nuksan phucaye wikas krna xur bhawi pidhiyo ke lie snsadhn bcana kya khlata hai?",
+    "options": [
+      "stt poshniy wikas",
+      "audhyogik wikas",
+      "shhrikrn",
+      "pryawrn prdushn"
+    ],
+    "answer": 0,
+    "why": "bhawi pidhiyo ki zrurto se smzhota kiye bina pryawrn ke sath wikas stt poshniy wikas khlata hai."
+  },
+  {
+    "q": "utptti ke xadhar pr snsadhn kitne prkar ke hote hai?",
+    "options": [
+      "do (zaiw xur xzaiw)",
+      "tin",
+      "car",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "utptti ke xadhar pr snsadhn zaiw xur xzaiw do prkar ke hote hai."
+  },
+  {
+    "q": "inme se kaun sa ek zaiw snsadhn hai?",
+    "options": [
+      "wnspti xur pshu",
+      "loha",
+      "cttane",
+      "sona"
+    ],
+    "answer": 0,
+    "why": "wnspti xur pshu ziwit hote hai islie ye zaiw snsadhn hai."
+  },
+  {
+    "q": "nwikrniy shbd ka kya xrth hai?",
+    "options": [
+      "zise punvh utpnn ya nya kiya za ske",
+      "zo hmesha ke lie smapt ho zae",
+      "zo bhut mhnga ho",
+      "zo zmin ke nice dba ho"
+    ],
+    "answer": 0,
+    "why": "nwikrniy ka xrth punvh prapt ya nwin krne yogy hota hai."
+  }
+]
