@@ -1,0 +1,112 @@
+[
+  {
+    "q": "hre paudhe kis prikriya dwara sury ke prkash me xapna bhozn swym bnate hai?",
+    "options": [
+      "prkash snshleshn",
+      "washpotsrzn",
+      "kinwn",
+      "parawrtn"
+    ],
+    "answer": 0,
+    "why": "sury ke prkash, klorofil, co2 xur zl se bhozn bnane ki prikriya prkash snshleshn khlati hai."
+  },
+  {
+    "q": "prkash snshleshn ki prikriya paudhe ke kis koshikang me hoti hai?",
+    "options": [
+      "hritlwk (kloroplast) me",
+      "maitokondriya me",
+      "raibosom me",
+      "kendrk me"
+    ],
+    "answer": 0,
+    "why": "pttiyo ki koshikaon me sthit hritlwk me klorofil paya zata hai zha prkash snshleshn hota hai."
+  },
+  {
+    "q": "prkash snshleshn me up-utpad ke rup me kaun si gais niklti hai?",
+    "options": [
+      "xoksizn (o2)",
+      "karbn dai xoksaid (co2)",
+      "naitrozn",
+      "mithen"
+    ],
+    "answer": 0,
+    "why": "zl ke prkash-xpghtn se xoksizn gais mukt hoti hai."
+  },
+  {
+    "q": "prkashik xbhikriya hritlwk ke kis bhag me snpnn hoti hai?",
+    "options": [
+      "grana me",
+      "stroma me",
+      "koshika bhitti me",
+      "rikttika me"
+    ],
+    "answer": 0,
+    "why": "prkashik xbhikriya hritlwk ke grana me hoti hai zha atp xur nadph bnte hai."
+  },
+  {
+    "q": "kelwin ckr (xprkashik xbhikriya) hritlwk ke kis bhag me hota hai?",
+    "options": [
+      "stroma me",
+      "grana me",
+      "maitokondriya me",
+      "kendrk me"
+    ],
+    "answer": 0,
+    "why": "stroma me co2 ka sthirikrn hokr glukoz bnta hai, ise kelwin ckr khte hai."
+  },
+  {
+    "q": "glukoz ke ek xnu ke tut kr pairuwik xmxl ke do xnu bnane ki prikriya ko kya khte hai?",
+    "options": [
+      "glaikolaisis",
+      "kelwin ckr",
+      "krebs ckr",
+      "washpn"
+    ],
+    "answer": 0,
+    "why": "glaikolaisis me 6-karbn glukoz tut kr 3-karbn pairuwik xmxl ke 2 xnu bnata hai."
+  },
+  {
+    "q": "glaikolaisis ki prikriya koshika ke kis bhag me hoti hai?",
+    "options": [
+      "koshikadrwy me",
+      "maitokondriya me",
+      "kendrk me",
+      "hritlwk me"
+    ],
+    "answer": 0,
+    "why": "glaikolaisis koshikadrwy me hota hai xur iske lie xoksizn ki xawshykta nhi hoti."
+  },
+  {
+    "q": "prkash snshleshn me niklne wali xoksizn kis xnu se aati hai?",
+    "options": [
+      "zl (h2o) se",
+      "karbn dai xoksaid (co2) se",
+      "glukoz se",
+      "klorofil se"
+    ],
+    "answer": 0,
+    "why": "zl ke prkash-xpghtn (fotolaisis) se xoksizn gais niklti hai."
+  },
+  {
+    "q": "pttiyo ka hra rng kis wrnk ke karn hota hai?",
+    "options": [
+      "klorofil (prnhrit)",
+      "himoglobin",
+      "kairtin",
+      "melanin"
+    ],
+    "answer": 0,
+    "why": "klorofil namk hre wrnk ke karn pttiya hri dikhti hai xur prkash xwshoshit krti hai."
+  },
+  {
+    "q": "krebs ckr koshika ke kis bhag me snpnn hota hai?",
+    "options": [
+      "maitokondriya me",
+      "koshika bhitti me",
+      "golzi kay me",
+      "raibosom me"
+    ],
+    "answer": 0,
+    "why": "pairuwik xmxl maitokondriya me prwesh krke krebs ckr dwara purn xoksikrt hota hai."
+  }
+]
