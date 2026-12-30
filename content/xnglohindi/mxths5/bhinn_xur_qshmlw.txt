@@ -1,0 +1,52 @@
+bhinn xur qshmlw
+
+kisi puurn wstu ke ek ya ek se xqhik brabr bhago ko qrshane wali snkhya ko bhinn kvhje h. bhinn ko xansh / hr ke rup me likha zaja h, zha hr shuny nhi hoja.
+
+bhinn ke mukhy prkar :
+1) ucijr bhinn : zis bhinn ka xansh hr se chota hoja h, zaise 3/5.
+2) xnucijr (wishm) bhinn : zis bhinn ka xansh hr se bdda ya brabr hoja h, zaise 7/4.
+3) mishr bhinn : ek puurn snkhya xur ek ucijr bhinn ke yog ko mishr bhinn kvhje h, zaise 2 1/3.
+
+zin bhinno ka hr 10, 100 ya 1000 hoja h, unhe qshmlw bhinn kvhje h. zaise 5/10 = 0.5 xur 25/100 = 0.25. qshmlw binqu ke bai xor puurn bhag xur qai xor qshmlw bhag hoja h.
+
+shbqarjh
+
+bhinn : puurn ka ek hissa (xansh / hr)
+xansh : bhinn me upar likhi zane wali snkhya
+hr : bhinn me nice likhi zane wali snkhya
+qshmlw : 10 ke bhaag ko qrshane wala binqu
+
+rikj sjhan bhriye (svayja shbq : 0.5, xansh, ucijr, hr)
+
+1) bhinn me upar likhi zane wali snkhya ko ____ kvhje h.
+ans) xansh
+
+2) bhinn me nice likhi zane wali snkhya ko ____ kvhje h.
+ans) hr
+
+3) zis bhinn me xansh hr se chota ho use ____ bhinn kvhje h.
+ans) ucijr
+
+4) 5/10 ko qshmlw rup me ____ likha zaja h.
+ans) 0.5
+
+svi milan kizie
+
+1) 3/5 -> ucijr bhinn
+2) 7/4 -> wishm bhinn
+3) 2 1/3 -> mishr bhinn
+4) 25/100 -> 0.25
+
+kuestion xur ans
+
+kuestion 1) bhinn kise kvhje h? uqahrn qizie.
+ans) kisi puurn ke brabr hisso me se kuch hisso ko qrshane wali snkhya bhinn kvhlaaji h, zaise 1/2, 3/4 xur 2/5.
+
+kuestion 2) ucijr xur wishm bhinn me kya xnjr h?
+ans) ucijr bhinn me xansh hr se chota hoja h (zaise 2/7), zbki wishm bhinn me xansh hr se bdda ya brabr hoja h (zaise 9/4).
+
+kuestion 3) 3/4 ko qshmlw me bqlie.
+ans) 3 ko 4 se bhag qene pr 0.75 prapj hoja h.
+
+kuestion 4) 1/5 + 2/5 ka yog kijna hoga?
+ans) hr sman hone ke karn xansho ko zoddne pr (1 + 2)/5 = 3/5 hoga.
