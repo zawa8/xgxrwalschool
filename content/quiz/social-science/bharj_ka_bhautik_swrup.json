@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bhrt ke bhautik swrup ko kitne mukhy bhago me banta gya hai?",
+    "options": [
+      "chvh",
+      "car",
+      "aath",
+      "tin"
+    ],
+    "answer": 0,
+    "why": "himaly, uttri maidan, praydwipiy pthar, mrusthl, ttiy maidan xur dwipsmuh chvh mukhy bhag hai."
+  },
+  {
+    "q": "wishw ki sbse uci prwt coti kaun si hai?",
+    "options": [
+      "maunt ewresht",
+      "kncnznga",
+      "guru shikhr",
+      "xnaimudi"
+    ],
+    "answer": 0,
+    "why": "himaly prwt shrnkhla ki sbse uci coti maunt ewresht (8848 mitr) hai."
+  },
+  {
+    "q": "bhrt ka uttri maidan kis mitti se bna hone ke karn kheti ke lie bhut upzau hai?",
+    "options": [
+      "zlodh mitti",
+      "kali mitti",
+      "lal mitti",
+      "retili mitti"
+    ],
+    "answer": 0,
+    "why": "sindhu, gnga xur brhmputr ndiyo dwara lai gyi zlodh mitti kheti ke lie srwottm hoti hai."
+  },
+  {
+    "q": "bhrt ka sbse prachin bhukhnq kaun sa hai?",
+    "options": [
+      "praydwipiy pthar",
+      "uttri maidan",
+      "himaly prwt",
+      "ttiy maidan"
+    ],
+    "answer": 0,
+    "why": "praydwipiy pthar bhrt ka sbse prachin bhag hai zo xagney xur rupantrit shailo se bna hai."
+  },
+  {
+    "q": "xrawli phadiyo ke pshcim me sthit bhrtiy mrusthl ko kis nam se zana zata hai?",
+    "options": [
+      "thar ka registhan",
+      "shara ka registhan",
+      "gobi ka registhan",
+      "kalahari"
+    ],
+    "answer": 0,
+    "why": "xrawli ke pshcim me sthit retile kshetr ko thar ka registhan khte hai."
+  },
+  {
+    "q": "xrb sagr me sthit bhrt ke dwipsmuh ka kya nam hai?",
+    "options": [
+      "lkshdwip",
+      "xndman xur nikobar",
+      "shri lnka",
+      "maldiw"
+    ],
+    "answer": 0,
+    "why": "xrb sagr me lkshdwip xur bngal ki khaddi me xndman w nikobar dwipsmuh sthit hai."
+  },
+  {
+    "q": "bngal ki khaddi me kaun sa dwipsmuh sthit hai?",
+    "options": [
+      "xndman xur nikobar dwipsmuh",
+      "lkshdwip",
+      "dmn xur diw",
+      "mazuli"
+    ],
+    "answer": 0,
+    "why": "bngal ki khaddi me xndman xur nikobar dwipsmuh sthit hai."
+  },
+  {
+    "q": "himaly kis prkar ka prwt hai?",
+    "options": [
+      "yuwawlit prwt",
+      "zwalamukhi prwt",
+      "bloak prwt",
+      "xwshesht prwt"
+    ],
+    "answer": 0,
+    "why": "himaly bhugolik rup se ek yuwawlit prwt shrnkhla hai."
+  },
+  {
+    "q": "pthar shbd ka kya xrth hai?",
+    "options": [
+      "sth se uca xur upar se smtl bhag",
+      "bhut ghri khai",
+      "smudr ka kinara",
+      "brf ka maidan"
+    ],
+    "answer": 0,
+    "why": "aas-pas ki zmin se uca xur upar se mez ki trh smtl bhag pthar khlata hai."
+  },
+  {
+    "q": "uttri maidan ka nirman kin tin mukhy ndiyo ke tantr se hua hai?",
+    "options": [
+      "sindhu, gnga xur brhmputr",
+      "nrmda, tapti xur godawri",
+      "krishna, kaweri xur mhanadi",
+      "cabl, betwa xur son"
+    ],
+    "answer": 0,
+    "why": "sindhu, gnga xur brhmputr ttha inki shayk ndiyo ne uttri maidan ka nirman kiya hai."
+  }
+]
