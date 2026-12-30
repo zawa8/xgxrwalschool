@@ -1,0 +1,39 @@
+kshetrfl xur primap
+
+kisi bhi bnq aakriji ke caro or ki kul lmbayi ko uska primap kvhje h. yqi hm kisi khej ya kmre ke kinare-kinare ek pura ckkr lgate h, jo hmare qwra chli gayi kul quri hi us aakriji ka primap hoji h. aayj ka primap nikalne ke liye uski lmbayi xur caurayi ko zorkr qo se guna kiya zaja h, xrjhat aayj ka primap = 2 x (lmbayi + caurayi). isi prkar, wrg ki caro bhuzaye brabr hoji h, isliye wrg ka primap = 4 x bhuzha hoja h. primap ko hmesha lmbayi ki ikayi zise sentimitr (cm) ya mitr (m) me mapa zaja h.
+
+kisi bnq aakriji qwra gheri gayi sjvh ya zgh ki majra ko uska kshetrfl kvhje h. uqahrn ke liye, ek khej me kijni fsl boyi za skji h ya ek qiwl pr kijna rng lgega, yvh uske kshetrfl pr nirbhr krja h. aayj ka kshetrfl nikalne ke liye uski lmbayi xur caurayi ka guna kiya zaja h, xrjhat aayj ka kshetrfl = lmbayi x caurayi. wrg ka kshetrfl nikalne ke liye bhuzha ko bhuzha se guna krje h, yani wrg ka kshetrfl = bhuzha x bhuzha. kshetrfl ko hmesha wrg ikayi zise wrg sentimitr (sq cm) ya wrg mitr (sq m) me likha zaja h.
+
+shbqarjh
+primap : kisi bnq aakriji ke caro kinare ki kul lmbayi
+kshetrfl : kisi aakriji qwra gheri gayi kul zgh
+aayj : car bhuzhao wali aakriji ziski aamne-samne ki bhuzaye brabr hoji h
+wrg : car brabr bhuzhao wali bnq aakriji
+bhuzha : kisi aakriji ki ek rekha ya kinara
+
+rikj sjhan bhriye
+1. kisi bnq aakriji ke caro kinare ki kul lmbayi ko _______ kvhje h. (primap)
+2. aayj ka kshetrfl = lmbayi x _______. (caurayi)
+3. wrg ka primap = _______ x bhuzha hoja h. (4)
+4. kshetrfl ko hmesha _______ ikayi me mapa zaja h. (wrg)
+5. kisi aakriji qwra gheri gayi kul sjvh ko _______ kvhje h. (kshetrfl)
+
+svi milan kizie
+1. aayj ka primap -> 2 x (lmbayi + caurayi)
+2. wrg ka primap -> 4 x bhuzha
+3. aayj ka kshetrfl -> lmbayi x caurayi
+4. wrg ka kshetrfl -> bhuzha x bhuzha
+5. primap ki ikayi -> mitr ya sentimitr
+
+kuestion xur ans
+prshn 1: primap xur kshetrfl me kya xnjr h?
+ujjr: primap kisi aakriji ke bahri kinare ki kul lmbayi hoji h, zvbki kshetrfl uske xnjr gheri gayi kul zgh hoji h.
+
+prshn 2: ek aayjakar khej ki lmbayi 10 mitr xur caurayi 6 mitr h, jo uska primap kijna hoga?
+ujjr: aayj ka primap = 2 x (10 + 6) = 2 x 16 = 32 mitr.
+
+prshn 3: 5 sentimitr bhuzha wale ek wrg ka kshetrfl nikalie.
+ujjr: wrg ka kshetrfl = bhuzha x bhuzha = 5 x 5 = 25 wrg sentimitr.
+
+prshn 4: ek aayjakar mez ki lmbayi 8 mitr xur caurayi 4 mitr h, jo uska kshetrfl kijna hoga?
+ujjr: aayj ka kshetrfl = lmbayi x caurayi = 8 x 4 = 32 wrg mitr.
