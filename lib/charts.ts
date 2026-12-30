@@ -175,4 +175,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "ews/poudhe_xur_zntu": {
+    kind: "cards",
+    sections: [
+      {
+        title: "poudhe",
+        cards: [
+          { text: "perr", note: "aam, nim", pic: { emoji: "\u{1F333}" } },
+          { text: "shak", note: "tulsi, ghas", pic: { emoji: "\u{1F33F}" } },
+          { text: "zhari", note: "gulab", pic: { emoji: "\u{1F339}" } },
+          { text: "ful-fl", note: "bhozn", pic: { emoji: "\u{1F34E}" } },
+        ],
+      },
+      {
+        title: "zntu",
+        cards: [
+          { text: "paltu zntu", note: "gay, bkri", pic: { emoji: "\u{1F404}" } },
+          { text: "zngli zntu", note: "sher, hathi", pic: { emoji: "\u{1F981}" } },
+          { text: "pkshi", note: "tota, mor", pic: { emoji: "\u{1F99C}" } },
+          { text: "mchli", note: "pani me", pic: { emoji: "\u{1F41F}" } },
+        ],
+      },
+    ],
+  },
 };
