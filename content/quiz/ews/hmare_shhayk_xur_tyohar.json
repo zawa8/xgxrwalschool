@@ -1,0 +1,112 @@
+[
+  {
+    "q": "smaz me rvhne wale we log zo xpne kamo se hmari mdd krte h, unhe kya khhte h?",
+    "options": [
+      "hmare shhayk",
+      "prosi",
+      "mehman",
+      "khilari"
+    ],
+    "answer": 0,
+    "why": "kisan, doktr, xdhyapk xur pulis zise log xpne kamo se hmari mdd krte h, unhe hmare shhayk khhte h."
+  },
+  {
+    "q": "kheto me mehnt krke xnaz, fl xur sbziyan kaun ugata h?",
+    "options": [
+      "kisan",
+      "drzi",
+      "kumhar",
+      "dakiya"
+    ],
+    "answer": 0,
+    "why": "kisan kheto me fsl ugakr sbka pet bhrta h."
+  },
+  {
+    "q": "bimar logo ka ilaz kaun krta h?",
+    "options": [
+      "doktr xur nrs",
+      "pulis",
+      "kumhar",
+      "xdhyapk"
+    ],
+    "answer": 0,
+    "why": "doktr xur nrs xspatal me bimar logo ka ilaz krte h."
+  },
+  {
+    "q": "miti ke brtn kaun bnata h?",
+    "options": [
+      "kumhar",
+      "drzi",
+      "kisan",
+      "lohar"
+    ],
+    "answer": 0,
+    "why": "kumhar cak pr miti ke ghre xur diye bnata h."
+  },
+  {
+    "q": "kpre silne ka kam kaun krta h?",
+    "options": [
+      "drzi",
+      "kumhar",
+      "moci",
+      "dakiya"
+    ],
+    "answer": 0,
+    "why": "drzi sui-dhage xur mshin se kpre silta h."
+  },
+  {
+    "q": "15 xgxst ko kaun sa rashtriy tyohar mnaya zata h?",
+    "options": [
+      "swtantrta diws",
+      "gntntr diws",
+      "gandhi zynti",
+      "diwali"
+    ],
+    "answer": 0,
+    "why": "15 xgxst 1947 ko hmare desh ko aazadi mili thi, isliye ise swtantrta diws ke rup me mnate h."
+  },
+  {
+    "q": "gntntr diws kb mnaya zata h?",
+    "options": [
+      "26 znwri",
+      "15 xgxst",
+      "2 xktubr",
+      "25 disxmbr"
+    ],
+    "answer": 0,
+    "why": "hr sal 26 znwri ko gntntr diws mnaya zata h."
+  },
+  {
+    "q": "kis tyohar pr log ghr me diye zlate h xur mithai bantte h?",
+    "options": [
+      "diwali",
+      "holi",
+      "id",
+      "krisms"
+    ],
+    "answer": 0,
+    "why": "diwali roshni ka tyohar h, zis pr log diye zlate h."
+  },
+  {
+    "q": "krisms hr sal kb mnaya zata h?",
+    "options": [
+      "25 disxmbr",
+      "1 znwri",
+      "15 xgxst",
+      "2 xktubr"
+    ],
+    "answer": 0,
+    "why": "krisms hr sal 25 disxmbr ko mnaya zata h."
+  },
+  {
+    "q": "tyohar hme kya sndesh dete h?",
+    "options": [
+      "prem, bhaicare xur ekta ka",
+      "zhgra krne ka",
+      "xkele rvhne ka",
+      "gussa krne ka"
+    ],
+    "answer": 0,
+    "why": "tyohar hme aaps me prem, bhaicare xur ekta ke sath rvhne ka sndesh dete h."
+  }
+]
