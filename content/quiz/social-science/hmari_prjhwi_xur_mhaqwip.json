@@ -1,0 +1,112 @@
+[
+  {
+    "q": "prthwi ki sth ke lgbhg kitne prtishat bhag pr zl hai?",
+    "options": [
+      "71 prtishat",
+      "29 prtishat",
+      "50 prtishat",
+      "90 prtishat"
+    ],
+    "answer": 0,
+    "why": "prthwi ki sth ke 71 prtishat bhag pr zl xur 29 prtishat bhag pr sthl hai."
+  },
+  {
+    "q": "xntriksh se dekhne pr nili dikhne ke karn prthwi ko kya khte hai?",
+    "options": [
+      "nila grh",
+      "lal grh",
+      "pila grh",
+      "hra grh"
+    ],
+    "answer": 0,
+    "why": "zl ki xdhikta ke karn prthwi xntriksh se nili dikhai deti hai, islie ise nila grh khte hai."
+  },
+  {
+    "q": "prthwi pr kul kitne mhadwip hai?",
+    "options": [
+      "sat",
+      "pac",
+      "chvh",
+      "aath"
+    ],
+    "answer": 0,
+    "why": "prthwi pr eshiya, xafrika, uttri xmerika, dkshini xmerika, xntarktika, yurop xur xostreliya sat mhadwip hai."
+  },
+  {
+    "q": "snsar ka sbse bdda mhadwip kaun sa hai?",
+    "options": [
+      "eshiya",
+      "xafrika",
+      "yurop",
+      "xostreliya"
+    ],
+    "answer": 0,
+    "why": "kshetrfl xur znsnkhya dono me eshiya snsar ka sbse bdda mhadwip hai."
+  },
+  {
+    "q": "snsar ka sbse chota mhadwip kaun sa hai?",
+    "options": [
+      "xostreliya",
+      "yurop",
+      "xafrika",
+      "eshiya"
+    ],
+    "answer": 0,
+    "why": "xostreliya kshetrfl ki drshti se sbse chota mhadwip hai."
+  },
+  {
+    "q": "prthwi pr kul kitne mukhy mhasagr hai?",
+    "options": [
+      "pac",
+      "sat",
+      "tin",
+      "car"
+    ],
+    "answer": 0,
+    "why": "prashant, xtlantik, hind, dkshini xur xarktik pac mukhy mhasagr hai."
+  },
+  {
+    "q": "snsar ka sbse bdda xur ghra mhasagr kaun sa hai?",
+    "options": [
+      "prashant mhasagr",
+      "hind mhasagr",
+      "xtlantik mhasagr",
+      "xarktik mhasagr"
+    ],
+    "answer": 0,
+    "why": "prashant mhasagr prthwi ka sbse bdda xur sbse ghra mhasagr hai."
+  },
+  {
+    "q": "bhrt kis mhadwip ke dkshini bhag me sthit hai?",
+    "options": [
+      "eshiya",
+      "yurop",
+      "xafrika",
+      "xostreliya"
+    ],
+    "answer": 0,
+    "why": "hmara desh bhrt eshiya mhadwip ke dkshini bhag me sthit hai."
+  },
+  {
+    "q": "bhrt ke dkshin me kaun sa mhasagr sthit hai?",
+    "options": [
+      "hind mhasagr",
+      "prashant mhasagr",
+      "xarktik mhasagr",
+      "xtlantik mhasagr"
+    ],
+    "answer": 0,
+    "why": "bhrt ke dkshin me hind mhasagr sthit hai ziska nam bhrt ke nam pr rkha gya hai."
+  },
+  {
+    "q": "prthwi ke bdde sthliy bhago ko kya khte hai?",
+    "options": [
+      "mhadwip",
+      "mhasagr",
+      "prwt",
+      "ndi"
+    ],
+    "answer": 0,
+    "why": "prthwi ke wisal sthliy bhago ko mhadwip khte hai."
+  }
+]
