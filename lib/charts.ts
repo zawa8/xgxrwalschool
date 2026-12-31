@@ -505,4 +505,28 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_xur_xskii4": {
+    kind: "cards",
+    sections: [
+      {
+        title: "xskii4 continuous code points (0x30 - 0x3F)",
+        cards: [
+          { text: "0x30 - 0x39", note: "0 se 9", big: "0-9" },
+          { text: "0x3L = 10", note: "L prtik", big: "L" },
+          { text: "0x3Y = 11", note: "Y prtik", big: "Y" },
+          { text: "0x3V = 12", note: "V (8+4)", big: "V" },
+          { text: "0x3W = 13", note: "W prtik", big: "W" },
+          { text: "0x3P = 14", note: "P prtik", big: "P" },
+          { text: "0x3F = 15", note: "F prtik", big: "F" },
+        ],
+      },
+      {
+        title: "xskii4 encoding niyam",
+        cards: [
+          { text: ":;<=>? shift", note: "0x41 - 0x5L", big: "0x41" },
+          { text: "23 lowercase", note: "no uppercase", big: "xh23" },
+        ],
+      },
+    ],
+  },
 };
