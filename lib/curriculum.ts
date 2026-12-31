@@ -103,6 +103,16 @@ const MATHS_BY_CLASS: Record<number, string[]> = {
   11: ["smuccy_xur_fln", "jrikonmiji_fln"],
   12: ["xwklz_xur_smakln", "awiyuh_xur_sarnik"],
 };
+const GNIT4_BY_CLASS: Record<number, string[]> = {
+  5: ["gnit4_pricy", "gnit4_zodd_xur_ghta"],
+  6: ["gnit4_sthaniy_maan", "gnit4_solh_zodd_xur_ghta"],
+  7: ["gnit4_guna_xur_bhag", "gnit4_xur_baynri"],
+  8: ["gnit4_bhinn_xur_dshmlw", "gnit4_xur_rng_kod"],
+  9: ["gnit4_xur_xskii4", "gnit4_bitwise_opreshn"],
+  10: ["gnit4_bit_shift_xur_mask", "gnit4_memori_xdres_xur_data"],
+  11: ["gnit4_tuus_kompliment", "gnit4_floting_point"],
+  12: ["gnit4_kriptografi_xur_hesh", "gnit4_netwrk_xur_ipv6"],
+};
 const hindi = (withGrammar: boolean, classNum?: number) => {
   const readerLessons = classNum ? READER_BY_CLASS[classNum] : undefined;
   const chapters: Chapter[] = [];
@@ -146,7 +156,7 @@ const little = (grammar: boolean, chartList: string[], classNum?: number) => [
 // class 5-10 (class 9-10: science is split into physics / kemistry / biology; class 9 kemistry has the xnion kxtion chart)
 const middle = (n: number) => [
   subject("mxths5", MATHS_BY_CLASS[n]?.length ? [chapter("mxths5", "gnij", MATHS_BY_CLASS[n])] : []),
-  subject("gnit4"),
+    subject("gnit4", GNIT4_BY_CLASS[n]?.length ? [chapter("gnit4", "gnit4", GNIT4_BY_CLASS[n])] : []),
   ...(n >= 9
     ? [
         subject("physics", PHYSICS_BY_CLASS[n]?.length ? [chapter("physics", "bhautiki", PHYSICS_BY_CLASS[n])] : []),
@@ -165,7 +175,8 @@ const middle = (n: number) => [
 const senior = (n: number) => [
   ...["xccountxncy", "economics"].map((t) => subject(t)),
   subject("mxths5", MATHS_BY_CLASS[n]?.length ? [chapter("mxths5", "gnij", MATHS_BY_CLASS[n])] : []),
-  ...["gnit4", "python", "ai", "computer"].map((t) => subject(t)),
+  ...  subject("gnit4", GNIT4_BY_CLASS[n]?.length ? [chapter("gnit4", "gnit4", GNIT4_BY_CLASS[n])] : []),
+  ...["python", "ai", "computer"].map((t) => subject(t)),
   subject("physics", PHYSICS_BY_CLASS[n]?.length ? [chapter("physics", "bhautiki", PHYSICS_BY_CLASS[n])] : []),
   subject("chemistry", CHEMISTRY_BY_CLASS[n]?.length ? [chapter("chemistry", "rsayn", CHEMISTRY_BY_CLASS[n])] : []),
   subject("biology", BIOLOGY_BY_CLASS[n]?.length ? [chapter("biology", "ziw wigyan", BIOLOGY_BY_CLASS[n])] : []),
