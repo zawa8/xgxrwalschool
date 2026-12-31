@@ -1,0 +1,41 @@
+python fnkshn xur modiyul
+
+program me kisi khas kam ko bar-bar likhne se bcne ke liye bnaye gye kod ke tukrre ko fnkshn (function) khhte h. python me naya fnkshn bnane ke liye `def` shbd ka upyog hota h—udahrn ke liye, `def zodd(a, b):` likhne pr `zodd` nam ka ek fnkshn bnta h. fnkshn ke brkit `()` me diye gye inpt ko peramitr (parameter) khhte h, xur uttr waps bhezne ke liye `return` shbd ka upyog kiya zata h.
+
+ek bar fnkshn bnne ke bad use uske nam se kitni bhi bar bulaya (call) za skta h—zise `zodd(4, 5)` bulane pr `9` prapt hota h. fnkshn bnane se bra program chhote-chhote hisso me bnt zata h, zisse galtiyan dhundhna xur kod ko smzhna bhhut aasan ho zata h.
+
+python ki bni-bnayi failo ko, zinme phle se kai fnkshn rkhe hote h, modiyul (module) khhte h. kisi modiyul ko apne program me shamil krne ke liye `import` shbd ka upyog hota h—udahrn ke liye, `import math` likhne pr hm `math.sqrt(16)` (wrgmul = `4.0`) ya `math.pi` ka sidha upyog kr skte h. isi trvh `import random` se rendm snkhyaen nikali zati h.
+
+shbdarth
+fnkshn : kisi khas kam ke liye bnaya gya punh-upyog hone wala kod blok
+def : python me naya fnkshn bnane ke liye upyog hone wala shbd
+peramitr : fnkshn ke brkit `()` me inpt ke rup me diye gye weriebl
+return : fnkshn se uttr ko waps bhezne wala kmd
+modiyul : phle se bne fnkshno wali python fail (zise `math`, `random`)
+
+rikt sthan bhriye
+1. python me naya fnkshn bnane ke liye _______ shbd ka upyog hota h. (def)
+2. fnkshn ke brkit `()` me diye gye inpt ko _______ khhte h. (peramitr)
+3. fnkshn se uttr waps bhezne ke liye _______ shbd ka upyog krte h. (return)
+4. kisi modiyul ko program me shamil krne ke liye _______ likha zata h. (import)
+5. `math.sqrt(25)` ka uttr _______ prapt hota h. (5.0)
+
+shhi milan kizie
+1. def fn(): -> naya fnkshn bnana
+2. return x -> fnkshn se man waps krna
+3. import math -> gnit modiyul shamil krna
+4. math.sqrt(16) -> 4.0
+5. import random -> rendm snkhya modiyul
+
+kuestion xur ans
+prshn 1: python me fnkshn bnane ke kya labh h?
+uttr: fnkshn bnane se ek hi kod ko bar-bar nhi likhna prta, program chhote hisso me bnt zata h, xur galtiyan sudharna aasan hota h.
+
+prshn 2: `def` xur `return` shbdo ka kya kam h?
+uttr: `def` se naya fnkshn shuru kiya zata h, xur `return` se fnkshn ka final uttr waps bheza zata h.
+
+prshn 3: modiyul kise khhte h? python ke do modiyul ke nam likhie.
+uttr: phle se likhe gye fnkshno ki python fail ko modiyul khhte h; `math` xur `random` python ke do mukhy modiyul h.
+
+prshn 4: do snkhyaon ka wrg (square) nikalne ke liye ek chhota python fnkshn likhie.
+uttr: `def wrg(n): return n * n` likhne pr `wrg(6)` bulane pr `36` prapt hoga.
