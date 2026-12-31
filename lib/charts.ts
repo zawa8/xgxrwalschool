@@ -529,4 +529,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_bitwise_opreshn": {
+    kind: "cards",
+    sections: [
+      {
+        title: "bitwise opreshn (L = 1010, V = 1100)",
+        cards: [
+          { text: "L & V = 8", note: "1010 & 1100 = 1000", big: "8" },
+          { text: "L | V = P", note: "1010 | 1100 = 1110", big: "P" },
+          { text: "L ^ V = 6", note: "1010 ^ 1100 = 0110", big: "6" },
+          { text: "F & 9 = 9", note: "1111 & 1001 = 1001", big: "9" },
+        ],
+      },
+      {
+        title: "bitwise not (~x = F - x)",
+        cards: [
+          { text: "~0 = F", note: "15 - 0 = 15", big: "F" },
+          { text: "~L = 5", note: "15 - 10 = 5 (0101)", big: "5" },
+          { text: "~V = 3", note: "15 - 12 = 3 (0011)", big: "3" },
+          { text: "~F = 0", note: "15 - 15 = 0", big: "0" },
+        ],
+      },
+    ],
+  },
 };
