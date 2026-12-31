@@ -1,0 +1,112 @@
+[
+  {
+    "q": "gnit4 pddhti me ek hath ki kitni ungliyan xur kitne xnguthe ka upyog hota h?",
+    "options": [
+      "car ungliyan xur ek xngutha",
+      "panc ungliyan xur do xnguthe",
+      "tin ungliyan xur ek xngutha",
+      "do ungliyan xur do xnguthe"
+    ],
+    "answer": 0,
+    "why": "gnit4 me ek hath ki car ungliyan (ikayi) xur ek xngutha (5) upyog hota h."
+  },
+  {
+    "q": "gnit4 me ek xnguthe ka man kitna hota h?",
+    "options": [
+      "5",
+      "1",
+      "4",
+      "10"
+    ],
+    "answer": 0,
+    "why": "is pddhti me prtyek ungli 1 xur xngutha 5 ke man ko drshata h."
+  },
+  {
+    "q": "ek hath pr xnguthe ke sath tin ungliyan kholne pr kaun si snkhya bnti h?",
+    "options": [
+      "8",
+      "4",
+      "6",
+      "9"
+    ],
+    "answer": 0,
+    "why": "xngutha (5) + tin ungliyan (3) = 8 hota h."
+  },
+  {
+    "q": "gnit4 me bhe gnnna ke liye kul kitne xnk prtik dedicated hote h?",
+    "options": [
+      "16",
+      "10",
+      "8",
+      "20"
+    ],
+    "answer": 0,
+    "why": "gnit4 me 0 se 9 xur L, Y, V, W, P, F milakr kul 16 xnk prtik hote h."
+  },
+  {
+    "q": "gnit4 ke dedicated prtiko me V ka man kitna hota h?",
+    "options": [
+      "12 (8+4)",
+      "10",
+      "14",
+      "15"
+    ],
+    "answer": 0,
+    "why": "L=10, Y=11, V=12 (8+4), W=13, P=14 xur F=15 hota h."
+  },
+  {
+    "q": "gnit4 me 10 xur 15 ke liye kaun se prtik fix h?",
+    "options": [
+      "L xur F",
+      "Y xur P",
+      "V xur W",
+      "F xur L"
+    ],
+    "answer": 0,
+    "why": "gnit4 prtiko me L ka man 10 xur F ka man 15 hota h."
+  },
+  {
+    "q": "xskii4 encoding me gnit4 ke 16 prtik kis code point se continuous shuru hote h?",
+    "options": [
+      "0x30",
+      "0x41",
+      "0x20",
+      "0x50"
+    ],
+    "answer": 0,
+    "why": "xskii4 me 0123456789LYVWPF sbhi 0x30 se shuru hokar continuous code points pr rkhe gye h."
+  },
+  {
+    "q": "xskii4 me purane :;<=>? glyphs khan shift kr diye gye h?",
+    "options": [
+      "0x41 se 0x5A (0x5L) ke bic",
+      "0x10 se 0x20 ke bic",
+      "0x61 se 0x7A ke bic",
+      "0x00 se 0x0F ke bic"
+    ],
+    "answer": 0,
+    "why": "0x30 se 16 prtik continuous hone ke karn :;<=>? glyphs 0x41–0x5A me shift kiye gye h."
+  },
+  {
+    "q": "xskii4 xur xskii5 me gnit4 prtiko ki sthiti me kya xntr h?",
+    "options": [
+      "xskii4 me continuous h, xskii5 me nhi",
+      "dono me continuous h",
+      "xskii5 me continuous h, xskii4 me nhi",
+      "dono me koi prtik nhi h"
+    ],
+    "answer": 0,
+    "why": "xskii5 me ye 16 prtik continuous locations pr nhi hote, zbki xskii4 me 0x30 se continuous hote h."
+  },
+  {
+    "q": "bina kagz-klm ke dimag xur ungliyon se hisab lgane ko kya khhte h?",
+    "options": [
+      "mansik gnnna",
+      "likhit gnnna",
+      "zyamiti",
+      "bijgnit"
+    ],
+    "answer": 0,
+    "why": "gnit4 pddhti bcche ko tez mansik gnnna (mental math) sikhati h."
+  }
+]
