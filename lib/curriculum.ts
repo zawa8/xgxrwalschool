@@ -117,6 +117,10 @@ const PYTHON_BY_CLASS: Record<number, string[]> = {
   11: ["python_pricy_xur_weriebl", "python_if_else_xur_lup"],
   12: ["python_list_tuple_xur_dict", "python_fnkshn_xur_modiyul"],
 };
+const AI_BY_CLASS: Record<number, string[]> = {
+  11: ["ai_pricy_xur_prkar", "ai_mshin_lrning_xur_data"],
+  12: ["ai_niyurl_netwrk_xur_nlp", "ai_kmpyutr_wizn_xur_nyetikta"],
+};
 const hindi = (withGrammar: boolean, classNum?: number) => {
   const readerLessons = classNum ? READER_BY_CLASS[classNum] : undefined;
   const chapters: Chapter[] = [];
@@ -180,8 +184,9 @@ const senior = (n: number) => [
   ...["xccountxncy", "economics"].map((t) => subject(t)),
   subject("mxths5", MATHS_BY_CLASS[n]?.length ? [chapter("mxths5", "gnij", MATHS_BY_CLASS[n])] : []),
   subject("gnit4", GNIT4_BY_CLASS[n]?.length ? [chapter("gnit4", "gnit4", GNIT4_BY_CLASS[n])] : []),
-    subject("python", PYTHON_BY_CLASS[n]?.length ? [chapter("python", "python", PYTHON_BY_CLASS[n])] : []),
-  ...["ai", "computer"].map((t) => subject(t)),
+  subject("python", PYTHON_BY_CLASS[n]?.length ? [chapter("python", "python", PYTHON_BY_CLASS[n])] : []),
+  subject("ai", AI_BY_CLASS[n]?.length ? [chapter("ai", "ai", AI_BY_CLASS[n])] : []),
+  subject("computer"),
   subject("physics", PHYSICS_BY_CLASS[n]?.length ? [chapter("physics", "bhautiki", PHYSICS_BY_CLASS[n])] : []),
   subject("chemistry", CHEMISTRY_BY_CLASS[n]?.length ? [chapter("chemistry", "rsayn", CHEMISTRY_BY_CLASS[n])] : []),
   subject("biology", BIOLOGY_BY_CLASS[n]?.length ? [chapter("biology", "ziw wigyan", BIOLOGY_BY_CLASS[n])] : []),
