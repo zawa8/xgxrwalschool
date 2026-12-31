@@ -664,4 +664,25 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_netwrk_xur_ipv6": {
+    kind: "cards",
+    sections: [
+      {
+        title: "netwrk xdres xur gnit4 size",
+        cards: [
+          { text: "mac (48-bit)", note: "00:1L:2Y:3V:4W:5F", big: "12 xnk" },
+          { text: "ipv6 (128-bit)", note: "8 smuh x 4 xnk", big: "32 xnk" },
+          { text: "ipv6 ek smuh", note: "16 bits", big: "4 xnk" },
+        ],
+      },
+      {
+        title: "ipv6 chhota krne ke udahrn",
+        cards: [
+          { text: "localhost", note: "lokal loopback", big: "::1" },
+          { text: "multicast", note: "sbhi nods", big: "FF02::1" },
+          { text: "0WY8 + 0000s", note: "shuny htaye", big: "WY8::1" },
+        ],
+      },
+    ],
+  },
 };
