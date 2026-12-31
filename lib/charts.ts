@@ -575,4 +575,25 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_memori_xdres_xur_data": {
+    kind: "cards",
+    sections: [
+      {
+        title: "memori blok xur gnit4 rup",
+        cards: [
+          { text: "16 bytes (16^1)", note: "0x00 - 0x0F", big: "0x10" },
+          { text: "256 bytes (16^2)", note: "0x00 - 0xFF", big: "0x100" },
+          { text: "1 kb (1024)", note: "0x000 - 0x3FF", big: "0x400" },
+          { text: "4 kb (16^3)", note: "4096 bytes", big: "0x1000" },
+        ],
+      },
+      {
+        title: "bri memori ikaiyan",
+        cards: [
+          { text: "64 kb (16^4)", note: "0x0000 - 0xFFFF", big: "0x10000" },
+          { text: "1 mb (16^5)", note: "1048576 bytes", big: "0x100000" },
+        ],
+      },
+    ],
+  },
 };
