@@ -552,4 +552,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_bit_shift_xur_mask": {
+    kind: "cards",
+    sections: [
+      {
+        title: "bit shift (<< guna, >> bhag)",
+        cards: [
+          { text: "3 << 1 = 6", note: "0011 -> 0110 (x2)", big: "6" },
+          { text: "3 << 2 = V", note: "0011 -> 1100 (x4)", big: "V" },
+          { text: "V >> 1 = 6", note: "1100 -> 0110 (/2)", big: "6" },
+          { text: "5 << 4 = 50", note: "5 x 16 = 80", big: "50" },
+        ],
+      },
+      {
+        title: "nibble masking (Y9 = 1011 1001)",
+        cards: [
+          { text: "Y9 & 0F = 09", note: "daya nibble", big: "9" },
+          { text: "Y9 & F0 = Y0", note: "baya nibble", big: "Y0" },
+          { text: "Y9 >> 4 = 0Y", note: "4-bit daye shift", big: "Y" },
+          { text: "VW >> 4 = 0V", note: "12 bahar nikala", big: "V" },
+        ],
+      },
+    ],
+  },
 };
