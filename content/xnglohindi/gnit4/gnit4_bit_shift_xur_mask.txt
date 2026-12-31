@@ -1,0 +1,41 @@
+gnit4 bit shift xur mask
+
+kompyutr programing me kisi snkhya ke bits ko baye ya daye khiskane ko bit shift khhte h. baye shift (`<<`) krne pr prtyek bit ek sthan baye khiskta h xur snkhya ka man 2 guna ho zata h. udahrn ke liye, `gnit4` xnk `3` (`0011`) ko 1 bit baye shift (`3 << 1`) krne pr `0110` = `6` bnta h, xur 2 bit baye shift (`3 << 2`) krne pr `1100` = `V` (12) prapt hota h.
+
+daye shift (`>>`) krne pr prtyek bit daye khiskta h xur snkhya ka man adha (2 se bhag) ho zata h. udahrn ke liye, `V` (`1100` = 12) ko 1 bit daye shift (`V >> 1`) krne pr `0110` = `6` bnta h, xur 2 bit daye shift (`V >> 2`) krne pr `0011` = `3` milta h. ydi kisi byte ko 4 bit baye ya daye shift kiya zaye (`<< 4` ya `>> 4`), to pura ek `gnit4` xnk (16 se guna ya bhag) khisk zata h.
+
+bit masking ek aisi tkniik h zisme kisi bri snkhya se kewl kuch khas bits ya nibble ko bahar nikala zata h. 8-bit byte `Y9` (`1011 1001`) me se daye nibble (`9`) ko nikalne ke liye `0F` (`0000 1111`) mask ke sath `and (&)` krte h: `Y9 & 0F = 09`. baye nibble (`Y`) ko nikalne ke liye phle `Y9 >> 4` krke `0Y` banate h xur fir `& 0F` lgate h.
+
+shbdarth
+baye shift (`<<`) : bits ko baye khiskakr snkhya ko 2 ki ghat se guna krna
+daye shift (`>>`) : bits ko daye khiskakr snkhya ko 2 ki ghat se bhag dena
+4-bit shift : pure ek nibble (16 se guna ya bhag) ko khiskana
+bit masking : `and (&)` xur mask (zise `0F` ya `F0`) se khas bits nikalna
+0F mask : kisi byte ka aakhri (naya/daya) gnit4 xnk nikalne wala mask
+
+rikt sthan bhriye
+1. 1 bit baye shift (`<< 1`) krne pr snkhya ka man _______ guna ho zata h. (2)
+2. `gnit4` me `3 << 2` (`0011 << 2`) ka man _______ (12) hota h. (V)
+3. `gnit4` me `V >> 1` (`1100 >> 1`) ka man _______ hota h. (6)
+4. 4 bit baye shift (`<< 4`) krne pr snkhya _______ se guna ho zati h. (16)
+5. byte `Y9` se daya nibble nikalne ke liye _______ mask ke sath `&` krte h. (0F)
+
+shhi milan kizie
+1. 3 << 1 -> 6 (3 x 2)
+2. 3 << 2 -> V (3 x 4 = 12)
+3. V >> 2 -> 3 (12 / 4)
+4. 1 << 4 -> 10 (16)
+5. Y9 & 0F -> 09 (daya nibble)
+
+kuestion xur ans
+prshn 1: baye shift (`<<`) xur daye shift (`>>`) me kya xntr h?
+uttr: baye shift (`<<`) bits ko baye khiskakr snkhya ko 2 se guna krta h, zbki daye shift (`>>`) bits ko daye khiskakr 2 se bhag deta h.
+
+prshn 2: `gnit4` me `L >> 1` ka man nikalie.
+uttr: L ka man 10 (`1010`) hota h; 1 bit daye shift krne pr `0101` = `5` (10 / 2) prapt hota h.
+
+prshn 3: `gnit4` xnk `5` ko 4 bit baye shift (`5 << 4`) krne pr kya likhenge?
+uttr: 4 bit baye shift krne pr 5 solh-sthan pr chla zata h (5 x 16 = 80), zise `gnit4` me `50` likhte h.
+
+prshn 4: 8-bit byte `VW` (12, 13) se baye nibble `V` ko kaise bahar nikalenge?
+uttr: `VW` ko 4 bit daye shift (`VW >> 4`) krne pr `0V` milta h, xur fir `& 0F` krne pr `V` alag ho zata h.
