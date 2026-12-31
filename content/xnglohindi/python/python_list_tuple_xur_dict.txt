@@ -1,0 +1,41 @@
+python list tuple xur dict
+
+python me ek sath kai man (items) store krne ke liye list, tupl (tuple) xur dikshnri (dict) ka upyog hota h. list ek krmbddh (ordered) xur bdla za skne wala (mutable) smuh h, zise bde brkit `[]` me likhte h—udahrn ke liye, `fl = ["aam", "seb", "kela"]`. list me phle item ka indeks `0` hota h, naya item aakhri me zorne ke liye `append()` xur kul lmbai zanne ke liye `len()` fnkshn ka upyog hota h.
+
+tupl (tuple) bhi list ki trvh krmbddh smuh h, lekin ise chhote brkit `()` me likhte h xur bnne ke bad iske man bdle nhi za skte (immutable)—zise `rng = ("lal", "hra", "nila")`. zb hme aisa data rkhna ho zo program ke dauran n bdle (zise sptah ke din ya nishcit nirdeshank), to tupl ka upyog sbse surkshit hota h.
+
+dikshnri (`dict`) me data kunzi xur man (`key: value`) ke zoro me mzhle brkit `{}` ke xndr store hota h—udahrn ke liye, `chatr = {"nam": "ram", "umr": 17}`. dikshnri me kisi man ko indeks ke bzay uski kunzi (`chatr["nam"]`) se turnt nikala zata h, zisse data khozna bhhut tez ho zata h.
+
+shbdarth
+list : `[]` brkit me likha gya bdla za skne wala (mutable) smuh
+tupl : `()` brkit me likha gya n bdla za skne wala (immutable) smuh
+dict : `{}` brkit me `key: value` ke zoro me data rkhne wala smuh
+indeks : list ya tupl me item ka sthan, zo hmesha `0` se shuru hota h
+append() : list ke aakhri me naya item zorne wala trika
+
+rikt sthan bhriye
+1. python me list ko _______ brkit ke xndr likha zata h. ([] bde)
+2. list me phle item ka indeks hmesha _______ hota h. (0)
+3. list ke aakhri me naya item zorne ke liye _______ ka upyog hota h. (append)
+4. _______ ko chhote brkit `()` me likhte h xur iske man bdle nhi za skte. (tupl)
+5. dikshnri (`dict`) me data _______ xur man (`key: value`) ke zoro me hota h. (kunzi)
+
+shhi milan kizie
+1. [10, 20, 30] -> list (mutable)
+2. (10, 20, 30) -> tupl (immutable)
+3. {"a": 1, "b": 2} -> dict (key: value)
+4. len(x) -> kul items ki ginti
+5. x[0] -> phla item
+
+kuestion xur ans
+prshn 1: list xur tupl me mukhy xntr kya h?
+uttr: list ko `[]` me likhte h xur uske man bdle za skte h (mutable), zbki tupl ko `()` me likhte h xur bnne ke bad uske man bdle nhi za skte (immutable).
+
+prshn 2: `x = [5, 10, 15, 20]` me `x[0]` xur `x[-1]` ke man kya honge?
+uttr: `x[0]` phla item `5` dega, xur `x[-1]` aakhri item `20` dega.
+
+prshn 3: dikshnri (`dict`) kya hoti h? ek udahrn dijiye.
+uttr: dikshnri `{}` brkit me kunzi xur man (`key: value`) ke zoro me data store krti h, zise `desh = {"nam": "bharxt", "razdhhani": "dilli"}`.
+
+prshn 4: kisi list ki kul lmbai zanne xur usme naya item zorne ke liye kaun se fnkshn upyog hote h?
+uttr: kul lmbai zanne ke liye `len()` xur aakhri me naya item zorne ke liye `append()` ka upyog hota h.
