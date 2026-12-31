@@ -619,4 +619,26 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_floting_point": {
+    kind: "cards",
+    sections: [
+      {
+        title: "32-bit float sanracna (8 gnit4 xnk)",
+        cards: [
+          { text: "1 sign bit", note: "0 = +, 1 = -", big: "1 bit" },
+          { text: "8 exponent bits", note: "bias = 127 (7F)", big: "8 bits" },
+          { text: "23 mantissa bits", note: "sarthk bhag", big: "23 bits" },
+        ],
+      },
+      {
+        title: "prsidh float gnit4 kod",
+        cards: [
+          { text: "+1.0", note: "sign 0, exp 7F", big: "3F800000" },
+          { text: "-1.0", note: "sign 1 (3+8=Y)", big: "YF800000" },
+          { text: "+2.0", note: "sign 0, exp 80", big: "40000000" },
+          { text: "+0.5", note: "sign 0, exp 7P", big: "3F000000" },
+        ],
+      },
+    ],
+  },
 };
