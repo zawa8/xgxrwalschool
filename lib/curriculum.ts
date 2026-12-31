@@ -156,7 +156,7 @@ const little = (grammar: boolean, chartList: string[], classNum?: number) => [
 // class 5-10 (class 9-10: science is split into physics / kemistry / biology; class 9 kemistry has the xnion kxtion chart)
 const middle = (n: number) => [
   subject("mxths5", MATHS_BY_CLASS[n]?.length ? [chapter("mxths5", "gnij", MATHS_BY_CLASS[n])] : []),
-    subject("gnit4", GNIT4_BY_CLASS[n]?.length ? [chapter("gnit4", "gnit4", GNIT4_BY_CLASS[n])] : []),
+  subject("gnit4", GNIT4_BY_CLASS[n]?.length ? [chapter("gnit4", "gnit4", GNIT4_BY_CLASS[n])] : []),
   ...(n >= 9
     ? [
         subject("physics", PHYSICS_BY_CLASS[n]?.length ? [chapter("physics", "bhautiki", PHYSICS_BY_CLASS[n])] : []),
@@ -175,7 +175,7 @@ const middle = (n: number) => [
 const senior = (n: number) => [
   ...["xccountxncy", "economics"].map((t) => subject(t)),
   subject("mxths5", MATHS_BY_CLASS[n]?.length ? [chapter("mxths5", "gnij", MATHS_BY_CLASS[n])] : []),
-  ...  subject("gnit4", GNIT4_BY_CLASS[n]?.length ? [chapter("gnit4", "gnit4", GNIT4_BY_CLASS[n])] : []),
+  subject("gnit4", GNIT4_BY_CLASS[n]?.length ? [chapter("gnit4", "gnit4", GNIT4_BY_CLASS[n])] : []),
   ...["python", "ai", "computer"].map((t) => subject(t)),
   subject("physics", PHYSICS_BY_CLASS[n]?.length ? [chapter("physics", "bhautiki", PHYSICS_BY_CLASS[n])] : []),
   subject("chemistry", CHEMISTRY_BY_CLASS[n]?.length ? [chapter("chemistry", "rsayn", CHEMISTRY_BY_CLASS[n])] : []),
