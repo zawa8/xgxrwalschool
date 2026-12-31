@@ -1,0 +1,112 @@
+[
+  {
+    "q": "ai ki wvh shakha zo mshinon ko kemre ke madhym se tswwiren xur widio smzhne ki shkti deti h, kya khhlati h?",
+    "options": [
+      "kmpyutr wizn (computer vision)",
+      "nlp",
+      "data entri",
+      "spredshit"
+    ],
+    "answer": 0,
+    "why": "kmpyutr wizn mshinon ko dizitl tswwir xur widio dekhkr phhcanne ke yogy bnata h."
+  },
+  {
+    "q": "kisi dizitl tswwir ke sbse chhote bindu (dot) ko kya khhte h?",
+    "options": [
+      "piksl (pixel)",
+      "bit",
+      "tokn",
+      "byte"
+    ],
+    "answer": 0,
+    "why": "hr dizitl tswwir hazaro-lakho chhote piksl se milkr bni hoti h."
+  },
+  {
+    "q": "inme se kaun sa kmpyutr wizn ka ek mukhy upyog h?",
+    "options": [
+      "mobail me cehra phhcanne (face recognition) xur bina draiwr ki kar",
+      "kewl gane sunna",
+      "kewl teksht taip krna",
+      "kagz print krna"
+    ],
+    "answer": 0,
+    "why": "fesh lok, srrk ke snket prhna xur medikl sken ki zanc kmpyutr wizn ke upyog h."
+  },
+  {
+    "q": "zb trening data xnsantulit ya xdhura hone ke karn ai glt nirnny leta h, to use kya khhte h?",
+    "options": [
+      "ai pakshpat (ai bias)",
+      "dip lrning",
+      "toknizashn",
+      "fast prossesing"
+    ],
+    "answer": 0,
+    "why": "xdhure ya pakshpati data se ai modl kisi wrg ke prti glt nirnny le skta h, zise ai bias khhte h."
+  },
+  {
+    "q": "ai pakshpat (ai bias) ko kaise km kiya za skta h?",
+    "options": [
+      "santulit, saf xur nishpksh trening data dekr",
+      "data ko dilit krke",
+      "kompyutr bnd krke",
+      "kewl ek hi udahrn dekr"
+    ],
+    "answer": 0,
+    "why": "santulit xur sabhi wrgo ka shhi data dene se ai modl nishpksh nirnny leta h."
+  },
+  {
+    "q": "ai ki mdd se bnai gyi nakli tswwir, widio ya awaz ko kya khhte h?",
+    "options": [
+      "dipfek (deepfake)",
+      "piksl",
+      "chatbhot",
+      "algoritm"
+    ],
+    "answer": 0,
+    "why": "dipfek ai dwara bnai gyi nakli midiya fail hoti h ziska upyog zhhuth failane me ho skta h."
+  },
+  {
+    "q": "ai sistm me upyogkrta ki nizi zankari ko surkshit rkhne ke niyam ko kya khhte h?",
+    "options": [
+      "data praiwesi (data privacy)",
+      "ai bias",
+      "dipfek",
+      "toknizashn"
+    ],
+    "answer": 0,
+    "why": "data privacy yhh sunishcit krti h ki kisi ka nizi data bina anumati share n ho."
+  },
+  {
+    "q": "ai ka shhi, surkshit xur manw klyan ke liye upyog krne ke siddhant kya khhlate h?",
+    "options": [
+      "ai nyetikta (ai ethics)",
+      "hardweyr dizain",
+      "netwrk speed",
+      "koding sinteks"
+    ],
+    "answer": 0,
+    "why": "ai ethics hme imandari, surksha xur nishpksh rup se ai bnanew upyog krna sikhati h."
+  },
+  {
+    "q": "bina draiwr ki kar (self-driving car) srrk pr rukne ke snket (stop sign) ko kis tkniik se phhcanti h?",
+    "options": [
+      "kmpyutr wizn",
+      "kewl wois xsistent",
+      "spredshit",
+      "klok"
+    ],
+    "answer": 0,
+    "why": "kmpyutr wizn kemre se srrk ke snket xur rste ki rukawto ko turnt phhcanta h."
+  },
+  {
+    "q": "hme ai tkniik ka upyog kis udheshy ke liye krna cahiye?",
+    "options": [
+      "manw klyan, surksha xur smasyaon ke hal ke liye",
+      "zhhuthi khbr failane ke liye",
+      "kisi ka nizi data curane ke liye",
+      "pakshpat krne ke liye"
+    ],
+    "answer": 0,
+    "why": "ai ka mool udheshy manw ziwn ko surkshit xur srxl bnana h."
+  }
+]
