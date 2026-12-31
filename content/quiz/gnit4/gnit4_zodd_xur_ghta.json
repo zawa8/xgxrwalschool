@@ -1,0 +1,112 @@
+[
+  {
+    "q": "gnit4 me zodd krne ke liye ungliyon ke sath kya kiya zata h?",
+    "options": [
+      "ungliyon ko khola zata h",
+      "ungliyon ko bnd kiya zata h",
+      "hath piche rkha zata h",
+      "kuch nhi krte"
+    ],
+    "answer": 0,
+    "why": "zodd krne ke liye ungliyon ya xnguthe ko khola zata h, xur ghta ke liye bnd kiya zata h."
+  },
+  {
+    "q": "gnit4 me daya hath xur baya hath kya drshate h?",
+    "options": [
+      "daya ikayi (0-9) xur baya dhai (10-90)",
+      "daya dhai xur baya ikayi",
+      "dono kewl ikayi",
+      "dono kewl dhai"
+    ],
+    "answer": 0,
+    "why": "daya hath ikayi (0 se 9) ko xur baya hath dhai (10 se 90) ko drshata h."
+  },
+  {
+    "q": "dono hatho ki mdd se gnit4 me xdhiktm kitni snkhya dikhayi za skti h?",
+    "options": [
+      "99",
+      "50",
+      "10",
+      "100"
+    ],
+    "answer": 0,
+    "why": "baye hath pr 90 xur daye hath pr 9 milakr xdhiktm 99 dikhaya za skta h."
+  },
+  {
+    "q": "ek 4-bit nibble me kitne bits hote h?",
+    "options": [
+      "4 bits",
+      "8 bits",
+      "2 bits",
+      "16 bits"
+    ],
+    "answer": 0,
+    "why": "car bits (4-bit) ke smuh ko nibble khhte h, zo 0 se 15 tk man rkhta h."
+  },
+  {
+    "q": "nibble `1010` (10) ka gnit4 xnk prtik kya hota h?",
+    "options": [
+      "L",
+      "Y",
+      "V",
+      "F"
+    ],
+    "answer": 0,
+    "why": "1010 = 8 + 2 = 10, ziska gnit4 prtik L hota h."
+  },
+  {
+    "q": "nibble `1100` (12) kis gnit4 prtik ko drshata h?",
+    "options": [
+      "V",
+      "W",
+      "P",
+      "Y"
+    ],
+    "answer": 0,
+    "why": "1100 = 8 + 4 = 12, ziska gnit4 prtik V hota h."
+  },
+  {
+    "q": "nibble `1111` (15) ka gnit4 xnk prtik kya h?",
+    "options": [
+      "F",
+      "P",
+      "W",
+      "L"
+    ],
+    "answer": 0,
+    "why": "1111 = 8 + 4 + 2 + 1 = 15, ziska gnit4 prtik F hota h."
+  },
+  {
+    "q": "gnit4 prtik W (13) ka 4-bit nibble man kya hoga?",
+    "options": [
+      "1101",
+      "1100",
+      "1110",
+      "1011"
+    ],
+    "answer": 0,
+    "why": "13 = 8 + 4 + 1 = 1101, zise gnit4 me W se likha zata h."
+  },
+  {
+    "q": "ek byte (8-bit) ko likhne ke liye kitne gnit4 xnko ki aawshykta hoti h?",
+    "options": [
+      "2 gnit4 xnk (2 nibble)",
+      "1 gnit4 xnk",
+      "4 gnit4 xnk",
+      "8 gnit4 xnk"
+    ],
+    "answer": 0,
+    "why": "1 byte = 8 bits = 2 nibble, isliye ise do gnit4 prtiko se drshaya zata h."
+  },
+  {
+    "q": "nibble `0101` kis gnit4 xnk ke brabr hota h?",
+    "options": [
+      "5",
+      "10",
+      "3",
+      "7"
+    ],
+    "answer": 0,
+    "why": "0101 = 4 + 1 = 5 (ek xngutha) hota h."
+  }
+]
