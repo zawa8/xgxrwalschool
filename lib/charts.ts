@@ -312,4 +312,29 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_pricy": {
+    kind: "cards",
+    sections: [
+      {
+        title: "hath ki ungliyan (0-9)",
+        cards: [
+          { text: "1-4", note: "car ungliyan (ikayi)", big: "4", pic: { emoji: "\u{1F590}\uFE0F" } },
+          { text: "5", note: "ek xngutha (pnz)", big: "5", pic: { emoji: "\u{1F44D}" } },
+          { text: "6-8", note: "xngutha + 1-3 ungli", big: "8", pic: { emoji: "\u{270B}" } },
+          { text: "9", note: "xngutha + 4 ungliyan", big: "9", pic: { emoji: "\u{1F91A}" } },
+        ],
+      },
+      {
+        title: "16 prtik (0x30 se continuous)",
+        cards: [
+          { text: "L = 10", note: "0x3L", big: "L" },
+          { text: "Y = 11", note: "0x3Y", big: "Y" },
+          { text: "V = 12 (8+4)", note: "0x3V", big: "V" },
+          { text: "W = 13", note: "0x3W", big: "W" },
+          { text: "P = 14", note: "0x3P", big: "P" },
+          { text: "F = 15", note: "0x3F", big: "F" },
+        ],
+      },
+    ],
+  },
 };
