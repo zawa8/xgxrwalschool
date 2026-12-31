@@ -1,0 +1,112 @@
+[
+  {
+    "q": "python me list ko kis brkit ke xndr likha zata h?",
+    "options": [
+      "bde brkit []",
+      "chhote brkit ()",
+      "mzhle brkit {}",
+      "koniy brkit <>"
+    ],
+    "answer": 0,
+    "why": "list ko bde brkit `[]` me likha zata h xur iske man bdle za skte h."
+  },
+  {
+    "q": "list ya tupl me phle item ka indeks hmesha kitna hota h?",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "10"
+    ],
+    "answer": 0,
+    "why": "python me indexing hmesha 0 se shuru hoti h."
+  },
+  {
+    "q": "list ke aakhri me naya item zorne ke liye kaun sa trika upyog hota h?",
+    "options": [
+      "append()",
+      "add()",
+      "push()",
+      "insert_end()"
+    ],
+    "answer": 0,
+    "why": "`list.append(item)` naye item ko list ke sbse aakhri me zodd deta h."
+  },
+  {
+    "q": "inme se kaun sa smuh bnne ke bad bdla nhi za skta (immutable)?",
+    "options": [
+      "tupl ()",
+      "list []",
+      "dict {}",
+      "set {}"
+    ],
+    "answer": 0,
+    "why": "tupl `()` immutable hota h; ek bar bnne ke bad iske man bdle nhi za skte."
+  },
+  {
+    "q": "dikshnri (`dict`) me data kis rup me store hota h?",
+    "options": [
+      "kunzi xur man (key: value) ke zoro me",
+      "kewl indeks ke crm me",
+      "kewl ek-ek xkshr ke rup me",
+      "bina kisi kunzi ke"
+    ],
+    "answer": 0,
+    "why": "dict `{}` me hr man ke sath ek unique kunzi (`key: value`) zudi hoti h."
+  },
+  {
+    "q": "kisi list, tupl ya dict me kul items ki ginti zanne ke liye kaun sa fnkshn h?",
+    "options": [
+      "len()",
+      "count_all()",
+      "size()",
+      "total()"
+    ],
+    "answer": 0,
+    "why": "`len(x)` kisi bhi smuh ke kul items ki snkhya btata h."
+  },
+  {
+    "q": "ydi `nums = [10, 20, 30, 40]` ho, to `nums[-1]` ka man kya hoga?",
+    "options": [
+      "40",
+      "10",
+      "30",
+      "erxr"
+    ],
+    "answer": 0,
+    "why": "indeks `-1` list ke sbse aakhri item (40) ko drshata h."
+  },
+  {
+    "q": "ydi `chatr = {\"nam\": \"ram\", \"umr\": 17}` ho, to `chatr[\"umr\"]` ka man kya milega?",
+    "options": [
+      "17",
+      "ram",
+      "umr",
+      "0"
+    ],
+    "answer": 0,
+    "why": "dikshnri me kunzi `\"umr\"` dene pr uska man `17` prapt hota h."
+  },
+  {
+    "q": "ek khali dikshnri (empty dict) bnane ke liye kya likha zata h?",
+    "options": [
+      "{}",
+      "[]",
+      "()",
+      "empty()"
+    ],
+    "answer": 0,
+    "why": "khali mzhle brkit `{}` se ek khali dikshnri bnti h."
+  },
+  {
+    "q": "list ke kisi item ko indeks ke adhar pr htane ke liye kaun sa trika upyog hota h?",
+    "options": [
+      "pop()",
+      "cut()",
+      "drop()",
+      "erase()"
+    ],
+    "answer": 0,
+    "why": "`pop(index)` diye gye indeks ka item list se htakr waps krta h."
+  }
+]
