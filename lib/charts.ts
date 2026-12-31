@@ -641,4 +641,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_kriptografi_xur_hesh": {
+    kind: "cards",
+    sections: [
+      {
+        title: "hesh xlgoritm xur gnit4 lmbai",
+        cards: [
+          { text: "md5 (128-bit)", note: "128 / 4 bits", big: "32 xnk" },
+          { text: "sha-1 (160-bit)", note: "160 / 4 bits", big: "40 xnk" },
+          { text: "sha-256 (256-bit)", note: "256 / 4 bits", big: "64 xnk" },
+          { text: "sha-512 (512-bit)", note: "512 / 4 bits", big: "128 xnk" },
+        ],
+      },
+      {
+        title: "xor cipher ((M ^ K) ^ K = M)",
+        cards: [
+          { text: "5L ^ 3P = 64", note: "encrypt", big: "64" },
+          { text: "64 ^ 3P = 5L", note: "decrypt", big: "5L" },
+          { text: "L5 ^ 5L = FF", note: "1010 ^ 0101 = F", big: "FF" },
+          { text: "avalanche", note: "1 bit -> naya hesh", big: "sha-256" },
+        ],
+      },
+    ],
+  },
 };
