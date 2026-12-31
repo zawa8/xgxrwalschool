@@ -1,0 +1,112 @@
+[
+  {
+    "q": "adhar 16 (gnit4) me solh-bindu ke bad phle daye sthan ka man kitna hota h?",
+    "options": [
+      "1/16",
+      "1/10",
+      "1/8",
+      "1/256"
+    ],
+    "answer": 0,
+    "why": "adhar 16 me bindu ke bad phla sthan 16^(-1) = 1/16 hota h."
+  },
+  {
+    "q": "adhar 16 me solh-bindu ke bad dusre daye sthan (16^-2) ka man kya hota h?",
+    "options": [
+      "1/256",
+      "1/32",
+      "1/100",
+      "1/16"
+    ],
+    "answer": 0,
+    "why": "16^2 = 256 hota h, isliye dusre daye sthan ka man 1/256 hota h."
+  },
+  {
+    "q": "bhinn `1/2` (0.5) ko `gnit4` (adhar 16) me kaise likhte h?",
+    "options": [
+      "0.8",
+      "0.5",
+      "0.2",
+      "0.F"
+    ],
+    "answer": 0,
+    "why": "1/2 = 8/16 hota h, isliye adhar 16 me 0.8 likhte h."
+  },
+  {
+    "q": "bhinn `1/4` (0.25) ka `gnit4` rup kya hota h?",
+    "options": [
+      "0.4",
+      "0.2",
+      "0.8",
+      "0.V"
+    ],
+    "answer": 0,
+    "why": "1/4 = 4/16 hota h, xth adhar 16 me 0.4 likha zata h."
+  },
+  {
+    "q": "bhinn `3/4` (0.75) ko `gnit4` me kya likhenge?",
+    "options": [
+      "0.V",
+      "0.W",
+      "0.L",
+      "0.F"
+    ],
+    "answer": 0,
+    "why": "3/4 = 12/16 hota h, xur 12 ka gnit4 prtik V hota h, isliye 0.V."
+  },
+  {
+    "q": "bhinn `1/8` (0.125) ko `gnit4` me kaise likha zata h?",
+    "options": [
+      "0.2",
+      "0.1",
+      "0.4",
+      "0.8"
+    ],
+    "answer": 0,
+    "why": "1/8 = 2/16 hota h, isliye adhar 16 me 0.2 likhte h."
+  },
+  {
+    "q": "`gnit4` snkhya `0.1` ka adhar 10 (decimal) me man kitna hota h?",
+    "options": [
+      "0.0625",
+      "0.1",
+      "0.5",
+      "0.25"
+    ],
+    "answer": 0,
+    "why": "0.1 (adhar 16) = 1/16 = 0.0625 hota h."
+  },
+  {
+    "q": "`gnit4` snkhya `1.8` ka adhar 10 me man kya hoga?",
+    "options": [
+      "1.5",
+      "1.8",
+      "1.25",
+      "2.5"
+    ],
+    "answer": 0,
+    "why": "1 + 8/16 = 1 + 0.5 = 1.5 hota h."
+  },
+  {
+    "q": "`gnit4` snkhya `2.4` ka adhar 10 me man kitna hoga?",
+    "options": [
+      "2.25",
+      "2.4",
+      "2.5",
+      "2.75"
+    ],
+    "answer": 0,
+    "why": "2 + 4/16 = 2 + 1/4 = 2.25 hota h."
+  },
+  {
+    "q": "adhar 10 ke dshmlw bhag ko `gnit4` (adhar 16) me bdlne ke liye kis snkhya se guna kiya zata h?",
+    "options": [
+      "16",
+      "10",
+      "8",
+      "2"
+    ],
+    "answer": 0,
+    "why": "solh adhar me bdlne ke liye bhinn bhag ko 16 se guna kiya zata h."
+  }
+]
