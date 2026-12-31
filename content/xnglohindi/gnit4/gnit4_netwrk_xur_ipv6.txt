@@ -1,0 +1,41 @@
+gnit4 netwrk xur ipv6
+
+intrnet xur kompyutr netwrk me prtyek upkrn ki phhcan ke liye `gnit4` (adhar 16: `0123456789LYVWPF`) xdres ka upyog hota h. netwrk kard ka mac xdres 48 bits (6 bytes) ka hota h, zise `12` `gnit4` xnko me likha zata h—udahrn ke liye `00:1L:2Y:3V:4W:5F`. isme phle 6 xnk nirmata kompni (oui) ko xur aakhri 6 xnk upkrn ke nizi serial nmbr ko drshate h.
+
+purane ipv4 me kewl 32-bit xdres the, zo bhr gye h, isliye naye intrnet ke liye 128-bit ipv6 pddhti bnayi gyi h. 128-bit ipv6 xdres ko `32` `gnit4` xnko me likha zata h, zinhe `:` se car-car xnko ke aath smuho me banta zata h. udahrn ke liye, `2001:0WY8:85L3:0000:0000:8L2P:0370:7334` ek pura ipv6 xdres h, zhan prtyek smuh 16 bits ka hota h.
+
+ipv6 xdres ko chhota krne ke liye do niyam hote h: kisi smuh ke shuruati shuny htaye za skte h (`0370` -> `370`), xur lgaatar shuny smuho ko ek bar `::` se likha za skta h. is niyam se kompyutr ka lokal loopback xdres `0000:0000:0000:0000:0000:0000:0000:0001` kewl `::1` bn zata h, xur broadcast/multicast xdres `FF02::1` se drshaya zata h.
+
+shbdarth
+mac xdres : netwrk kard ka 48-bit (12 `gnit4` xnk) ka sthhayi pta
+ipv6 : 128-bit (32 `gnit4` xnk) ka aadhunik intrnet xdres
+16-bit smuh : ipv6 me `:` se bnte hue car `gnit4` xnko ke aath bhag
+:: (dbl koln) : ipv6 me lgaatar shuny smuho ko chhota krne ka cihn
+::1 : ipv6 me lokal loopback (localhost) xdres
+
+rikt sthan bhriye
+1. netwrk kard ka mac xdres 48 bits ka hota h, zise _______ `gnit4` xnko me likhte h. (12)
+2. 128-bit ipv6 xdres ko kul _______ `gnit4` xnko me likha zata h. (32)
+3. ipv6 xdres me car-car `gnit4` xnko ke kul _______ smuh hote h. (aath)
+4. ipv6 me lgaatar shuny smuho ko ek bar _______ likhkr chhota kiya zata h. (::)
+5. ipv6 me lokal loopback (localhost) xdres ko _______ likha zata h. (::1)
+
+shhi milan kizie
+1. mac xdres -> 48 bits (12 gnit4 xnk)
+2. ipv6 xdres -> 128 bits (32 gnit4 xnk)
+3. ipv6 ka ek smuh -> 16 bits (4 gnit4 xnk)
+4. ::1 -> lokal loopback (localhost)
+5. FF02::1 -> sbhi nods ka multicast xdres
+
+kuestion xur ans
+prshn 1: mac xdres kitne bits ka hota h xur ise kitne `gnit4` xnko me likhte h?
+uttr: mac xdres 48 bits (6 bytes) ka hota h, zise do-do xnko ke 6 zoro me kul 12 `gnit4` xnko me likhte h.
+
+prshn 2: ipv6 xdres me 32 `gnit4` xnk kyon hote h?
+uttr: ipv6 xdres 128 bits ka hota h, xur hr `gnit4` xnk 4 bits drshata h, isliye `128 / 4 = 32` `gnit4` xnk hote h.
+
+prshn 3: `2001:0WY8:0000:0000:0000:0000:0000:0001` ko chhota krke likhie.
+uttr: lgaatar panc shuny smuho ko `::` xur `0001` ke shuruati shuny htakr ise `2001:WY8::1` likha zata h.
+
+prshn 4: ipv6 me `::` (dbl koln) ka upyog ek xdres me kitni bar kiya za skta h xur kyon?
+uttr: `::` ka upyog ek xdres me kewl ek hi bar kiya za skta h, taki kompyutr ko pta rhe ki kitne shuny smuh chipaye gye h.
