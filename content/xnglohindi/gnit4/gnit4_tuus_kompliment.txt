@@ -1,0 +1,41 @@
+gnit4 tuus kompliment
+
+kompyutr me dhhnatmk (+) xur rinnatmk (-) dono prkar ki snkhyaon ko store krne ke liye tuus kompliment (two's complement) pddhti ka upyog hota h. ek 8-bit signed byte (`00` se `FF` tk) me sbse baya bit sign bit hota h. isliye `00` se `7F` (`0` se `+127`) tk ki snkhyaen dhhnatmk hoti h, zbki `80` se `FF` (`-128` se `-1`) tk ki snkhyaen rinnatmk hoti h.
+
+kisi dhhnatmk snkhya ka rinnatmk rup (`-x`) nikalne ke liye phle har `gnit4` xnk ko `F` (15) me se ghata kr wns kompliment (`FF - x`) nikalte h, xur fir usme `1` zodd dete h (`FF - x + 1`). udahrn ke liye, `-1` nikalne ke liye `FF - 01 + 1 = FP + 1 = FF` prapt hota h. isi trvh `-10` (`-0L`) nikalne pr `FF - 0L + 1 = F5 + 1 = F6` bnta h.
+
+is pddhti ka sbse bra labh yhh h ki zodd xur ghata ek hi srkit se ho zate h. udahrn ke liye, `20 + (-1)` krne pr `14 + FF = 113` aata h; 8-bit me aakhri hasil (`1`) ko chor dene pr `13` (16 + 3 = 19) shhi uttr milta h.
+
+shbdarth
+tuus kompliment : rinnatmk snkhyaon ko drshane ki `FF - x + 1` pddhti
+sign bit : byte ka sbse baya bit (`0` = dhhnatmk, `1` = rinnatmk)
+7F : 8-bit signed byte ki sbse bri dhhnatmk snkhya (+127)
+80 : 8-bit signed byte ki sbse chhoti rinnatmk snkhya (-128)
+FF : 8-bit signed byte me `-1` ka `gnit4` rup
+
+rikt sthan bhriye
+1. 8-bit signed byte me `00` se _______ (+127) tk dhhnatmk snkhyaen hoti h. (7F)
+2. 8-bit signed byte me `-1` ko `gnit4` me _______ likhte h. (FF)
+3. 8-bit signed byte ki sbse chhoti rinnatmk snkhya `-128` ka `gnit4` rup _______ hota h. (80)
+4. kisi 8-bit snkhya `x` ka tuus kompliment (`-x`) _______ sutr se nikala zata h. (FF - x + 1)
+5. 8-bit me `-10` (`-0L`) ka `gnit4` rup _______ hota h. (F6)
+
+shhi milan kizie
+1. +127 -> 7F
+2. -128 -> 80
+3. -1 -> FF
+4. -2 -> FP
+5. -16 (-10) -> F0
+
+kuestion xur ans
+prshn 1: 8-bit signed byte me `00–7F` xur `80–FF` kin snkhyaon ko drshate h?
+uttr: `00` se `7F` (`0` se `+127`) dhhnatmk snkhyaon ko xur `80` se `FF` (`-128` se `-1`) rinnatmk snkhyaon ko drshate h.
+
+prshn 2: `gnit4` me `-1` ka rup `FF` kaise bnta h?
+uttr: `1` (`01`) ka tuus kompliment `FF - 01 + 1 = FP + 1 = FF` hota h, isliye `-1` ko `FF` likhte h.
+
+prshn 3: 8-bit me `-5` (`-05`) ka `gnit4` rup nikalie.
+uttr: `FF - 05 + 1 = FL + 1 = FY` (`251` = `256 - 5`), xrtat `-5` ko `FY` likhenge.
+
+prshn 4: tuus kompliment me `0` ka ek hi rup (`00`) kyon hota h?
+uttr: `00` ka tuus kompliment `FF - 00 + 1 = 100` hota h, zisme 8-bit ke aakhri `1` ko chorne pr waps `00` hi milta h.
