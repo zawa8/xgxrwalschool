@@ -596,4 +596,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_tuus_kompliment": {
+    kind: "cards",
+    sections: [
+      {
+        title: "8-bit signed byte shrenni",
+        cards: [
+          { text: "00 = 0", note: "shuny", big: "00" },
+          { text: "7F = +127", note: "sbse bra +", big: "7F" },
+          { text: "80 = -128", note: "sbse chhota -", big: "80" },
+          { text: "FF = -1", note: "256 - 1", big: "FF" },
+        ],
+      },
+      {
+        title: "tuus kompliment udahrn (FF - x + 1)",
+        cards: [
+          { text: "-2 = FP", note: "256 - 2 = 254", big: "FP" },
+          { text: "-5 = FY", note: "256 - 5 = 251", big: "FY" },
+          { text: "-10 = F6", note: "256 - 10 = 246", big: "F6" },
+          { text: "-16 = F0", note: "256 - 16 = 240", big: "F0" },
+        ],
+      },
+    ],
+  },
 };
