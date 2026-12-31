@@ -437,4 +437,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_xur_baynri": {
+    kind: "cards",
+    sections: [
+      {
+        title: "8-bit byte = 2 gnit4 xnk",
+        cards: [
+          { text: "1010 1100", note: "10 xur 12", big: "LV" },
+          { text: "1011 1001", note: "11 xur 9", big: "Y9" },
+          { text: "1100 1101", note: "12 xur 13", big: "VW" },
+          { text: "1111 0101", note: "15 xur 5", big: "F5" },
+        ],
+      },
+      {
+        title: "bits se gnit4 size",
+        cards: [
+          { text: "4 bits", note: "1 nibble", big: "1 xnk" },
+          { text: "8 bits", note: "1 byte", big: "2 xnk" },
+          { text: "12 bits", note: "PV3", big: "3 xnk" },
+          { text: "16 bits", note: "1 word", big: "4 xnk" },
+        ],
+      },
+    ],
+  },
 };
