@@ -1,0 +1,41 @@
+gnit4 guna xur bhag
+
+adhar 16 (solh adhar) me `gnit4` ke 16 prtik (`0123456789LYVWPF`) ka upyog krke guna xur bhag kiya zata h. guna krte smy dono xnko ka gunnfl adhar 10 me nikal kr use 16 se bhag diya zata h. bhagfl hasil (carry) ke rup me baye sthan pr zata h, xur sheshfl ikayi sthan pr likha zata h.
+
+udahrn ke liye, ydi hme `4 x 5` krna ho, to 4 x 5 = 20 hota h. 20 ko 16 se bhag dene pr bhagfl 1 xur sheshfl 4 aata h, isliye adhar 16 me `4 x 5 = 14` (1 x 16 + 4) hota h. isi trvh `L x 2` (10 x 2 = 20) krne pr bhi uttr `14` aata h, xur `3 x 5 = 15` ko sidha `F` likhte h.
+
+adhar 16 me bhag krte smy bhi 16 ke gnnit ka upyog hota h. udahrn ke liye, ydi `18` (adhar 16 me, ziska man 1 x 16 + 8 = 24 h) ko `4` se bhag dena ho, to 24 / 4 = 6 aata h. isi trvh `20` (2 x 16 = 32) ko `8` se bhag dene pr uttr `4` prapt hota h, xur `1P` (30) ko `2` se bhag dene pr `15` yani `F` milta h.
+
+shbdarth
+gunnfl : do xnko ko guna krne pr prapt man
+solh-sthan : adhar 16 me dusre sthan ka man (16)
+14 (gnit4) : adhar 10 ki snkhya 20 (1 x 16 + 4)
+1P (gnit4) : adhar 10 ki snkhya 30 (1 x 16 + 14)
+20 (gnit4) : adhar 10 ki snkhya 32 (2 x 16 + 0)
+
+rikt sthan bhriye
+1. adhar 16 me `3 x 5` (15) ka man _______ hota h. (F)
+2. adhar 16 me `4 x 5` (20) ko _______ likhte h. (14)
+3. adhar 16 me `L x 2` (10 x 2 = 20) ka man _______ hota h. (14)
+4. adhar 16 me `20` (32) ko `8` se bhag dene pr uttr _______ aata h. (4)
+5. adhar 16 me `1P` (30) ko `2` se bhag dene pr uttr _______ aata h. (F)
+
+shhi milan kizie
+1. 3 x 5 -> F (15)
+2. 4 x 4 -> 10 (16)
+3. 4 x 5 -> 14 (20)
+4. 18 / 4 (24 / 4) -> 6
+5. 20 / 8 (32 / 8) -> 4
+
+kuestion xur ans
+prshn 1: adhar 16 me guna krne ka niyam kya h?
+uttr: dono xnko ka gunnfl nikal kr use 16 se bhag dete h; bhagfl hasil ke rup me baye zata h xur sheshfl daye sthan pr likha zata h.
+
+prshn 2: adhar 16 me `V x 2` (12 x 2) ka man nikalie.
+uttr: V ka man 12 hota h, isliye 12 x 2 = 24 = 1 x 16 + 8, xrtat uttr `18` hoga.
+
+prshn 3: adhar 16 me `8 x 4` ka man kya hoga?
+uttr: 8 x 4 = 32 = 2 x 16 + 0, isliye adhar 16 me `8 x 4 = 20` hoga.
+
+prshn 4: adhar 16 ki snkhya `18` (24) ko `6` se bhag dene pr kya prapt hoga?
+uttr: `18` ka adhar 10 me man 24 hota h, xur 24 / 6 = 4 prapt hota h.
