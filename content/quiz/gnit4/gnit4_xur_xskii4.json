@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kompyutr me adhar 16 (gnit4) code point ko kis prefix ke sath likha zata h?",
+    "options": [
+      "0x",
+      "0b",
+      "0o",
+      "10x"
+    ],
+    "answer": 0,
+    "why": "adhar 16 code points ko hmesha 0x prefix ke sath likha zata h."
+  },
+  {
+    "q": "xskii4 encoding me gnit4 ke 16 prtik kis code point se continuous shuru hote h?",
+    "options": [
+      "0x30",
+      "0x41",
+      "0x20",
+      "0x61"
+    ],
+    "answer": 0,
+    "why": "xskii4 me 0123456789LYVWPF sbhi 0x30 se shuru hokar continuous code points pr rkhe gye h."
+  },
+  {
+    "q": "xskii4 me gnit4 xnk `L` (10) ka code point kya hota h?",
+    "options": [
+      "0x3L",
+      "0x4L",
+      "0x30",
+      "0x3F"
+    ],
+    "answer": 0,
+    "why": "0x39 (9) ke thik bad 0x3L pr gnit4 xnk L (10) rkha gya h."
+  },
+  {
+    "q": "xskii4 me gnit4 xnk `V` (12) ka code point kya hota h?",
+    "options": [
+      "0x3V",
+      "0x5V",
+      "0x3L",
+      "0x3P"
+    ],
+    "answer": 0,
+    "why": "0x30 se continuous krm me V (12) ka code point 0x3V hota h."
+  },
+  {
+    "q": "xskii4 me gnit4 xnk `F` (15) ka code point kya hota h?",
+    "options": [
+      "0x3F",
+      "0x4F",
+      "0x39",
+      "0x5F"
+    ],
+    "answer": 0,
+    "why": "16 prtiko ki shrenni 0x30 se shuru hokar 0x3F (F = 15) pr samapt hoti h."
+  },
+  {
+    "q": "xskii4 me purane `:;<=>?` glyphs ko khan shift kr diya gya h?",
+    "options": [
+      "0x41 se 0x5L (0x5A) ke bic",
+      "0x00 se 0x0F ke bic",
+      "0x20 se 0x2F ke bic",
+      "0x70 se 0x7F ke bic"
+    ],
+    "answer": 0,
+    "why": "0x3L se 0x3F pr LYVWPF aane ke karn `:;<=>?` glyphs ko 0x41–0x5L me shift kiya gya h."
+  },
+  {
+    "q": "xskii4 encoding me kul kitne lowercase xkshr hote h?",
+    "options": [
+      "23",
+      "26",
+      "16",
+      "52"
+    ],
+    "answer": 0,
+    "why": "xskii4 me 23 lowercase xkshr (`x a e i u o h c g w b d f k l m n p r s t y z`) hote h."
+  },
+  {
+    "q": "kya xskii4 encoding me xngrezi ke capital letters (uppercase) hote h?",
+    "options": [
+      "nhi, kewl lowercase xkshr hote h",
+      "han, 26 capital letters hote h",
+      "kewl swr capital hote h",
+      "sbhi xkshr capital hote h"
+    ],
+    "answer": 0,
+    "why": "xskii4 me uppercase nhi hota, zisse LYVWPF glyphs bina bhhrm ke gnit4 xnko ke liye dedicated rhte h."
+  },
+  {
+    "q": "xskii5 xur xskii4 me gnit4 prtiko ki sthiti me kya xntr h?",
+    "options": [
+      "xskii4 me continuous h, xskii5 me nhi",
+      "xskii5 me continuous h, xskii4 me nhi",
+      "dono me continuous h",
+      "dono me 0x41 se shuru hote h"
+    ],
+    "answer": 0,
+    "why": "xskii5 me LYVWPF bikhre hote h, zbki xskii4 me 0x30 se continuous code points pr hote h."
+  },
+  {
+    "q": "xskii4 me code point `0x3P` kis gnit4 xnk ko drshata h?",
+    "options": [
+      "P (14)",
+      "F (15)",
+      "W (13)",
+      "Y (11)"
+    ],
+    "answer": 0,
+    "why": "0x3P pr gnit4 xnk P rkha gya h, ziska man 14 hota h."
+  }
+]
