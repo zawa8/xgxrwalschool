@@ -337,4 +337,35 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_zodd_xur_ghta": {
+    kind: "cards",
+    sections: [
+      {
+        title: "nibble 0-7 (0000 - 0111)",
+        cards: [
+          { text: "0000", note: "0", big: "0" },
+          { text: "0001", note: "1", big: "1" },
+          { text: "0010", note: "2", big: "2" },
+          { text: "0011", note: "3", big: "3" },
+          { text: "0100", note: "4", big: "4" },
+          { text: "0101", note: "5", big: "5" },
+          { text: "0110", note: "6", big: "6" },
+          { text: "0111", note: "7", big: "7" },
+        ],
+      },
+      {
+        title: "nibble 8-F (1000 - 1111)",
+        cards: [
+          { text: "1000", note: "8", big: "8" },
+          { text: "1001", note: "9", big: "9" },
+          { text: "1010", note: "10", big: "L" },
+          { text: "1011", note: "11", big: "Y" },
+          { text: "1100", note: "12 (8+4)", big: "V" },
+          { text: "1101", note: "13", big: "W" },
+          { text: "1110", note: "14", big: "P" },
+          { text: "1111", note: "15", big: "F" },
+        ],
+      },
+    ],
+  },
 };
