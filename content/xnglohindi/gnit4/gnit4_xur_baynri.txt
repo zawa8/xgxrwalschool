@@ -1,0 +1,41 @@
+gnit4 xur baynri
+
+kompyutr xndr se kewl do xnko (`0` xur `1`) ki bhasha smzhta h, zise baynri (adhar 2) pddhti khhte h. lmbhi baynri snkhyaon ko asani se prhne xur likhne ke liye `gnit4` (adhar 16) ka upyog hota h, kyonki `16 = 2^4` hota h. isliye car baynri bits (ek nibble) ka smuh sidhe ek `gnit4` xnk (`0123456789LYVWPF`) ke brabr hota h.
+
+udahrn ke liye, baynri snkhya `1010 1100` ko `gnit4` me bdlne ke liye daye se car-car bits ke zore bnaye zate h. baye zore `1010` ka man 10 (L) xur daye zore `1100` ka man 12 (V) hota h, isliye `10101100` ko `gnit4` me `LV` likhte h. isi trvh `gnit4` snkhya `F5` ko baynri me bdlne pr F = `1111` xur 5 = `0101` milkr `11110101` bnta h.
+
+is pddhti se 8-bit byte ko kewl do `gnit4` xnko me, xur 16-bit word ko car `gnit4` xnko me dikhaya za skta h. lmbhi `0` xur `1` ki ladiyon ki tulna me `gnit4` prtiko me galti ki smbhawna bhhut km rhti h, isliye kompyutr memory address xur rng code (color codes) me isi ka upyog hota h.
+
+shbdarth
+baynri : adhar 2 wali snkhya pddhti, zisme kewl `0` xur `1` hote h
+bit : baynri ka sbse chhota xnk (`0` ya `1`)
+4-bit nibble : car baynri bits ka smuh zo ek `gnit4` xnk (`0` se `F`) ke brabr hota h
+byte : aath baynri bits (8-bit) ka smuh, zise do `gnit4` xnko se likhte h
+LV : 8-bit baynri `10101100` ka `gnit4` rup
+
+rikt sthan bhriye
+1. baynri snkhya pddhti ka adhar _______ hota h. (2)
+2. baynri ke sbse chhote xnk (`0` ya `1`) ko _______ khhte h. (bit)
+3. car baynri bits ka smuh ek _______ xnk (`0` se `F`) ke brabr hota h. (gnit4)
+4. baynri `1010 1100` ko `gnit4` me _______ likhte h. (LV)
+5. `gnit4` xnk `F` ka 4-bit baynri rup _______ hota h. (1111)
+
+shhi milan kizie
+1. 1111 (baynri) -> F (gnit4)
+2. 1010 0101 (baynri) -> L5 (gnit4)
+3. 1100 1101 (baynri) -> VW (gnit4)
+4. 1 byte -> 8 bits (2 gnit4 xnk)
+5. 16-bit word -> 4 gnit4 xnk
+
+kuestion xur ans
+prshn 1: baynri se `gnit4` me bdlna itna asan kyon hota h?
+uttr: kyonki `16 = 2^4` hota h, isliye daye se 4-4 baynri bits (ek nibble) ke smuh bnakr unhe sidhe `gnit4` prtiko (`0` se `F`) me likha za skta h.
+
+prshn 2: `gnit4` snkhya `Y9` ko 8-bit baynri me likhie.
+uttr: Y (11) = `1011` xur 9 = `1001`, isliye `Y9` ka baynri rup `10111001` hoga.
+
+prshn 3: 12-bit baynri `1110 1100 0011` ko `gnit4` me bdlie.
+uttr: `1110` = P (14), `1100` = V (12), xur `0011` = 3, isliye uttr `PV3` hoga.
+
+prshn 4: kompyutr me baynri ki zghh `gnit4` ka upyog kyon kiya zata h?
+uttr: lmbhi baynri snkhyaon ko `gnit4` ke chhote prtiko me likhne se prhna asan hota h xur galti ki smbhawna km rhti h.
