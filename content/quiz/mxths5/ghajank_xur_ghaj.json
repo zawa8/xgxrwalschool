@@ -1,0 +1,112 @@
+[
+  {
+    "q": "10^4 me 10 ko kya khte h?",
+    "options": [
+      "aadhar",
+      "ghatank",
+      "gunnk",
+      "bhazk"
+    ],
+    "answer": 0,
+    "why": "zis snkhya ka bar-bar guna kiya zata h, use aadhar khte h."
+  },
+  {
+    "q": "2^5 me 5 ko kya khte h?",
+    "options": [
+      "ghatank",
+      "aadhar",
+      "sheshfl",
+      "wrgmul"
+    ],
+    "answer": 0,
+    "why": "upr likhi snkhya zo btati h ki aadhar ko kitni bar guna krna h, use ghatank khte h."
+  },
+  {
+    "q": "kisi bhi xshuny snkhya ki ghat 0 hone pr uska man kya hota h?",
+    "options": [
+      "1",
+      "0",
+      "whi snkhya",
+      "-1"
+    ],
+    "answer": 0,
+    "why": "ghatank ke niym ke xnusar a^0 = 1 hota h (zhan a != 0)."
+  },
+  {
+    "q": "3^3 ka man kitna hoga?",
+    "options": [
+      "27",
+      "9",
+      "6",
+      "81"
+    ],
+    "answer": 0,
+    "why": "3^3 ka xrth h 3 x 3 x 3 = 27."
+  },
+  {
+    "q": "sman aadhar wali snkhyaon ka guna krne pr ghatanko ka kya hota h?",
+    "options": [
+      "ghatank zur zate h",
+      "ghatank ghat zate h",
+      "ghatank guna hote h",
+      "koi bdlaw nhi hota"
+    ],
+    "answer": 0,
+    "why": "sman aadhar pr guna krne se ghatank zur zate h: a^m x a^n = a^(m+n)."
+  },
+  {
+    "q": "sman aadhar wali snkhyaon ka bhag krne pr ghatanko ka kya hota h?",
+    "options": [
+      "ghatank ghat zate h",
+      "ghatank zur zate h",
+      "ghatank bhag hote h",
+      "shuny ho zate h"
+    ],
+    "answer": 0,
+    "why": "sman aadhar pr bhag krne se ghatank ghat zate h: a^m / a^n = a^(m-n)."
+  },
+  {
+    "q": "4^3 x 4^2 ko ek ghat ke rup me kaise likhenge?",
+    "options": [
+      "4^5",
+      "4^6",
+      "16^5",
+      "4^1"
+    ],
+    "answer": 0,
+    "why": "aadhar sman hone pr ghatank zorenge: 3 + 2 = 5, yani 4^5."
+  },
+  {
+    "q": "7^6 / 7^2 ka srl rup kya hoga?",
+    "options": [
+      "7^4",
+      "7^8",
+      "7^3",
+      "7^12"
+    ],
+    "answer": 0,
+    "why": "bhag me ghatank ghatte h: 6 - 2 = 4, yani 7^4."
+  },
+  {
+    "q": "(2^3)^2 ka man ghatankiy rup me kya hoga?",
+    "options": [
+      "2^6",
+      "2^5",
+      "2^9",
+      "4^5"
+    ],
+    "answer": 0,
+    "why": "ghat ki ghat hone pr ghatanko ka guna hota h: 3 x 2 = 6, yani 2^6."
+  },
+  {
+    "q": "6,000 ko mank rup me kaise likhte h?",
+    "options": [
+      "6.0 x 10^3",
+      "60 x 10^2",
+      "0.6 x 10^4",
+      "6 x 10^4"
+    ],
+    "answer": 0,
+    "why": "mank rup me dshmlw ke phle 1 se 9 ke bic ka xnk hota h, xth 6.0 x 10^3."
+  }
+]

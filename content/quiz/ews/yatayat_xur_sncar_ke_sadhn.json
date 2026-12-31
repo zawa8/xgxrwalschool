@@ -1,0 +1,112 @@
+[
+  {
+    "q": "ek zghh se dusri zghh le zane wale wahno ko kya khhte h?",
+    "options": [
+      "yatayat ke sadhn",
+      "sncar ke sadhn",
+      "khel ke sadhn",
+      "krishi ke sadhn"
+    ],
+    "answer": 0,
+    "why": "ek zghh se dusri zghh aane-zane ke liye upyog kiye zane wale wahno ko yatayat ke sadhn khhte h."
+  },
+  {
+    "q": "yatayat ke kitne mukhy marg hote h?",
+    "options": [
+      "tin",
+      "do",
+      "car",
+      "panc"
+    ],
+    "answer": 0,
+    "why": "yatayat ke tin mukhy marg hote h: sthl marg, zl marg xur wayu marg."
+  },
+  {
+    "q": "bs xur relgadi kis marg ke sadhn h?",
+    "options": [
+      "sthl marg",
+      "zl marg",
+      "wayu marg",
+      "antriksh marg"
+    ],
+    "answer": 0,
+    "why": "zmin pr bni srk ya ptri pr clne wale wahno ko sthl marg ke sadhn khhte h."
+  },
+  {
+    "q": "yatayat ka sbse tez sadhn kaun sa h?",
+    "options": [
+      "wayu marg",
+      "sthl marg",
+      "zl marg",
+      "belgadi"
+    ],
+    "answer": 0,
+    "why": "hawai zhhaz (wayu marg) se bhhut km smy me lmbhi duri ty ki za skti h."
+  },
+  {
+    "q": "naw xur pani ka zhhaz kis marg pr clte h?",
+    "options": [
+      "zl marg",
+      "sthl marg",
+      "wayu marg",
+      "ptri pr"
+    ],
+    "answer": 0,
+    "why": "ndiyo xur smundro ke pani me clne wale wahn zl marg ke sadhn h."
+  },
+  {
+    "q": "sndesh ya bat dusro tk pvhuncane ke triko ko kya khhte h?",
+    "options": [
+      "sncar ke sadhn",
+      "yatayat ke sadhn",
+      "bhozn ke sadhn",
+      "sinchai ke sadhn"
+    ],
+    "answer": 0,
+    "why": "ptr, mobail fon, tiwi xur intarnet zise madhymo ko sncar ke sadhn khhte h."
+  },
+  {
+    "q": "inme se kaun sa ek sncar ka sadhn h?",
+    "options": [
+      "mobail fon",
+      "relgadi",
+      "helikoptr",
+      "skuter"
+    ],
+    "answer": 0,
+    "why": "mobail fon se hm turnt bat kr skte h xur sndesh bhez skte h."
+  },
+  {
+    "q": "aasman me urrne wale yatayat ke sadhn kaun se h?",
+    "options": [
+      "hawai zhhaz xur helikoptr",
+      "kar xur bs",
+      "naw xur stimr",
+      "cycle xur riksha"
+    ],
+    "answer": 0,
+    "why": "hawai zhhaz xur helikoptr wayu marg ke sadhn h."
+  },
+  {
+    "q": "trafik light me lal btti ka kya mtlb hota h?",
+    "options": [
+      "rukna",
+      "clna",
+      "tyar hona",
+      "tez daurna"
+    ],
+    "answer": 0,
+    "why": "srk pr lal btti hone pr wahno ko ruk zana cahiye."
+  },
+  {
+    "q": "srk par krte smy hme kiska upyog krna cahiye?",
+    "options": [
+      "zebra krosing ka",
+      "bic srk ka",
+      "ptri ka",
+      "nale ka"
+    ],
+    "answer": 0,
+    "why": "srk hmesha zebra krosing se xur daye-baye dekhkr par krni cahiye."
+  }
+]

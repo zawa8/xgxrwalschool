@@ -1,0 +1,112 @@
+[
+  {
+    "q": "dhnatmk snkhyaon, shuny xur rinatmk snkhyaon ke smuh ko kya khte h?",
+    "options": [
+      "purnank",
+      "prakrit snkhya",
+      "bhinn",
+      "dshmlw"
+    ],
+    "answer": 0,
+    "why": "dhnatmk, rinatmk snkhyaon xur shuny ke smuh ko purnank kha zata h."
+  },
+  {
+    "q": "shuny se choti snkhyaon ko kya khte h?",
+    "options": [
+      "rinatmk snkhyaen",
+      "dhnatmk snkhyaen",
+      "purn snkhyaen",
+      "sm snkhyaen"
+    ],
+    "answer": 0,
+    "why": "shuny se choti snkhyaon ke aage (-) ka cihn lgta h xur unhe rinatmk snkhyaen khte h."
+  },
+  {
+    "q": "snkhya rekha pr shuny ke kis or dhnatmk purnank hote h?",
+    "options": [
+      "dayi or",
+      "bayi or",
+      "upr ki or",
+      "nice ki or"
+    ],
+    "answer": 0,
+    "why": "snkhya rekha pr shuny ke dayi or dhnatmk xur bayi or rinatmk purnank hote h."
+  },
+  {
+    "q": "sbhi rinatmk purnanko me sbse bra purnank kaun sa h?",
+    "options": [
+      "-1",
+      "-100",
+      "0",
+      "-10"
+    ],
+    "answer": 0,
+    "why": "snkhya rekha pr -1 sbhi xny rinatmk purnanko ke dayi or hota h, isliye yvh sbse bra h."
+  },
+  {
+    "q": "-8 xur -3 me kaun sa purnank bra h?",
+    "options": [
+      "-3",
+      "-8",
+      "dono brabr h",
+      "pta nhi"
+    ],
+    "answer": 0,
+    "why": "snkhya rekha pr -3, -8 ke dayi or sthit hota h, xth -3 bra h."
+  },
+  {
+    "q": "shuny (0) kaisa purnank h?",
+    "options": [
+      "n dhnatmk xur n hi rinatmk",
+      "kewl dhnatmk",
+      "kewl rinatmk",
+      "dono"
+    ],
+    "answer": 0,
+    "why": "shuny ek udasin purnank h zo n dhnatmk hota h xur n hi rinatmk."
+  },
+  {
+    "q": "(+6) + (-4) ka man kitna hoga?",
+    "options": [
+      "+2",
+      "+10",
+      "-2",
+      "-10"
+    ],
+    "answer": 0,
+    "why": "xlg-xlg cihn hone pr 6 me se 4 ghatane pr 2 bcega xur bri snkhya ka (+) cihn lgega."
+  },
+  {
+    "q": "(-5) + (-3) ka man kya hoga?",
+    "options": [
+      "-8",
+      "+8",
+      "-2",
+      "+2"
+    ],
+    "answer": 0,
+    "why": "sman cihn hone pr 5 xur 3 ko zorkr whi (-) cihn lgaya zata h, yani -8."
+  },
+  {
+    "q": "snkhya rekha pr kisi purnank ke bayi or zane pr uske man pr kya xsr prta h?",
+    "options": [
+      "man ghatta h",
+      "man brhta h",
+      "koi xsr nhi prta",
+      "shuny ho zata h"
+    ],
+    "answer": 0,
+    "why": "snkhya rekha pr bayi or zane pr snkhya ka man hmesha km hota zata h."
+  },
+  {
+    "q": "-6 ke thik dayi or kaun sa purnank hota h?",
+    "options": [
+      "-5",
+      "-7",
+      "6",
+      "0"
+    ],
+    "answer": 0,
+    "why": "snkhya rekha pr -6 ke thik dayi or -5 sthit hota h."
+  }
+]

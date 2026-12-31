@@ -1,0 +1,112 @@
+[
+  {
+    "q": "badshah xkbr ne drbar me kya elan kiya?",
+    "options": [
+      "puri rat thnde talab ke pani me khdde rvhne wale ko bhari inam milega",
+      "sbse tez daudne wale ko inam milega",
+      "sbse xccha gana gane wale ko inam milega",
+      "sbse bdda mhl bnane wale ko inam milega"
+    ],
+    "answer": 0,
+    "why": "srdiyo ke dino me xkbr ne puri rat thnde pani me khdde rvhne ki cunauti ka elan kiya tha."
+  },
+  {
+    "q": "xkbr ki cunauti kisne swikar ki?",
+    "options": [
+      "ek grib brahmn ne",
+      "ek sipahi ne",
+      "ek wyapari ne",
+      "birbl ne"
+    ],
+    "answer": 0,
+    "why": "ek grib brahmn ne inam ki xasha me puri rat thnde pani me khdde rvhne ki cunauti swikar ki."
+  },
+  {
+    "q": "brahmn ko puri rat thnde pani me khdde rvhne ki himmt kaise mili?",
+    "options": [
+      "mhl me zlte hue diye ki roshni ko dekhkr",
+      "grm kpde phnkr",
+      "ag zlakr",
+      "dawai pikr"
+    ],
+    "answer": 0,
+    "why": "brahmn ne btaya ki wh puri rat mhl me zlte hue diye ki roshni ko dekhta rha zisse use himmt mili."
+  },
+  {
+    "q": "xkbr ne brahmn ko inam dene se kyo mna kr diya?",
+    "options": [
+      "xkbr ne kha ki tumhe mhl ke diye ki grmi mil rhi thi",
+      "brahmn rat ko so gya tha",
+      "khzane me paise nhi the",
+      "birbl ne mna kiya tha"
+    ],
+    "answer": 0,
+    "why": "xkbr ne trk diya ki mhl ke diye ki grmi milne ke karn use inam nhi milega."
+  },
+  {
+    "q": "xgle din drbar me kaun nhi xaya?",
+    "options": [
+      "birbl",
+      "senapti",
+      "brahmn",
+      "khzanci"
+    ],
+    "answer": 0,
+    "why": "brahmn ke sath hue xnyay se naraz hokr xgle din birbl drbar me nhi xaye."
+  },
+  {
+    "q": "sipahi bhezne pr birbl ne kya khla bheza?",
+    "options": [
+      "mai khicddi pka rha hu, pkne pr xauga",
+      "mai bimar hu",
+      "mai shhr se bahr hu",
+      "mai so rha hu"
+    ],
+    "answer": 0,
+    "why": "birbl ne sandesh bheza ki wh khicddi pka rhe hai xur pkne pr hi drbar xayege."
+  },
+  {
+    "q": "birbl ke ghr zane pr xkbr ne hndiya kha ltkte hue dekhi?",
+    "options": [
+      "bhot upar ek perr ki dal pr",
+      "culhe ke bilkul upar",
+      "zmin pr",
+      "kthre me"
+    ],
+    "answer": 0,
+    "why": "zmin pr ag zl rhi thi xur khicddi ki hndiya bhot upar perr ki dal pr ltk rhi thi."
+  },
+  {
+    "q": "birbl ne xkbr ko unki ghlati kaise smzhai?",
+    "options": [
+      "zb mhl ke diye se talab grm ho skta hai to is ag se khicddi bhi pk zaegi",
+      "gussa krke",
+      "drbar chodd kr",
+      "kagz pr likh kr"
+    ],
+    "answer": 0,
+    "why": "birbl ne btaya ki itni dur se khicddi nhi pk skti to mhl ke diye se talab ka pani bhi grm nhi ho skta."
+  },
+  {
+    "q": "hndiya shbd ka kya xrth hai?",
+    "options": [
+      "mitti ka brtn",
+      "lohe ki kddhai",
+      "lkddi ka bksa",
+      "sona rkhne ki thaili"
+    ],
+    "answer": 0,
+    "why": "khana pkane ke mitti ke brtn ko hndiya khte hai."
+  },
+  {
+    "q": "is khani se hme kya shiksha milti hai?",
+    "options": [
+      "kisi ke sath xnyay nhi krna cahie xur buddhimani se xnyay ko sudhara za skta hai",
+      "grib logo ki mdd nhi krni cahie",
+      "hmesha gussa krna cahie",
+      "bina ag ke khana pkana cahie"
+    ],
+    "answer": 0,
+    "why": "birbl ne xpni buddhimani se badshah ko unki ghlati ka xhsas kraya xur brahmn ko nyay dilaya."
+  }
+]

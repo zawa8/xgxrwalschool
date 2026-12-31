@@ -1,0 +1,112 @@
+[
+  {
+    "q": "himaly ki betiya path ke lekhk kaun hai?",
+    "options": [
+      "nagarzun",
+      "premcnd",
+      "hrishnkr prsai",
+      "mhaqewi wrma"
+    ],
+    "answer": 0,
+    "why": "is nibndh ke lekhk prasiddh sahitykar nagarzun hai."
+  },
+  {
+    "q": "lekhk ne himaly se niklne wali ndiyo ko kya kha hai?",
+    "options": [
+      "himaly ki betiya",
+      "himaly ki sakhiya",
+      "himaly ki matae",
+      "smudr ki bhne"
+    ],
+    "answer": 0,
+    "why": "ye ndiya himaly ki god se nikl kr aage bddhti hai, islie lekhk ne unhe himaly ki betiya kha hai."
+  },
+  {
+    "q": "himaly ki god me khelte hue ndiya kaisi lgti hai?",
+    "options": [
+      "bhut ghri xur shant",
+      "bhut caudi xur gndi",
+      "sukhi hui",
+      "bhut shor krne wali"
+    ],
+    "answer": 0,
+    "why": "himaly ki god me khelte hue we bhut ghri, shant xur bholi lgti hai."
+  },
+  {
+    "q": "maidan me utrne pr ndiyo me kya bdlaw xata hai?",
+    "options": [
+      "inka rup bdl zata hai xur we wishal ho zati hai",
+      "we sukh zati hai",
+      "we waps pvarr pr cl zati hai",
+      "we ruk zati hai"
+    ],
+    "answer": 0,
+    "why": "maidan me utrne pr ndiya wishal xur tez bvhne wali ho zati hai."
+  },
+  {
+    "q": "himaly se niklne wali bddi ndiya kis se bni hai?",
+    "options": [
+      "himaly ki pighlti brf se",
+      "kevl barish ke pani se",
+      "kuo ke pani se",
+      "talab ke pani se"
+    ],
+    "answer": 0,
+    "why": "gnga, ymuna, stluz xur brhmputr zaisi bddi ndiya himaly ki pighlti brf se bni hai."
+  },
+  {
+    "q": "lekhk ne himaly ko kya mana hai?",
+    "options": [
+      "susur",
+      "damad",
+      "mitr",
+      "guru"
+    ],
+    "answer": 0,
+    "why": "lekhk ne himaly ko susur xur smudr ko uska damad mana hai."
+  },
+  {
+    "q": "lekhk ne smudr ko himaly ka kya btaya hai?",
+    "options": [
+      "damad",
+      "bhai",
+      "pita",
+      "putr"
+    ],
+    "answer": 0,
+    "why": "sari ndiya xnt me smudr me zaa kr milti hai, islie smudr ko himaly ka damad kha gya hai."
+  },
+  {
+    "q": "sari ndiya xnt me kha zaa kr mil zati hai?",
+    "options": [
+      "smudr me",
+      "zngl me",
+      "registan me",
+      "guao me"
+    ],
+    "answer": 0,
+    "why": "himaly se niklne wali sari ndiya xnt me smudr me zaa kr mil zati hai."
+  },
+  {
+    "q": "ziwndayini shbd ka kya xrth hai?",
+    "options": [
+      "ziwn dene wali",
+      "kasht dene wali",
+      "rasta rokne wali",
+      "shor krne wali"
+    ],
+    "answer": 0,
+    "why": "ndiya hme pani xur xnn deti hai, islie unhe ziwndayini kha zata hai."
+  },
+  {
+    "q": "is path se hme kya sikh milti hai?",
+    "options": [
+      "ndiyo ko saf xur prdushn mukt rkhna cahie",
+      "ndiyo me kcra dalna cahie",
+      "ndiyo ka pani brbad krna cahie",
+      "perr katne cahie"
+    ],
+    "answer": 0,
+    "why": "ndiya hmari ziwndayini hai, islie hme unhe swcch xur prdushn mukt rkhna cahie."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "q": "haldar sahb hr pndrhwe din kmpni ke kam se kha se guzrte the?",
+    "options": [
+      "ek chote se ksbhe se",
+      "ek bddi ndi ke kinare se",
+      "ek ghne zngl se",
+      "ek pvarr ke rasje se"
+    ],
+    "answer": 0,
+    "why": "haldar sahb hr pndrhwe din kmpni ke kam se us chote se ksbhe se guzrte the."
+  },
+  {
+    "q": "ksbhe ke mukhy bazar ke caurahe pr kis ki murti lgi hui thi?",
+    "options": [
+      "netazi subhash cndr bos ki",
+      "mhatma gandhi ki",
+      "bhaqt singh ki",
+      "cndr shekhr xazad ki"
+    ],
+    "answer": 0,
+    "why": "caurahe pr netazi subhash cndr bos ki sngmrmr ki murti lgi hui thi."
+  },
+  {
+    "q": "sngmrmr ki murti pr kya khas bat haldar sahb ko xazib lgi?",
+    "options": [
+      "ptthr ki murti pr ek xsli csma lga hua tha",
+      "murti bhot bddi thi",
+      "murti pr phul nhi the",
+      "murti tuti hui thi"
+    ],
+    "answer": 0,
+    "why": "murti sngmrmr ki bni thi lekin us pr ptthr ke csme ke bzaay ek xsli csma lga hua tha."
+  },
+  {
+    "q": "haldar sahb ne murti ke csme ke bare me kis se pucha?",
+    "options": [
+      "panwale se",
+      "sipahi se",
+      "bcco se",
+      "driver se"
+    ],
+    "answer": 0,
+    "why": "haldar sahb ne caurahe pr baithe panwale se murti ke csme ka raz pucha."
+  },
+  {
+    "q": "murti pr rozana xsli csma kaun lgata tha?",
+    "options": [
+      "kyptn csmawala",
+      "panwala",
+      "haldar sahb",
+      "ksbhe ka mukhiya"
+    ],
+    "answer": 0,
+    "why": "grib xur xpahiz pheriwala kyptn csmawala rozana murti pr xapni dukan ka csma lga deta tha."
+  },
+  {
+    "q": "kyptn murti ka csma bar bar kyo bdl deta tha?",
+    "options": [
+      "zb koi grahk waisa hi csma mangta to kyptn murti pr dusra csma lga deta",
+      "csma tut zata tha",
+      "panwala csma utar leta tha",
+      "barish se csma khrab ho zata tha"
+    ],
+    "answer": 0,
+    "why": "grahk ko wahi frem dene ke bad kyptn netazi ki murti pr dusra nya csma lga deta tha."
+  },
+  {
+    "q": "kyptn ko bina csme ke netazi ki murti kaisi lgti thi?",
+    "options": [
+      "xdhuri lgti thi",
+      "bhut sundr lgti thi",
+      "drawni lgti thi",
+      "purani lgti thi"
+    ],
+    "answer": 0,
+    "why": "kyptn ko netazi se bhut prem tha xur bina csme ke murti use xdhuri lgti thi."
+  },
+  {
+    "q": "kyptn ki mrtyu ke bad murti pr csma kis ne lgaya?",
+    "options": [
+      "gaw ke bcco ne srknde ka cota sa csma bna kr lgaya",
+      "panwale ne",
+      "haldar sahb ne",
+      "sone ka csma lgaya gya"
+    ],
+    "answer": 0,
+    "why": "gaw ke bcco ne srknde ka cota sa csma bna kr netazi ki murti pr lga diya."
+  },
+  {
+    "q": "ksbha shbd ka kya xrth hai?",
+    "options": [
+      "cota shhr",
+      "bdda desh",
+      "ghna zngl",
+      "smudr ka kinara"
+    ],
+    "answer": 0,
+    "why": "gaw se bdda xur shhr se chote sthan ko ksbha khte hai."
+  },
+  {
+    "q": "is path se hme kya shiksha milti hai?",
+    "options": [
+      "deshbhkti chote chote scche kamo se bhi dikhai zati hai",
+      "kevl bddi bato se deshbhkti hoti hai",
+      "murtiyo pr dhyan nhi dena cahie",
+      "pheriwalo ka mzak udana cahie"
+    ],
+    "answer": 0,
+    "why": "kyptn xur gaw ke bcco ke bhaw dikhate hai ki deshbhkti hr nagrik ke mn me ho skti hai."
+  }
+]

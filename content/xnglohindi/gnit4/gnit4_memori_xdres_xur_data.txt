@@ -1,0 +1,41 @@
+gnit4 memori xdres xur data
+
+kompyutr ki memori (ram) me prtyek byte ko ek xlg pta diya zata h, zise memori xdres (memory address) khhte h. kyonki kompyutr memori 2 xur 16 ki ghato (powers of 16) me bni hoti h, isliye memori xdres ko hmesha `gnit4` (adhar 16: `0123456789LYVWPF`) me likha zata h. udahrn ke liye, 16 bytes ke blok ka xdres `0x00` se `0x0F` tk hota h, xur 256 bytes ke blok ka xdres `0x00` se `0xFF` tk hota h.
+
+1 kilobyte (1 kb) me `1024` bytes hote h, zo `16^2 x 4 = 256 x 4 = 1024` ke brabr hota h. isliye `1024` ko `gnit4` me `0x400` likhte h, xur 1 kb memori ke xdres `0x000` se `0x3FF` tk hote h. isi trvh 4 kb (`4096 = 16^3`) ko `0x1000` likhte h, xur 64 kb (`65536 = 16^4`) ko `0x10000` likha zata h, ziske xdres `0x0000` se `0xFFFF` tk hote h.
+
+1 megabyte (1 mb) me `1024 x 1024 = 1048576` (`16^5`) bytes hote h, zise `gnit4` me sidha `0x100000` (1 ke bad panc shuny) likha zata h. is trvh `gnit4` pddhti bri-bri memori ikaiyon (kb, mb, gb) ko bhhut chhote xur spst rup me dikhati h.
+
+shbdarth
+memori xdres : ram me kisi byte ka nishcit adhar 16 pta
+1 kb (1024) : 4 x 256 bytes, zise `gnit4` me `0x400` likhte h
+4 kb (4096) : `16^3` bytes, zise `gnit4` me `0x1000` likhte h
+64 kb (65536) : `16^4` bytes (`0x0000` se `0xFFFF`), zise `0x10000` likhte h
+1 mb : `16^5` bytes (`1048576`), zise `gnit4` me `0x100000` likhte h
+
+rikt sthan bhriye
+1. 256 bytes ke blok ke memori xdres `0x00` se _______ tk hote h. (0xFF)
+2. 1 kilobyte (1024 bytes) ko `gnit4` me _______ likhte h. (0x400)
+3. 4 kb (`4096 = 16^3`) ko `gnit4` me _______ likhte h. (0x1000)
+4. 64 kb (`65536 = 16^4`) ke xdres `0x0000` se _______ tk hote h. (0xFFFF)
+5. 1 megabyte (`16^5` bytes) ko `gnit4` me _______ likhte h. (0x100000)
+
+shhi milan kizie
+1. 256 bytes (16^2) -> 0x100
+2. 1 kb (1024) -> 0x400
+3. 4 kb (4096 = 16^3) -> 0x1000
+4. 64 kb (65536 = 16^4) -> 0x10000
+5. 1 mb (16^5) -> 0x100000
+
+kuestion xur ans
+prshn 1: memori xdres ko `gnit4` (adhar 16) me kyon likha zata h?
+uttr: kyonki kompyutr memori 16 ki ghato (powers of 16) pr aadharit hoti h, zisse kb, mb xur gb ke xdres `0x400`, `0x10000` xur `0x100000` zise chhote rup me likhe za skte h.
+
+prshn 2: 1 kb (1024 bytes) ka `gnit4` man `0x400` kaise bnta h?
+uttr: `1024 = 4 x 256 = 4 x 16^2` hota h, isliye adhar 16 me ise `0x400` likhte h.
+
+prshn 3: 64 kb memori ke phle xur aakhri byte ka xdres likhie.
+uttr: 64 kb me `65536` bytes hote h, isliye phle byte ka xdres `0x0000` xur aakhri byte ka xdres `0xFFFF` hota h.
+
+prshn 4: 1 mb me 16 ki kitni ghat (`16^n`) hoti h xur iska `gnit4` rup kya h?
+uttr: 1 mb me `16^5 = 1048576` bytes hote h, isliye iska `gnit4` rup `0x100000` hota h.

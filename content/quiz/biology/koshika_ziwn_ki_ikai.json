@@ -1,0 +1,112 @@
+[
+  {
+    "q": "ziwn ki snrcnatmk xur kriyatmk ikai ko kya khte hai?",
+    "options": [
+      "koshika",
+      "utk",
+      "xng",
+      "nabhik"
+    ],
+    "answer": 0,
+    "why": "sbhi ziwon ka shrir koshikaon se mil kr bna hota hai, islie ise ziwn ki mulbhut ikai khte hai."
+  },
+  {
+    "q": "koshika ki khoz sn 1665 me kis waigyanik ne ki thi?",
+    "options": [
+      "robart huk ne",
+      "xizk nyutn ne",
+      "carls darwin ne",
+      "lui pashcr ne"
+    ],
+    "answer": 0,
+    "why": "robart huk ne 1665 me kork ki ptli kat me koshika ki khoz ki thi."
+  },
+  {
+    "q": "koshika ki sbhi zaiwik kriyaon ko kaun niyntrit krta hai?",
+    "options": [
+      "kendrk",
+      "raibosom",
+      "rikttika",
+      "golzi kay"
+    ],
+    "answer": 0,
+    "why": "kendrk koshika ke bic me sthit hota hai xur sbhi kriyaon ko niyntrit krta hai."
+  },
+  {
+    "q": "kis koshikang ko koshika ka urza ghr (pawr haus) kha zata hai?",
+    "options": [
+      "maitokondriya",
+      "raibosom",
+      "laisosom",
+      "kendrk"
+    ],
+    "answer": 0,
+    "why": "maitokondriya me atp ke rup me urza bnti hai, islie ise urza ghr khte hai."
+  },
+  {
+    "q": "paudho ki koshika me koshika zhilli ke bahr paye zane wale kthor xawrn ko kya khte hai?",
+    "options": [
+      "koshika bhitti",
+      "kendrk zhilli",
+      "twca",
+      "chhal"
+    ],
+    "answer": 0,
+    "why": "padp koshika me koshika zhilli ke bahr selyuloz ki bni koshika bhitti hoti hai."
+  },
+  {
+    "q": "koshika zhilli xur kendrk ke bic bhre zeli zaise pdarth ko kya khte hai?",
+    "options": [
+      "koshikadrwy",
+      "zl",
+      "rkt",
+      "wsa"
+    ],
+    "answer": 0,
+    "why": "koshikadrwy me maitokondriya, raibosom xur golzi kay zaise koshikang paye zate hai."
+  },
+  {
+    "q": "inme se kaun sa bhag kevl padp koshika me paya zata hai, zntu koshika me nhi?",
+    "options": [
+      "koshika bhitti xur hritlwk",
+      "kendrk",
+      "maitokondriya",
+      "koshika zhilli"
+    ],
+    "answer": 0,
+    "why": "koshika bhitti xur hritlwk (kloroplast) kevl padp koshika me paye zate hai."
+  },
+  {
+    "q": "koshika me protin ka nirman kha hota hai?",
+    "options": [
+      "raibosom me",
+      "maitokondriya me",
+      "rikttika me",
+      "koshika bhitti me"
+    ],
+    "answer": 0,
+    "why": "raibosom ko koshika ki protin faiktri kha zata hai."
+  },
+  {
+    "q": "koshika ke mukhy kitne bhag hote hai?",
+    "options": [
+      "tin (koshika zhilli, kendrk xur koshikadrwy)",
+      "do",
+      "pac",
+      "sat"
+    ],
+    "answer": 0,
+    "why": "koshika zhilli, kendrk xur koshikadrwy koshika ke tin mukhy bhag hai."
+  },
+  {
+    "q": "maitokondriya me urza kis rup me bnti hai?",
+    "options": [
+      "atp ke rup me",
+      "glukoz ke rup me",
+      "nmk ke rup me",
+      "gais ke rup me"
+    ],
+    "answer": 0,
+    "why": "maitokondriya bhozn ke xoksikrn se atp (urza mudra) bnata hai."
+  }
+]

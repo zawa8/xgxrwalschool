@@ -1,0 +1,112 @@
+[
+  {
+    "q": "nyutn ne wstuon ki gti ke kitne mukhy niym die hai?",
+    "options": [
+      "tin",
+      "do",
+      "car",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "mhan waigyanik sar xizk nyutn ne gti ke tin mukhy niym die hai."
+  },
+  {
+    "q": "nyutn ke phle niyam ko kis nam se zana zata hai?",
+    "options": [
+      "zddtw ka niym",
+      "gurutwakarshn ka niym",
+      "urza snrkshn ka niym",
+      "parawrtn ka niym"
+    ],
+    "answer": 0,
+    "why": "phle niym ke xnusar wstu xpni xwstha me priwrtn ka wirodh krti hai, ise zddtw ka niym khte hai."
+  },
+  {
+    "q": "kisi wstu ka zddtw kis pr nirbhr krta hai?",
+    "options": [
+      "wstu ke drwyman pr",
+      "wstu ke rng pr",
+      "wstu ke tapman pr",
+      "wstu ke xakar pr"
+    ],
+    "answer": 0,
+    "why": "zis wstu ka drwyman xdhik hota hai, uska zddtw bhi utna hi xdhik hota hai."
+  },
+  {
+    "q": "nyutn ke gti ke dusre niym se bl ka kaun sa sutr milta hai?",
+    "options": [
+      "F = m x a",
+      "F = m / a",
+      "F = a / m",
+      "F = m + a"
+    ],
+    "answer": 0,
+    "why": "dusre niyam ke xnusar bl = drwyman x twrn (F = m x a) hota hai."
+  },
+  {
+    "q": "smweg (p) ka sutr kya hota hai?",
+    "options": [
+      "p = m x v",
+      "p = m / v",
+      "p = v / m",
+      "p = m + v"
+    ],
+    "answer": 0,
+    "why": "kisi wstu ke drwyman (m) xur weg (v) ke gunnfl ko smweg khte hai."
+  },
+  {
+    "q": "nyutn ke tisre niyam ko kya khte hai?",
+    "options": [
+      "kriya prtikriya ka niyam",
+      "zddtw ka niyam",
+      "caln ka niyam",
+      "dab ka niyam"
+    ],
+    "answer": 0,
+    "why": "tisre niyam ke xnusar prtyek kriya ke brabr xur wiprit prtikriya hoti hai."
+  },
+  {
+    "q": "bnduk se goli clane pr clane wale ko piche ki xor zhtka kyo lgta hai?",
+    "options": [
+      "nyutn ke tisre niyam ke karn",
+      "nyutn ke phle niyam ke karn",
+      "ghrshn ke karn",
+      "dab ke karn"
+    ],
+    "answer": 0,
+    "why": "goli pr aage ki xor bl lgne pr goli bhi bnduk pr wiprit disha me brabr bl lgati hai."
+  },
+  {
+    "q": "ruki hui bs ke xcanak clne pr yatri piche ki xor kyo zhuk zate hai?",
+    "options": [
+      "wiram ke zddtw ke karn",
+      "gti ke zddtw ke karn",
+      "disha ke zddtw ke karn",
+      "cumbkiy bl ke karn"
+    ],
+    "answer": 0,
+    "why": "yatri ka shrir wiram xwstha me rvhna cahta hai zbki bs aage bddh zati hai."
+  },
+  {
+    "q": "kisi wstu me mojud pdarth ki matra ko kya khte hai?",
+    "options": [
+      "drwyman",
+      "weg",
+      "twrn",
+      "duri"
+    ],
+    "answer": 0,
+    "why": "wstu me upsthit pdarth ke priman ko drwyman (mass) khte hai."
+  },
+  {
+    "q": "kriya xur prtikriya bl kin wstuon pr lgte hai?",
+    "options": [
+      "do xlg xlg wstuon pr wiprit dishao me",
+      "ek hi wstu pr",
+      "kevl ek hi disha me",
+      "kevl hwa me"
+    ],
+    "answer": 0,
+    "why": "kriya xur prtikriya hmesha do bhinn wstuon pr brabr priman xur wiprit disha me lgte hai."
+  }
+]

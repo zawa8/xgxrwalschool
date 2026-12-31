@@ -1,0 +1,112 @@
+[
+  {
+    "q": "manw me bhozn ke pacn ki shuruat kha se hoti hai?",
+    "options": [
+      "mukh se",
+      "xamashy se",
+      "choti aant se",
+      "bddi aant se"
+    ],
+    "answer": 0,
+    "why": "mukh me danto dwara cbane xur lar ke milne se pacn ki shuruat hoti hai."
+  },
+  {
+    "q": "lar me kaun sa enzaim paya zata hai zo mand (starch) ko shrkra me bdlta hai?",
+    "options": [
+      "emilez",
+      "pepsin",
+      "tripsin",
+      "laipez"
+    ],
+    "answer": 0,
+    "why": "lar grnthiyo se niklne wala lar emilez mand ko shrkra me bdlta hai."
+  },
+  {
+    "q": "xamashy me kaun sa xmxl bhozn ko xmxliy bnata hai xur kitanuo ko nasht krta hai?",
+    "options": [
+      "haidroklorik xmxl (hcl)",
+      "salfyurik xmxl",
+      "formik xmxl",
+      "sitrik xmxl"
+    ],
+    "answer": 0,
+    "why": "xamashy ki diwaro se niklne wala haidroklorik xmxl kitanuo ko marta hai."
+  },
+  {
+    "q": "manw shrir me bhozn ka purn pacn xur xwshoshn kha hota hai?",
+    "options": [
+      "choti aant (kshudrantr) me",
+      "xamashy me",
+      "bddi aant me",
+      "grasika me"
+    ],
+    "answer": 0,
+    "why": "choti aant me karbohaidret, protin xur wsa ka purn pacn hota hai."
+  },
+  {
+    "q": "pitt rs ka nirman kis xng dwara hota hai?",
+    "options": [
+      "ykrt (liwr)",
+      "xgnashy",
+      "xamashy",
+      "hrdy"
+    ],
+    "answer": 0,
+    "why": "ykrt se niklne wala pitt rs wsa ke pacn me mdd krta hai."
+  },
+  {
+    "q": "xamashy me protin ke pacn me kaun sa enzaim mdd krta hai?",
+    "options": [
+      "pepsin",
+      "emilez",
+      "klorofil",
+      "insyulin"
+    ],
+    "answer": 0,
+    "why": "xmxliy madhym me pepsin enzaim protin ka pacn shuru krta hai."
+  },
+  {
+    "q": "we sbhi prikriyae zo smmilit rup se ziwn ke xnurkshn ka kary krti hai kya khlati hai?",
+    "options": [
+      "zaiw prkrm",
+      "parawrtn",
+      "washpn",
+      "snyozn"
+    ],
+    "answer": 0,
+    "why": "poshn, shwsn, whn xur utsrzn zaiw prkrm ke mukhy bhag hai."
+  },
+  {
+    "q": "xamashy ki antrik prt ko haidroklorik xmxl se kaun bcata hai?",
+    "options": [
+      "shleshma (myuks)",
+      "pitt rs",
+      "lar",
+      "insyulin"
+    ],
+    "answer": 0,
+    "why": "shleshma xamashy ke antrik xastr ki xmxl se rksha krta hai."
+  },
+  {
+    "q": "ztil bhozn ko srl xwshoshit hone yogy xnuo me bdlne ki prikriya ko kya khte hai?",
+    "options": [
+      "pacn",
+      "shwsn",
+      "utsrzn",
+      "prznn"
+    ],
+    "answer": 0,
+    "why": "enzaimo ki mdd se ztil bhozn ko srl xnuo me bdlna pacn khlata hai."
+  },
+  {
+    "q": "mukh se xamashy tk bhozn kis nli dwara phucta hai?",
+    "options": [
+      "grasika (bhozn nli)",
+      "shwas nli",
+      "dhmni",
+      "shira"
+    ],
+    "answer": 0,
+    "why": "krmakuncn gti ke dwara grasika bhozn ko xamashy tk le zati hai."
+  }
+]

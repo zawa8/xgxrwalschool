@@ -1,0 +1,41 @@
+python pricy xur weriebl
+
+python ek srxl, lokpriy xur shktishali programing bhasha h, zise guido van rossum ne bnaya tha. iska sinteks (likhne ka trika) xngrezi bhasha ke sman bhhut aasan hota h, isliye naye chatr ise bhhut zldi sikh lete h. python ka upyog websait bnane, data wigyan, artifishiyxll intelizens (ai) xur xutomeshn me kiya zata h. skrin pr koi bhi sndesh ya uttr dikhane ke liye `print()` fnkshn ka upyog hota h, zise `print("nmste")` likhne pr skrin pr `nmste` chpta h.
+
+program me kisi man (data) ko store krne ke liye bnaye gye nam ko weriebl (variable) khhte h. udahrn ke liye, `x = 10` likhne pr `x` ek weriebl bnta h zisme `10` store hota h. weriebl ka nam xkshr ya `_` (xndrskor) se shuru hona cahiye, usme khali zghh (space) nhi honi cahiye, xur python ke khas shbd (zise `if`, `for`, `while`) weriebl ke nam nhi rkhe za skte.
+
+python me data ke prkar ko data taip (data type) khhte h. mukhy car data taip hote h: purnank ke liye `int` (zise `25`), dshmlw snkhya ke liye `float` (zise `3.14`), shbdo ya waky ke liye `str` (string, zise `"ram"`), xur sct/glt ke liye `bool` (`True` ya `False` — lowercase me `true`/`false` nhi blki python me `bool` man hote h). kisi bhi weriebl ka data taip zanne ke liye `type()` fnkshn ka upyog kiya zata h.
+
+shbdarth
+python : ek srxl xur aadhunik programing bhasha
+print() : skrin pr outpt dikhane wala fnkshn
+weriebl : memori me data store krne ke liye diya gya nam
+int : bina dshmlw wali purnank snkhya ka data taip
+str : kots (`""` ya `''`) me likha gya shbd ya waky
+
+rikt sthan bhriye
+1. python me skrin pr outpt dikhane ke liye _______ fnkshn ka upyog hota h. (print)
+2. memori me kisi man ko store krne wale nam ko _______ khhte h. (weriebl)
+3. weriebl ka nam kisi xkshr ya _______ se shuru hona cahiye. (_ xndrskor)
+4. bina dshmlw wali purnank snkhya ka data taip _______ hota h. (int)
+5. kisi weriebl ka data taip zanne ke liye _______ fnkshn ka upyog krte h. (type)
+
+shhi milan kizie
+1. x = 45 -> int (purnank)
+2. pi = 3.14 -> float (dshmlw)
+3. nam = "sita" -> str (string)
+4. print("hlo") -> skrin pr outpt dikhana
+5. input() -> upyogkrta se man lena
+
+kuestion xur ans
+prshn 1: python programing bhasha ki do mukhy visheshtaen likhie.
+uttr: python ka sinteks bhhut srxl xur prhne me aasan h, xur iska upyog websait, data wigyan xur ai zise kshetro me hota h.
+
+prshn 2: weriebl kise khhte h? ek udahrn dijiye.
+uttr: program me kisi data ko store krne ke liye rkhe gye nam ko weriebl khhte h, zise `umr = 16`.
+
+prshn 3: weriebl ka nam rkhte smy kin do bato ka dhyan rkhna cahiye?
+uttr: weriebl ka nam xnk (digit) se shuru nhi hona cahiye xur usme bic me space nhi hona cahiye.
+
+prshn 4: `int`, `float` xur `str` data taip me kya xntr h?
+uttr: `int` purnank snkhya (zise `10`), `float` dshmlw snkhya (zise `2.5`), xur `str` kots me likhe shbd (zise `"bharxt"`) ko store krta h.

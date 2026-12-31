@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kbiir ne mansrowr ko kis ka prtik btaya hai?",
+    "options": [
+      "bhkti se bhre mn ka",
+      "ek bddi ndi ka",
+      "smudr ka",
+      "zngl ka"
+    ],
+    "answer": 0,
+    "why": "kbiir ke xnusar mansrowr ruppi mn zb bhkti ke zl se bhr zata hai to hns ruppi aatma wha se khi nhi zati."
+  },
+  {
+    "q": "kbiir ke xnusar ishwor kha bsja hai?",
+    "options": [
+      "hr prani ki sans xur hrdy me",
+      "kevl mndir me",
+      "kevl msziq me",
+      "kevl kailash prwt pr"
+    ],
+    "answer": 0,
+    "why": "kbiir khte hai ki ishwor bahr khozne se nhi blki xapne hi hrdy ke xndr zhakne se milte hai."
+  },
+  {
+    "q": "gyan ki andhi xane pr kya hota hai?",
+    "options": [
+      "mn ke sare bhrm xur mohnaya ruppi cppr ud zate hai",
+      "perr gir zate hai",
+      "barish hone lgti hai",
+      "xndhera cha zata hai"
+    ],
+    "answer": 0,
+    "why": "gyan ki andhi xane pr xgyan xur bhrm nasht ho zata hai xur mn nirmal ho zata hai."
+  },
+  {
+    "q": "kbiir ke xnusar wykti mhan kaise bnta hai?",
+    "options": [
+      "xapne uce krmo se",
+      "uce kul me znm lene se",
+      "bhut sara dhn kmane se",
+      "bddsura bnne se"
+    ],
+    "answer": 0,
+    "why": "kbiir khte hai ki ydi krm uce nhi hai to kevl uce kul me znm lene se koi mhan nhi hota."
+  },
+  {
+    "q": "sakhi shbd ka kya xrth hai?",
+    "options": [
+      "gyan ka doha",
+      "lmbi khani",
+      "natk",
+      "ek khel"
+    ],
+    "answer": 0,
+    "why": "snt kbiir ke gyan xur xnubhw se bhre doho ko sakhi kha zata hai."
+  },
+  {
+    "q": "nirmal shbd ka kya xrth hai?",
+    "options": [
+      "swcch xur pwitr",
+      "gnda",
+      "kthor",
+      "bhari"
+    ],
+    "answer": 0,
+    "why": "nirmal ka xrth swcch, saf xur pwitr hota hai."
+  },
+  {
+    "q": "mansrowr me kaun khel rha hai?",
+    "options": [
+      "hns ruppi aatma",
+      "mchli",
+      "bttkh",
+      "kchua"
+    ],
+    "answer": 0,
+    "why": "bhkti ke mansrowr me hns ruppi aatma mukti ka xannd le rhi hai."
+  },
+  {
+    "q": "kul shbd ka kya xrth hai?",
+    "options": [
+      "wnsh ya priwar",
+      "ndi ka kinara",
+      "ginti",
+      "school"
+    ],
+    "answer": 0,
+    "why": "kul ka xrth wnsh ya priwar hota hai."
+  },
+  {
+    "q": "kbiir kis kal ke snt kwi the?",
+    "options": [
+      "bhktikal ke",
+      "ritikal ke",
+      "xadhunik kal ke",
+      "wirgatha kal ke"
+    ],
+    "answer": 0,
+    "why": "snt kbiir bhktikal ke nirgun shakha ke mhan kwi the."
+  },
+  {
+    "q": "in sakhiyo se hme kya shiksha milti hai?",
+    "options": [
+      "pakhnd chodd kr scche mn se bhkti xur xccha krm krna cahie",
+      "kevl dikhawa krna cahie",
+      "dusro se nafrt krni cahie",
+      "krm nhi krna cahie"
+    ],
+    "answer": 0,
+    "why": "kbiir ki sakhiya scche xacar wywhar xur scche krm ki prerna deti hai."
+  }
+]

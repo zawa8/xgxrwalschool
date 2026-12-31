@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi calk me widhyut xawesh ke prwah ki dr ko kya khte hai?",
+    "options": [
+      "widhyut dhara",
+      "wibhwantr",
+      "prtirodh",
+      "kary"
+    ],
+    "answer": 0,
+    "why": "kisi calk me widhyut xawesh ke prwah ki dr ko widhyut dhara (i = c / t) khte hai."
+  },
+  {
+    "q": "widhyut dhara ka s.i. matrk kya hota hai?",
+    "options": [
+      "empiyr",
+      "wolt",
+      "om",
+      "wat"
+    ],
+    "answer": 0,
+    "why": "widhyut dhara ka s.i. matrk empiyr hota hai."
+  },
+  {
+    "q": "widhyut dhara mapne ke lie kis yntr ka upyog kiya zata hai?",
+    "options": [
+      "amitr",
+      "woltmitr",
+      "thrmamitr",
+      "bairamitr"
+    ],
+    "answer": 0,
+    "why": "pripth me widhyut dhara mapne ke lie amitr ko shreni krm me zoda zata hai."
+  },
+  {
+    "q": "ekank xawesh ko ek bindu se dusre bindu tk le zane me kiye gye kary ko kya khte hai?",
+    "options": [
+      "wibhwantr",
+      "widhyut dhara",
+      "prtirodh",
+      "shkti"
+    ],
+    "answer": 0,
+    "why": "do binduo ke bic wibhw ke xntr ko wibhwantr khte hai."
+  },
+  {
+    "q": "wibhwantr ka s.i. matrk kya hota hai?",
+    "options": [
+      "wolt",
+      "empiyr",
+      "om",
+      "zul"
+    ],
+    "answer": 0,
+    "why": "wibhwantr ka s.i. matrk wolt hota hai xur ise woltmitr se mapte hai."
+  },
+  {
+    "q": "om ke niym ke xnusar wibhwantr xur widhyut dhara me kya smbndh hota hai?",
+    "options": [
+      "wibhwantr widhyut dhara ke smanupati hota hai",
+      "wibhwantr shuny hota hai",
+      "wibhwantr dhara ke wyutkrmanupati hota hai",
+      "koi smbndh nhi hota"
+    ],
+    "answer": 0,
+    "why": "sthir tapman pr calk ke siro ka wibhwantr usme prwahit widhyut dhara ke smanupati hota hai."
+  },
+  {
+    "q": "prtirodh ka s.i. matrk kya hota hai?",
+    "options": [
+      "om",
+      "wolt",
+      "empiyr",
+      "nyutn"
+    ],
+    "answer": 0,
+    "why": "dhara ke prwah me rukawt dalne wale gun ko prtirodh khte hai xur iska matrk om hai."
+  },
+  {
+    "q": "calk ki lmbai bddhane pr uske prtirodh pr kya prbhaw pddta hai?",
+    "options": [
+      "prtirodh bddh zata hai",
+      "prtirodh km ho zata hai",
+      "prtirodh shuny ho zata hai",
+      "koi prbhaw nhi pddta"
+    ],
+    "answer": 0,
+    "why": "calk ka prtirodh uski lmbai ke smanupati hota hai, islie lmbai bddhne pr prtirodh bddhta hai."
+  },
+  {
+    "q": "woltmitr ko widhyut pripth me kis krm me zoda zata hai?",
+    "options": [
+      "smantr krm me",
+      "shreni krm me",
+      "tirche krm me",
+      "kisi bhi krm me nhi"
+    ],
+    "answer": 0,
+    "why": "do binduo ke bic wibhwantr mapne ke lie woltmitr ko smantr krm me zoda zata hai."
+  },
+  {
+    "q": "calk ki motai (kshetrfl) bddhane pr prtirodh pr kya xsr hota hai?",
+    "options": [
+      "prtirodh km ho zata hai",
+      "prtirodh bddh zata hai",
+      "prtirodh dugna ho zata hai",
+      "koi bdlaw nhi hota"
+    ],
+    "answer": 0,
+    "why": "prtirodh xnuprsth kat ke kshetrfl ke wyutkrmanupati hota hai, islie mota tar km prtirodh rkhta hai."
+  }
+]

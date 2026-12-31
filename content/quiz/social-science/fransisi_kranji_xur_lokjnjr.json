@@ -1,0 +1,112 @@
+[
+  {
+    "q": "fransisi kranti ki shuruat kis tarikh ko hui thi?",
+    "options": [
+      "14 zulai 1789",
+      "15 xgst 1947",
+      "26 znwri 1950",
+      "10 mai 1857"
+    ],
+    "answer": 0,
+    "why": "14 zulai 1789 ko peris me bastyil ke kile ke ptn ke sath fransisi kranti shuru hui."
+  },
+  {
+    "q": "fransisi kranti ke smy frans ka raja kaun tha?",
+    "options": [
+      "lui solhwa",
+      "nepoliyn",
+      "lui caudhwa",
+      "bismark"
+    ],
+    "answer": 0,
+    "why": "1789 me burbo rajwnsh ke raja lui solhwa ka nirnkush shasn tha."
+  },
+  {
+    "q": "fransisi smaz kitne eshtet (wrgo) me banta hua tha?",
+    "options": [
+      "tin",
+      "do",
+      "car",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "fransisi smaz prthm eshtet (padri), dwitiy eshtet (kulin) xur trtiy eshtet me banta tha."
+  },
+  {
+    "q": "frans me sare kr (taiks) kevl kis eshtet ke logo ko dene pddte the?",
+    "options": [
+      "trtiy eshtet ko",
+      "prthm eshtet ko",
+      "dwitiy eshtet ko",
+      "raja ke priwar ko"
+    ],
+    "answer": 0,
+    "why": "padri xur kulin wrg ko kro se chut thi, sare kr kevl trtiy eshtet ki aam znta deti thi."
+  },
+  {
+    "q": "fransisi kranti ne puri duniya ko kaun sa mhan nara diya?",
+    "options": [
+      "swtntrta, smanta xur bndhutw",
+      "raztntr xur yuddh",
+      "kevl wyapar",
+      "gulami"
+    ],
+    "answer": 0,
+    "why": "swtntrta, smanta xur bndhutw fransisi kranti ke tin mukhy xadrsh the."
+  },
+  {
+    "q": "loktntr (znta ka, znta ke lie xur znta dwara shasn) ki prsiddh pribhsha kisne di thi?",
+    "options": [
+      "xbrahm linkn ne",
+      "lui solhwa ne",
+      "nepoliyn ne",
+      "hitlr ne"
+    ],
+    "answer": 0,
+    "why": "xmerika ke rashtrpti xbrahm linkn ne loktntr ki yh pribhsha di thi."
+  },
+  {
+    "q": "peris me nirnkush shasn ka prtik kaun sa kila tha zise krantikariyo ne todd diya?",
+    "options": [
+      "bastyil ka kila",
+      "lal kila",
+      "xagra kila",
+      "lndn tawr"
+    ],
+    "answer": 0,
+    "why": "14 zulai 1789 ko bhid ne bastyil ke kile pr hmla krke use dhwh diya."
+  },
+  {
+    "q": "prthm eshtet me kaun se log shamil the?",
+    "options": [
+      "padri wrg",
+      "kisan xur mzdur",
+      "wyapari",
+      "wakil"
+    ],
+    "answer": 0,
+    "why": "crc ke padriyo ka wrg prthm eshtet khlata tha."
+  },
+  {
+    "q": "loktntr shbd ka kya xrth hai?",
+    "options": [
+      "znta ka shasn",
+      "ek wykti ka shasn",
+      "sena ka shasn",
+      "raja ka shasn"
+    ],
+    "answer": 0,
+    "why": "loktntr me znta xapne prtinidhiyo ko cunti hai."
+  },
+  {
+    "q": "raztntr shbd ka kya xrth hai?",
+    "options": [
+      "raja ya rani ka wnshanugt shasn",
+      "znta dwara cuna shasn",
+      "nyaypalika ka shasn",
+      "pncayt ka shasn"
+    ],
+    "answer": 0,
+    "why": "raztntr me shasn ki sari shkti ek raja ke hath me hoti hai."
+  }
+]

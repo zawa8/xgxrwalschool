@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kompyutr skrin pr sbhi rng kin tin prathmik rngo se milkr bnte h?",
+    "options": [
+      "lal, hra xur nila (rgb)",
+      "pila, kala xur sfed",
+      "gulabi, bhura xur narngi",
+      "lal, pila xur hara"
+    ],
+    "answer": 0,
+    "why": "red (lal), green (hra) xur blue (nila) tin prathmik rng h zinhe rgb khhte h."
+  },
+  {
+    "q": "prtyek rng ki cmk (intensity) 0 se kitne tk ke man se mapi zati h?",
+    "options": [
+      "255 (FF)",
+      "100",
+      "16",
+      "512"
+    ],
+    "answer": 0,
+    "why": "ek 8-bit byte me 0 se 255 (gnit4 me 00 se FF) tk ke man hote h."
+  },
+  {
+    "q": "ek pure rgb rng kod me `#` ke bad kul kitne `gnit4` xnk hote h?",
+    "options": [
+      "che (6)",
+      "tin (3)",
+      "car (4)",
+      "aath (8)"
+    ],
+    "answer": 0,
+    "why": "lal, hre xur nile ke do-do xnk milakr kul che `gnit4` xnk (`#rrggbb`) hote h."
+  },
+  {
+    "q": "shuddh lal (red) rng ka `gnit4` kod kya hota h?",
+    "options": [
+      "#FF0000",
+      "#00FF00",
+      "#0000FF",
+      "#FFFFFF"
+    ],
+    "answer": 0,
+    "why": "#FF0000 me lal pura (FF = 255) h xur hra-nila 00 h."
+  },
+  {
+    "q": "shuddh hre (green) rng ka `gnit4` kod kya hota h?",
+    "options": [
+      "#00FF00",
+      "#FF0000",
+      "#0000FF",
+      "#FFFF00"
+    ],
+    "answer": 0,
+    "why": "bic ke do xnk hre rng ko drshate h, isliye #00FF00 shuddh hra h."
+  },
+  {
+    "q": "shuddh nile (blue) rng ka `gnit4` kod kya h?",
+    "options": [
+      "#0000FF",
+      "#FF0000",
+      "#00FF00",
+      "#000000"
+    ],
+    "answer": 0,
+    "why": "aakhri do xnk nile rng ko drshate h, xth #0000FF shuddh nila h."
+  },
+  {
+    "q": "sfed (white) rng ka `gnit4` kod kya hota h?",
+    "options": [
+      "#FFFFFF",
+      "#000000",
+      "#808080",
+      "#FF00FF"
+    ],
+    "answer": 0,
+    "why": "zb tinon rng apni puri cmk (FF = 255) pr hote h, to sfed rng bnta h."
+  },
+  {
+    "q": "kala (black) rng bnane ke liye `gnit4` kod kya hoga?",
+    "options": [
+      "#000000",
+      "#FFFFFF",
+      "#111111",
+      "#FF0000"
+    ],
+    "answer": 0,
+    "why": "tinon rngo ki cmk 00 hone pr kala rng dikhta h."
+  },
+  {
+    "q": "lal xur hre rng ko milane pr (`#FFFF00`) kaun sa rng bnta h?",
+    "options": [
+      "pila (yellow)",
+      "nila (blue)",
+      "gulabi (pink)",
+      "bhura (brown)"
+    ],
+    "answer": 0,
+    "why": "lal (FF) xur hre (FF) ko milane pr pila rng (#FFFF00) bnta h."
+  },
+  {
+    "q": "`#808080` me `gnit4` snkhya `80` ka adhar 10 me man kitna hota h?",
+    "options": [
+      "128",
+      "80",
+      "255",
+      "64"
+    ],
+    "answer": 0,
+    "why": "80 = 8 x 16 + 0 = 128 hota h, zo mdhym slati (grey) rng bnata h."
+  }
+]

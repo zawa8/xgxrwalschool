@@ -1,0 +1,112 @@
+[
+  {
+    "q": "artifishiyxll niyurl netwrk (ann) kis ki sanracna se prerit hokar bnaya gya h?",
+    "options": [
+      "insan ke dimag ki tantrika koshikaon (neurons) se",
+      "bijli ke tar se",
+      "kagz ki kitab se",
+      "pani ke paip se"
+    ],
+    "answer": 0,
+    "why": "niyurl netwrk insani dimag ke neurons ki nakl pr kam krta h."
+  },
+  {
+    "q": "ek niyurl netwrk me tin mukhy leyr (layers) kaun si hoti h?",
+    "options": [
+      "inpt leyr, hidn leyr, outpt leyr",
+      "top leyr, botm leyr, said leyr",
+      "red leyr, grin leyr, blu leyr",
+      "phst leyr, seknd leyr, ziro leyr"
+    ],
+    "answer": 0,
+    "why": "inpt leyr data leti h, hidn leyr petrn smzhti h, xur outpt leyr final uttr deti h."
+  },
+  {
+    "q": "zb kisi niyurl netwrk me bhhut sari hidn leyr hoti h, to use kya khhte h?",
+    "options": [
+      "dip lrning (deep learning)",
+      "shello lrning",
+      "meniyul koding",
+      "data klining"
+    ],
+    "answer": 0,
+    "why": "bhhut sari hidn leyr wale ghre niyurl netwrk ko dip lrning khhte h."
+  },
+  {
+    "q": "ai ki wvh shakha zo mshinon ko insani bhasha prhne xur smzhne ke yogy bnati h, kya khhlati h?",
+    "options": [
+      "nlp (necurxll lengwez prossesing)",
+      "kompyutr wizn",
+      "robtiks",
+      "saibr surksha"
+    ],
+    "answer": 0,
+    "why": "nlp (natural language processing) insani bhasha ko smzhne xur likhne me mdd krta h."
+  },
+  {
+    "q": "nlp me kisi waky ko chhote shbdo ya hisso (tokens) me todne ki kriya kya khhlati h?",
+    "options": [
+      "toknizashn",
+      "kmpailashn",
+      "enkripshn",
+      "kompreshn"
+    ],
+    "answer": 0,
+    "why": "waky ko chhote tokens me todne ko toknizashn khhte h."
+  },
+  {
+    "q": "inme se kaun sa nlp ka ek prsidh udahrn h?",
+    "options": [
+      "chatbhot xur bhasha xnuwad (translation)",
+      "woshin mshin",
+      "friz",
+      "pankha"
+    ],
+    "answer": 0,
+    "why": "chatbhot, wois xsistent xur bhasha xnuwad nlp ke mukhy udahrn h."
+  },
+  {
+    "q": "kisi waky me khushi, gussa ya udasi ke bhaw ko phhcanne ki nlp tkniik kya khhlati h?",
+    "options": [
+      "sentiment xnalisis",
+      "speling chek",
+      "file kompress",
+      "hardweyr test"
+    ],
+    "answer": 0,
+    "why": "sentiment analysis waky ke piche ke bhaw (skaratmk ya nkaratmk) ko phhcanta h."
+  },
+  {
+    "q": "niyurl netwrk me bahar se data lene wali phli leyr kaun si hoti h?",
+    "options": [
+      "inpt leyr",
+      "outpt leyr",
+      "hidn leyr",
+      "aakhri leyr"
+    ],
+    "answer": 0,
+    "why": "inpt leyr bahar se data lekr aage hidn leyr ko bhezti h."
+  },
+  {
+    "q": "bina draiwr ki kar clane xur cehra phhcanne me kis tkniik ka bhhut upyog hota h?",
+    "options": [
+      "dip lrning",
+      "kewl kalkuletr",
+      "notepd",
+      "printr"
+    ],
+    "answer": 0,
+    "why": "dip lrning modl tswwiro xur widio se turnt cehra ya rasta phhcan lete h."
+  },
+  {
+    "q": "niyurl netwrk me final uttr dene wali leyr ko kya khhte h?",
+    "options": [
+      "outpt leyr",
+      "inpt leyr",
+      "hidn leyr",
+      "ziro leyr"
+    ],
+    "answer": 0,
+    "why": "outpt leyr sbhi hidn leyr ki gnnna ke bad final nirnny dikhati h."
+  }
+]

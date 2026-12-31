@@ -1,0 +1,41 @@
+ghajank xur ghaj
+
+bvhuj bri snkhyaon ko prvhna, likhna xur unki julna krna xksr ktvin hoja h. uqahrn ke liye, prjvhwi ka qrwyaman lgbhg 5,970,000,000,000,000,000,000,000 kg h. aisi bvhuj bri snkhyaon ko asani se likhne xur smzvhne ke liye hm ghajanko ka upyog krje h. zvb kisi ek hi snkhya ko bar-bar khud se guna kiya zaja h, jo use chote rup me likhne ki is prikriya ko ghajankiy rup kvje h.
+
+uqahrn ke liye, 10 x 10 x 10 x 10 ko 10^4 likha zaja h, zise "10 ki ghaj 4" prha zaja h. yhan 10 ko aaqhar xur 4 ko ghajank kvje h. isi prkar, 2^5 ka xrjvh h ki 2 ko 5 bar guna kiya gya h (2 x 2 x 2 x 2 x 2 = 32). kisi bhi xshuny snkhya ki ghaj 0 hone pr uska man hmesha 1 hoja h, xrjhat a^0 = 1.
+
+ghajanko ke kuch mukhy niym h zo gnnajmk kamo ko bvhuj asan bna qeje h. yqi aaqhar sman ho xur guna ho rha ho, jo ghajank zur zaje h (a^m x a^n = a^(m+n)). yqi aaqhar sman ho xur bhag ho rha ho, jo ghajank gvt zaje h (a^m / a^n = a^(m-n)). ghaj ki ghaj hone pr dono ghajanko ka guna hoja h ((a^m)^n = a^(m x n)). bvhuj bri snkhyaon ko 1.0 xur 10.0 ke bic ki ek qshmlw snkhya xur 10 ki ghaj ke gunnfl ke rup me likhne ko mank rup kvje h.
+
+shbqarjh
+aaqhar : wvh snkhya ziska bar-bar guna kiya za rha h
+ghajank : yvh snkhya zo bjaji h ki aaqhar ko kijni bar guna krna h
+ghajankiy rup : kisi bri snkhya ko aaqhar xur ghajank ke rup me likhna
+mank rup : kisi snkhya ko k x 10^n ke rup me likhna, zvhn 1 <= k < 10
+wiyujkrm ghaj : rinajmk ghajank ko dhnajmk bnane ke liye aaqhar ko plta zaja h
+
+rikj sjhan bhriye
+1. 10^4 me 10 ko _______ xur 4 ko ghajank kvje h. (aaqhar)
+2. kisi bhi xshuny snkhya ki ghaj 0 hone pr uska man _______ hoja h. (1)
+3. sman aaqhar wali snkhyaon ka guna krne pr ghajank _______ zaje h. (zur)
+4. 2^3 ka man _______ hoja h. (8)
+5. sman aaqhar wali snkhyaon ka bhag krne pr ghajank _______ zaje h. (gvt)
+
+svi milan kizie
+1. 5^0 -> 1
+2. 3^2 -> 9
+3. 2^3 x 2^2 -> 2^5
+4. 4^5 / 4^2 -> 4^3
+5. (3^2)^3 -> 3^6
+
+kuestion xur ans
+prshn 1: aaqhar xur ghajank me kya xnjr h?
+ujjr: zis snkhya ka bar-bar guna kiya zaja h use aaqhar kvje h, xur zisni bar guna kiya zaja h us snkhya ko ghajank kvje h.
+
+prshn 2: 3^4 ka man njkalie.
+ujjr: 3^4 = 3 x 3 x 3 x 3 = 81.
+
+prshn 3: 5^3 x 5^4 ko ek ghaj ke rup me likhie.
+ujjr: aaqhar sman hone pr ghajank zur zaje h, isliye 5^(3+4) = 5^7.
+
+prshn 4: 45,000 ko mank rup me likhie.
+ujjr: 45,000 = 4.5 x 10,000 = 4.5 x 10^4.

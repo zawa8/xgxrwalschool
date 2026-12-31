@@ -1,0 +1,112 @@
+[
+  {
+    "q": "python me kod blok (`if`, `for`, `while`) dikhane ke liye kya upyog hota h?",
+    "options": [
+      "indent (line ke shuru me space)",
+      "semikoln (;)",
+      "slsh (//)",
+      "brket (<>)"
+    ],
+    "answer": 0,
+    "why": "python me kod blok dikhane ke liye koln (:) ke bad indent (space) diya zata h."
+  },
+  {
+    "q": "`if` ki phli shrt glt hone pr dusri shrt zancne ke liye kaun sa shbd likhte h?",
+    "options": [
+      "elif",
+      "else if",
+      "then",
+      "next"
+    ],
+    "answer": 0,
+    "why": "python me else if ka snkshep rup `elif` hota h."
+  },
+  {
+    "q": "zb `if` xur `elif` ki sbhi shrten glt ho zati h, to kaun sa hissa clta h?",
+    "options": [
+      "else",
+      "break",
+      "pass",
+      "stop"
+    ],
+    "answer": 0,
+    "why": "sbhi shrten glt hone pr `else` blok ka kod clta h."
+  },
+  {
+    "q": "python me `range(5)` kaun si snkhyaen bnata h?",
+    "options": [
+      "0, 1, 2, 3, 4",
+      "1, 2, 3, 4, 5",
+      "0, 1, 2, 3, 4, 5",
+      "1, 2, 3, 4"
+    ],
+    "answer": 0,
+    "why": "`range(n)` 0 se shuru hokar n - 1 (yani 4) tk ki snkhyaen deta h."
+  },
+  {
+    "q": "`for i in range(1, 4):` lup kitni bar clega?",
+    "options": [
+      "3 bar (1, 2, 3)",
+      "4 bar (1, 2, 3, 4)",
+      "2 bar (1, 2)",
+      "5 bar"
+    ],
+    "answer": 0,
+    "why": "`range(1, 4)` me 1 shamil h xur 4 bahar rhta h, isliye 1, 2, 3 (tin bar) clega."
+  },
+  {
+    "q": "kaun sa lup kisi shrt ke sct rhne tk bar-bar clta rhta h?",
+    "options": [
+      "while lup",
+      "if blok",
+      "print fnkshn",
+      "def fnkshn"
+    ],
+    "answer": 0,
+    "why": "`while` lup tb tk clta h zb tk uski shrt sct rhti h."
+  },
+  {
+    "q": "kisi lup ko bic me hi turnt rokne ke liye kaun sa shbd upyog hota h?",
+    "options": [
+      "break",
+      "continue",
+      "skip",
+      "exit"
+    ],
+    "answer": 0,
+    "why": "`break` kmd lup ko turnt smapt krke bahar nikal deta h."
+  },
+  {
+    "q": "lup ke kisi ek crn ko chorkr sidha xgle crn pr zane ke liye kya likhte h?",
+    "options": [
+      "continue",
+      "break",
+      "stop",
+      "return"
+    ],
+    "answer": 0,
+    "why": "`continue` us crn ka bca hua kod chorkr lup ke xgle crn pr chla zata h."
+  },
+  {
+    "q": "`for i in range(0, 10, 2):` me `2` kya drshata h?",
+    "options": [
+      "step (hr bar 2 brhana)",
+      "aakhri snkhya",
+      "shuruati snkhya",
+      "kul ginti"
+    ],
+    "answer": 0,
+    "why": "tisra man step hota h, zisse 0, 2, 4, 6, 8 bnte h."
+  },
+  {
+    "q": "ydi `x = 10` ho, to `if x > 5: print(\"bra\") else: print(\"chhota\")` ka outpt kya hoga?",
+    "options": [
+      "bra",
+      "chhota",
+      "10",
+      "erxr"
+    ],
+    "answer": 0,
+    "why": "10 > 5 shrt sct h, isliye skrin pr `bra` print hoga."
+  }
+]

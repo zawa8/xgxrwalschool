@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bhupd me cr ki ghat hmesha kaisi snkhya hoti h?",
+    "options": [
+      "purn snkhya",
+      "rinatmk snkhya",
+      "bhinn snkhya",
+      "xprimiy snkhya"
+    ],
+    "answer": 0,
+    "why": "bhupd me cr ki sbhi ghate purn snkhyaen (0, 1, 2, 3...) hoti h."
+  },
+  {
+    "q": "inme se kaun sa ek bhupd nhi h?",
+    "options": [
+      "x + 1/x",
+      "x^2 + 3x + 2",
+      "5x - 7",
+      "4x^3 + 1"
+    ],
+    "answer": 0,
+    "why": "1/x me x ki ghat -1 h, zo ki purn snkhya nhi h, isliye yvh bhupd nhi h."
+  },
+  {
+    "q": "bhupd 5x^3 - 4x^2 + 7x - 2 ki ghat kya h?",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "7"
+    ],
+    "answer": 0,
+    "why": "bhupd me cr x ki sbse bri ghat 3 h, xth bhupd ki ghat 3 h."
+  },
+  {
+    "q": "ghat 1 wale bhupd ko kya khte h?",
+    "options": [
+      "rkhik bhupd",
+      "dwighat bhupd",
+      "trighat bhupd",
+      "xcr bhupd"
+    ],
+    "answer": 0,
+    "why": "ghat 1 wale bhupd ko rkhik bhupd kha zata h, zise 2x + 3."
+  },
+  {
+    "q": "ghat 2 wale bhupd ko kya khte h?",
+    "options": [
+      "dwighat bhupd",
+      "rkhik bhupd",
+      "trighat bhupd",
+      "shuny bhupd"
+    ],
+    "answer": 0,
+    "why": "ghat 2 wale bhupd ko dwighat bhupd khte h, zise x^2 + 5x + 6."
+  },
+  {
+    "q": "bhupd 3x^2 - 6x + 4 me x^2 ka gunank kya h?",
+    "options": [
+      "3",
+      "-6",
+      "4",
+      "2"
+    ],
+    "answer": 0,
+    "why": "x^2 ke sath guna hone wali snkhya 3 h, isliye iska gunank 3 h."
+  },
+  {
+    "q": "bhupd p(x) = x - 5 ka shunyk kya hoga?",
+    "options": [
+      "5",
+      "-5",
+      "0",
+      "1"
+    ],
+    "answer": 0,
+    "why": "x - 5 = 0 rkhne pr x = 5 prapt hota h, zo p(x) ko shuny bna deta h."
+  },
+  {
+    "q": "bhupd p(x) = 2x + 8 ka shunyk kya h?",
+    "options": [
+      "-4",
+      "4",
+      "-8",
+      "8"
+    ],
+    "answer": 0,
+    "why": "2x + 8 = 0 -> 2x = -8 -> x = -4."
+  },
+  {
+    "q": "kisi xshuny xcr bhupd (zise 7) ki ghat kitni hoti h?",
+    "options": [
+      "0",
+      "1",
+      "7",
+      "xpribhashit"
+    ],
+    "answer": 0,
+    "why": "7 ko 7x^0 likha za skta h, isliye xcr bhupd ki ghat 0 hoti h."
+  },
+  {
+    "q": "ydi bhupd p(x) me p(a) = 0 ho, to (x - a) kya khlata h?",
+    "options": [
+      "p(x) ka ek gunnkhnd",
+      "sheshfl",
+      "bhagfl",
+      "gunank"
+    ],
+    "answer": 0,
+    "why": "gunnkhnd prmey ke xnusar ydi p(a) = 0 ho, to (x - a) bhupd p(x) ka gunnkhnd hota h."
+  }
+]

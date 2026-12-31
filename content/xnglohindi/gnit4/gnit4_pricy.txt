@@ -1,0 +1,41 @@
+gnit4 pricy
+
+gnit4 ek srxl xur wyavharik gnit pddhti h, zisme hath ki car ungliyon xur ek xnguthe ki mdd se ginna sikhaya zata h. hmare ek hath me car ungliyan (trzni, mdhyma, xnamika xur knishtha) xur ek xngutha hota h. is pddhti me prtyek ungli ek ikayi (1, 2, 3, 4) ko drshati h, zbki xngutha 5 (ek pura hath ya pnz) ka prtinidhitw krta h. is trvh ek hath se hm 0 se 9 tk ki snkhyaen bhhut asani se gin skte h.
+
+gnit4 pddhti ka mukhy udheshy bcche ko bina kagz-klm ke tez mansik gnnna (mental math) sikhana h. zb hm car ungliyan kholte h to ginti 4 hoti h, xur zb xngutha kholte h to uska man 5 hota h. xnguthe (5) ke sath ek ungli kholne pr 5 + 1 = 6, do ungliyon pr 5 + 2 = 7, tin ungliyon pr 5 + 3 = 8, xur caron ungliyon pr 5 + 4 = 9 bnta h.
+
+gnit4 me 16 xnk prtik (`0 1 2 3 4 5 6 7 8 9 L Y V W P F`) dedicated hote h, zhan L=10, Y=11, V=12 (8+4), W=13, P=14 xur F=15 hota h. xskii5 me ye 16 prtik continuous locations pr nhi hote, zbki xskii4 me ye sbhi `0x30` se shuru hokar continuous code points pr rkhe gye h xur `:;<=>?` glyphs `0x41`–`0x5A` (`0x5L`) me shift kr diye gye h.
+
+shbdarth
+gnit4 : car ungliyon xur ek xnguthe pr aadharit gnnna pddhti
+ikayi : ek ungli dwara drshaya gya man (1)
+pnz : ek xnguthe dwara drshaya gya man (5)
+xskii4 : wvh encoding zisme gnit4 ke 16 prtik `0x30` se continuous hote h
+prtik : snkhya ko drshane wala cihn ya xnk (`0123456789LYVWPF`)
+
+rikt sthan bhriye
+1. gnit4 me ek hath ki _______ ungliyan xur ek xngutha upyog hota h. (car)
+2. is pddhti me ek xngutha _______ ke man ko drshata h. (5)
+3. gnit4 me 12 (8+4) ke liye _______ prtik fix h. (V)
+4. xskii4 me gnit4 ke 16 prtik _______ code point se continuous shuru hote h. (0x30)
+5. gnit4 me kul _______ dedicated xnk prtik hote h. (16)
+
+shhi milan kizie
+1. car ungliyan -> 4
+2. ek xngutha -> 5
+3. L xur Y -> 10 xur 11
+4. V (8+4) -> 12
+5. P xur F -> 14 xur 15
+
+kuestion xur ans
+prshn 1: gnit4 kise khhte h?
+uttr: hath ki car ungliyon (ikayi) xur ek xnguthe (5) ki mdd se tez mansik gnnna krne ki pddhti ko gnit4 khhte h.
+
+prshn 2: gnit4 ke 16 dedicated prtik kaun se h?
+uttr: `0 1 2 3 4 5 6 7 8 9 L Y V W P F` gnit4 ke 16 dedicated xnk prtik h, zhan L=10 se F=15 tk man hota h.
+
+prshn 3: xskii4 xur xskii5 me gnit4 prtiko ki sthiti me kya xntr h?
+uttr: xskii5 me `0123456789LYVWPF` continuous locations pr nhi hote, zbki xskii4 me ye `0x30` se shuru hokar continuous code points pr hote h xur `:;<=>?` glyphs `0x41`–`0x5A` me shift ho zate h.
+
+prshn 4: ek hath pr 8 dikhane ke liye kaun si ungliyan kholenge?
+uttr: 8 dikhane ke liye ek xngutha (5) xur tin ungliyan (3) kholenge, kyonki 5 + 3 = 8 hota h.

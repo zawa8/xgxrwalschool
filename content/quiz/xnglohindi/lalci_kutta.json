@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kutta idhr udhr kyo bhtk rha tha?",
+    "options": [
+      "bhozn ki tlash me",
+      "khelne ke lie",
+      "sone ke lie",
+      "malik ko dhundhne ke lie"
+    ],
+    "answer": 0,
+    "why": "kutta bhut bhukha tha xur bhozn ki tlash me idhr udhr bhtk rha tha."
+  },
+  {
+    "q": "kafi der bad kutte ko kya mila?",
+    "options": [
+      "ek roti ka tukda",
+      "ek hddi",
+      "dudh ka ktora",
+      "ek fl"
+    ],
+    "answer": 0,
+    "why": "kafi der bad kutte ko ek roti ka tukda mila."
+  },
+  {
+    "q": "roti ka tukda muh me d个性化kr kutta kha cl diya?",
+    "options": [
+      "ek shant zgh ki xor",
+      "bazar ki xor",
+      "zngl ke bic me",
+      "school ki xor"
+    ],
+    "answer": 0,
+    "why": "kutta roti ka tukda muh me dbakr ek shant zgh ki xor cl diya."
+  },
+  {
+    "q": "raste me ndi par krne ke lie kya bna hua tha?",
+    "options": [
+      "ek pul",
+      "ek naw",
+      "ek sddk",
+      "ek diwar"
+    ],
+    "answer": 0,
+    "why": "raste me ek ndi pddi zis pr ek pul bna hua tha."
+  },
+  {
+    "q": "pul se guzrte smy kutte ne ndi ke saf pani me kya dekha?",
+    "options": [
+      "xpni hi prchai",
+      "ek mchli",
+      "ek mtr",
+      "ek mndir"
+    ],
+    "answer": 0,
+    "why": "ndi ke saf pani me kutte ko xpni hi prchai dikhai di."
+  },
+  {
+    "q": "lalci kutte ne pani me dikh rhi prchai ko kya smzha?",
+    "options": [
+      "koi dusra kutta ziske muh me bhi roti hai",
+      "xpni prchai",
+      "ek billi",
+      "ek bndr"
+    ],
+    "answer": 0,
+    "why": "kutte ne smzha ki pani ke xndr koi dusra kutta hai ziske muh me bhi ek roti hai."
+  },
+  {
+    "q": "kutte ne dusre kutte se roti chinne ke lie kya kiya?",
+    "options": [
+      "bhokne ke lie xapna muh khola",
+      "pani me kud gya",
+      "tezi se bhag gya",
+      "roti niche rkh di"
+    ],
+    "answer": 0,
+    "why": "dusre kutte se roti chinne ke lie usne bhokne ke lie muh khola."
+  },
+  {
+    "q": "muh kholte hi kutte ki roti ka kya hua?",
+    "options": [
+      "ndi ke pani me gir gi",
+      "kxe ne utha li",
+      "do tukdo me bnt gi",
+      "pul pr gir gi"
+    ],
+    "answer": 0,
+    "why": "bhokne ke lie muh kholte hi uske muh ki roti ndi ke pani me gir gi."
+  },
+  {
+    "q": "prchai shbd ka kya xrth hai?",
+    "options": [
+      "chaya ya xks",
+      "bhozn",
+      "pul",
+      "shor"
+    ],
+    "answer": 0,
+    "why": "prchai ka xrth chaya ya xks hota hai."
+  },
+  {
+    "q": "is khani se hme kya shiksha milti hai?",
+    "options": [
+      "lalch krna buri bla hai, lalch se nuksan hi hota hai",
+      "hmesha lalch krna cahie",
+      "dusro ki ciz chin leni cahie",
+      "pul pr nhi clna cahie"
+    ],
+    "answer": 0,
+    "why": "lalch ke karn kutte ko xpni roti bhi gnwani pddi."
+  }
+]

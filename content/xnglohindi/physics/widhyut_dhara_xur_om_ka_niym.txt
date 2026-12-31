@@ -1,0 +1,51 @@
+widhyut dhara xur om ka niym
+
+kisi calk me widhyut xawesh ke prwah ki qr ko widhyut dhara kvhje h (i = q / t). widhyut dhara ka s.i. majrk empiyr (a) hoja h xur ise mapne ke lie amitr ka upyog kiya zaja h.
+
+kisi widhyut pripjh me ekank xawesh ko ek binqu se qusre binqu jk le zane me kiye gye kary ko wibhwanjr kvhje h (v = w / q). wibhwanjr ka s.i. majrk wolt (v) hoja h xur ise mapne ke lie woltmitr ka upyog hoja h.
+
+om ka niym : sjhir japman pr kisi calk ke siro ke bic ka wibhwanjr (v) usme prwahij hone wali widhyut dhara (i) ke smanupaji hoja h (v = i x r). yha r ek niyjank h zise calk ka prjirodh kvhje h.
+
+prjirodh ka s.i. majrk om hoja h. prjirodh calk ki lmbai ke smanupaji xur xnuprsjh kat ke kshejrfl ke wyujkrmanupaji hoja h.
+
+shbqarjh
+
+widhyut dhara : xawesh ke prwah ki qr
+wibhwanjr : qo binquo ke bic wibhw ka xnjr
+prjirodh : dhara ke prwah me rukawat
+niyjank : sjhir man
+
+rikj sjhan bhriye (svayja shbq : om, wolt, empiyr, amitr)
+
+1) widhyut dhara ka s.i. majrk ____ hoja h.
+ans) empiyr
+
+2) widhyut dhara mapne wale ynjr ko ____ kvhje h.
+ans) amitr
+
+3) wibhwanjr ka s.i. majrk ____ hoja h.
+ans) wolt
+
+4) prjirodh ka s.i. majrk ____ hoja h.
+ans) om
+
+svi milan kizie
+
+1) widhyut dhara -> i = q / t
+2) om ka niym -> v = i x r
+3) amitr -> dhara mapne ka ynjr
+4) woltmitr -> wibhwanjr mapne ka ynjr
+
+kuestion xur ans
+
+kuestion 1) widhyut dhara kise kvhje h? iska sujr xur majrk likhie.
+ans) kisi calk me widhyut xawesh ke prwah ki qr ko widhyut dhara kvhje h (i = q / t). iska s.i. majrk empiyr (a) hoja h.
+
+kuestion 2) om ka niym kya h?
+ans) sjhir japman pr kisi calk ke siro ke bic ka wibhwanjr usme prwahij widhyut dhara ke smanupaji hoja h (v = i x r).
+
+kuestion 3) prjirodh kise kvhje h xur yh kin bato pr nirbhr krja h?
+ans) calk ka wh gun zo widhyut dhara ke prwah ka wiroqh krja h, prjirodh kvhlaaja h. yh calk ki lmbai, motai xur pqarjh ki prkrji pr nirbhr krja h.
+
+kuestion 4) amitr xur woltmitr ko pripjh me kis krm me zoda zaja h?
+ans) amitr ko sdaiv shreni krm me xur woltmitr ko smanjr krm me zoda zaja h.

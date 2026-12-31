@@ -1,0 +1,41 @@
+gnit4 floting point
+
+kompyutr me bhhut chhoti ya bhhut bri dshmlw snkhyaon ko store krne ke liye ieee-754 floting point pddhti ka upyog hota h. 32-bit single-precision float ko 8 `gnit4` xnko (`0123456789LYVWPF`) me likha zata h. isme 1 sign bit (`0` = +, `1` = -), 8 exponent bits (bias = 127 = `7F`), xur 23 mantissa bits hote h.
+
+udahrn ke liye, snkhya `+1.0` ko `1.0 x 2^0` likha zata h. yhan sign bit `0` h, biased exponent `0 + 127 = 127` (`0111 1111`) h, xur mantissa ke sbhi 23 bits `0` hote h. in 32 bits ko 4-4 ke zore me rkhne pr `0011 1111 1000 0000 0000 0000 0000 0000` bnta h, ziska `gnit4` rup `3F800000` hota h.
+
+isi trvh `-1.0` me kewl sign bit `1` ho zata h, isliye iska `gnit4` rup `YF800000` (`Y` = 11 = `1011`) hota h. `+2.0` (`1.0 x 2^1`) me exponent `1 + 127 = 128` (`80`) hota h, zisse iska `gnit4` kod `40000000` bnta h, xur `0.0` ka kod `00000000` hota h.
+
+shbdarth
+floting point : kompyutr me waijnanik snketn se dshmlw snkhya store krne ki pddhti
+sign bit : snkhya ka cihn btane wala phla bit (`0` = +, `1` = -)
+exponent bias : 32-bit float me 127 (`7F`), zise asli ghat me zorra zata h
+mantissa : dshmlw ke bad ke sarthk bits (23 bits)
+3F800000 : 32-bit float me `+1.0` ka 8-xnk `gnit4` kod
+
+rikt sthan bhriye
+1. 32-bit single-precision float ko kul _______ `gnit4` xnko me likhte h. (8)
+2. 32-bit float me exponent ka bias _______ (`7F`) hota h. (127)
+3. 32-bit float me `+1.0` ka `gnit4` kod _______ hota h. (3F800000)
+4. 32-bit float me `-1.0` ka `gnit4` kod _______ hota h. (YF800000)
+5. 32-bit float me `+2.0` ka `gnit4` kod _______ hota h. (40000000)
+
+shhi milan kizie
+1. 0.0 -> 00000000
+2. +1.0 -> 3F800000
+3. -1.0 -> YF800000
+4. +2.0 -> 40000000
+5. -2.0 -> V0000000
+
+kuestion xur ans
+prshn 1: 32-bit single-precision float ke tin mukhy bhag kaun se h?
+uttr: isme 1 sign bit, 8 exponent bits, xur 23 mantissa bits hote h, zinhe milakr 8 `gnit4` xnko me likhte h.
+
+prshn 2: `+1.0` ka 32-bit `gnit4` kod `3F800000` kaise bnta h?
+uttr: sign `0`, biased exponent `0 + 127 = 127` (`0111 1111`), xur mantissa `0` milakr `0011 1111 1000...` bnta h, zo `gnit4` me `3F800000` hota h.
+
+prshn 3: `+1.0` (`3F800000`) xur `-1.0` (`YF800000`) me phla `gnit4` xnk `3` se `Y` kyon bdl zata h?
+uttr: sign bit `0` se `1` hone pr phla nibble `0011` (3) se `1011` (11 = `Y`) bdl zata h.
+
+prshn 4: `+0.5` (`1.0 x 2^-1`) ka 32-bit `gnit4` kod nikalie.
+uttr: biased exponent `-1 + 127 = 126` (`0111 1110`) hota h, isliye phla byte `0011 1111` (`3F`) xur dusra byte `0000 0000` (`00`) bnta h, xrtat kod `3F000000` hoga.

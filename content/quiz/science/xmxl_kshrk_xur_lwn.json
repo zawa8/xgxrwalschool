@@ -1,0 +1,112 @@
+[
+  {
+    "q": "dhi, nimbu ke rs xur sirke ka swad khtta kyo hota hai?",
+    "options": [
+      "inme xmxl paya zata hai",
+      "inme kshrk paya zata hai",
+      "inme nmk paya zata hai",
+      "inme cini pai zati hai"
+    ],
+    "answer": 0,
+    "why": "khtte pdartho me xmxl paya zata hai xur inki prkrti xmxliy hoti hai."
+  },
+  {
+    "q": "zin pdartho ka swad kddwa hota hai xur chuune pr sabun zaise cikne lgte hai unhe kya khte hai?",
+    "options": [
+      "kshrk",
+      "xmxl",
+      "lwn",
+      "sucak"
+    ],
+    "answer": 0,
+    "why": "khane ka soda xur sabun zaise pdartho ko kshrk khte hai."
+  },
+  {
+    "q": "koi pdarth xmxliy hai ya kshariy, iski pvhcan krane wale pdartho ko kya khte hai?",
+    "options": [
+      "sucak",
+      "lwn",
+      "dhaju",
+      "mishrn"
+    ],
+    "answer": 0,
+    "why": "litms, hldi xur gudhl ki pnkhudiya prakrtik sucak khlate hai."
+  },
+  {
+    "q": "xmxl nile litms ptr ko kis rng me bdl deta hai?",
+    "options": [
+      "lal",
+      "pila",
+      "hra",
+      "kala"
+    ],
+    "answer": 0,
+    "why": "xmxl nile litms ko lal kr deta hai."
+  },
+  {
+    "q": "kshrk lal litms ptr ko kis rng me bdl deta hai?",
+    "options": [
+      "nila",
+      "pila",
+      "kala",
+      "sfed"
+    ],
+    "answer": 0,
+    "why": "kshrk lal litms ko nila kr deta hai."
+  },
+  {
+    "q": "xmxl xur kshrk ke bic hone wali xabhikriya ko kya khte hai?",
+    "options": [
+      "udasini krn",
+      "washpn",
+      "snghn",
+      "prkash snshleshn"
+    ],
+    "answer": 0,
+    "why": "xmxl xur kshrk milkr ek dusre ke prbhaw ko nasht krte hai, ise udasini krn khte hai."
+  },
+  {
+    "q": "udasini krn xabhikriya me xmxl xur kshrk milkr kya bnate hai?",
+    "options": [
+      "lwn xur zl",
+      "kevl gais",
+      "kevl mitti",
+      "kevl dhaju"
+    ],
+    "answer": 0,
+    "why": "xmxl xur kshrk ki xabhikriya se lwn xur zl bnte hai xur ushma niklti hai."
+  },
+  {
+    "q": "cinti ke dnk me kaun sa xmxl paya zata hai?",
+    "options": [
+      "formik xmxl",
+      "salfyurik xmxl",
+      "naitrik xmxl",
+      "hydoklorik xmxl"
+    ],
+    "answer": 0,
+    "why": "cinti ke dnk me formik xmxl hota hai zisse twca pr zln hoti hai."
+  },
+  {
+    "q": "inme se kaun sa ek prakrtik sucak hai?",
+    "options": [
+      "hldi",
+      "nmk",
+      "cini",
+      "tel"
+    ],
+    "answer": 0,
+    "why": "litms, hldi xur gudhl ki pnkhudiya prakrtik sucak hai."
+  },
+  {
+    "q": "cinti ke katne pr twca pr khane ka soda kyo mla zata hai?",
+    "options": [
+      "xmxl ke prbhaw ko udasin krne ke lie",
+      "twca ko rngne ke lie",
+      "thnd lgane ke lie",
+      "khushbu ke lie"
+    ],
+    "answer": 0,
+    "why": "khane ka soda (kshrk) formik xmxl ko udasin kr deta hai zisse zln me xaram milta hai."
+  }
+]

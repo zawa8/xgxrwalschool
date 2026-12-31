@@ -1,0 +1,112 @@
+[
+  {
+    "q": "rsaynik urza ko widhyut urza me bdlne wale sel ko kya khte hai?",
+    "options": [
+      "gailwenik sel",
+      "widhyut xpghtni sel",
+      "saur sel",
+      "ushmiy sel"
+    ],
+    "answer": 0,
+    "why": "gailwenik sel (woltiy sel) swtvh hone wali redoks xbhikriya ki rsaynik urza ko widhyut urza me bdlta hai."
+  },
+  {
+    "q": "bahri widhyut urza ke upyog se rsaynik xbhikriya krane wale sel ko kya khte hai?",
+    "options": [
+      "widhyut xpghtni sel",
+      "deniyl sel",
+      "gailwenik sel",
+      "shushk sel"
+    ],
+    "answer": 0,
+    "why": "widhyut xpghtni sel bahri widhyut urza se xswtvh rsaynik xbhikriya krata hai."
+  },
+  {
+    "q": "kisi bhi sel me enod pr sdaiv kaun si kriya hoti hai?",
+    "options": [
+      "xoksikrn (ilektron ka tyag)",
+      "xpcyn (ilektron grhn)",
+      "udasini krn",
+      "washpn"
+    ],
+    "answer": 0,
+    "why": "enod pr sdaiv xoksikrn xrthat ilektrono ka tyag hota hai."
+  },
+  {
+    "q": "kisi bhi sel me kythod pr sdaiv kaun si kriya hoti hai?",
+    "options": [
+      "xpcyn (ilektron grhn krna)",
+      "xoksikrn (ilektron tyagna)",
+      "ghulna",
+      "pighlna"
+    ],
+    "answer": 0,
+    "why": "kythod pr sdaiv xpcyn xrthat ilektron grhn krne ki kriya hoti hai."
+  },
+  {
+    "q": "gailwenik sel ke dono xrdh-selo ko zoddne ke lie kis ka upyog kiya zata hai?",
+    "options": [
+      "lwn setu",
+      "amitr",
+      "woltmitr",
+      "prtirodhk"
+    ],
+    "answer": 0,
+    "why": "lwn setu dono xrdh-selo ke bic pripth pura krta hai xur widhyut udasinta bnaye rkhta hai."
+  },
+  {
+    "q": "deniyl sel kis prkar ka sel hai?",
+    "options": [
+      "gailwenik sel",
+      "widhyut xpghtni sel",
+      "saur sel",
+      "fuel sel"
+    ],
+    "answer": 0,
+    "why": "deniyl sel zink xur kopr se bna ek pramukh gailwenik sel hai."
+  },
+  {
+    "q": "mank haidrozn ilektrod (she) ka mank wibhw sbhi tapmano pr kitna mana zata hai?",
+    "options": [
+      "shuny (0.00 w)",
+      "1.10 w",
+      "2.00 w",
+      "0.76 w"
+    ],
+    "answer": 0,
+    "why": "mank haidrozn ilektrod (she) ka wibhw sdaiv 0.00 wolt mana zata hai."
+  },
+  {
+    "q": "xoksikrn kriya me kya hota hai?",
+    "options": [
+      "ilektron ka tyag hota hai",
+      "ilektron grhn kiye zate hai",
+      "proton bddhte hai",
+      "nyutron bddhte hai"
+    ],
+    "answer": 0,
+    "why": "kisi prmanu ya aayn dwara ilektron tyagne ki kriya ko xoksikrn khte hai."
+  },
+  {
+    "q": "xpcyn kriya me kya hota hai?",
+    "options": [
+      "ilektron grhn kiye zate hai",
+      "ilektron tyage zate hai",
+      "nabhik tutta hai",
+      "tapman shuny hota hai"
+    ],
+    "answer": 0,
+    "why": "kisi prmanu ya aayn dwara ilektron grhn krne ki kriya ko xpcyn khte hai."
+  },
+  {
+    "q": "lwn setu ka ek mukhy kary kya hai?",
+    "options": [
+      "wilyno me widhyut udasinta bnaye rkhna",
+      "wilyn ko grm krna",
+      "widhyut dhara rokna",
+      "gais bnana"
+    ],
+    "answer": 0,
+    "why": "lwn setu xapne aayno ke prwah se dono xrdh-selo ke wilyno me widhyut udasinta bnaye rkhta hai."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "q": "koshikaon me glukoz ke xoksikrn se urza utpnn krne ki prikriya ko kya khte hai?",
+    "options": [
+      "shwsn",
+      "pacn",
+      "utsrzn",
+      "prznn"
+    ],
+    "answer": 0,
+    "why": "bhozn ke xoksikrn se urza prapt krne ki prikriya shwsn khlati hai."
+  },
+  {
+    "q": "xoksizn ki upsthiti me hone wale shwsn ko kya khte hai?",
+    "options": [
+      "waywiy shwsn",
+      "xwaywiy shwsn",
+      "kinwn",
+      "washpn"
+    ],
+    "answer": 0,
+    "why": "waywiy shwsn xoksizn ki upsthiti me hota hai xur 38 atp urza deta hai."
+  },
+  {
+    "q": "yisht me xwaywiy shwsn ke flswrup glukoz kis me bdlta hai?",
+    "options": [
+      "ithenol xur karbn dai xoksaid me",
+      "laiktik xmxl me",
+      "kevl pani me",
+      "starch me"
+    ],
+    "answer": 0,
+    "why": "yisht me xoksizn ki xnupsthiti me ithenol xur co2 bnte hai."
+  },
+  {
+    "q": "xdhik daudne ke bad pairo ki peshiyo me kis xmxl ke bnnne se ainthan hoti hai?",
+    "options": [
+      "laiktik xmxl",
+      "haidroklorik xmxl",
+      "formik xmxl",
+      "sitrik xmxl"
+    ],
+    "answer": 0,
+    "why": "xoksizn ki kmi me peshiyo me xwaywiy shwsn se laiktik xmxl bnta hai."
+  },
+  {
+    "q": "manw hrdy me kul kitne koshth (cembars) hote hai?",
+    "options": [
+      "car",
+      "do",
+      "tin",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "manw hrdy me do xalind xur do nily milakr kul car koshth hote hai."
+  },
+  {
+    "q": "kaun si rkt wahiniya hrdy se shuddh rkt ko shrir ke wibhinn xngo tk le zati hai?",
+    "options": [
+      "dhmniya",
+      "shirae",
+      "tntrikae",
+      "grasika"
+    ],
+    "answer": 0,
+    "why": "dhmniya hrdy se xoksizn yukt shuddh rkt ko xngo tk phucati hai."
+  },
+  {
+    "q": "kaun si rkt wahiniya xngo se xshuddh rkt ko waps hrdy me lati hai?",
+    "options": [
+      "shirae",
+      "dhmniya",
+      "zailm",
+      "floym"
+    ],
+    "answer": 0,
+    "why": "shirae shrir ke xngo se co2 yukt rkt ko waps hrdy me lati hai."
+  },
+  {
+    "q": "waywiy shwsn me glukoz ke ek xnu se kitni urza bnti hai?",
+    "options": [
+      "38 atp",
+      "2 atp",
+      "10 atp",
+      "100 atp"
+    ],
+    "answer": 0,
+    "why": "waywiy shwsn me glukoz ka purn xoksikrn hone pr 38 atp urza milti hai."
+  },
+  {
+    "q": "manw hrdy me car koshth hone ka mukhy labh kya hai?",
+    "options": [
+      "shuddh xur xshuddh rkt ko xaps me milne se rokna",
+      "rkt ko thnda krna",
+      "bhozn pcana",
+      "rkt bnana"
+    ],
+    "answer": 0,
+    "why": "car koshth hone se xoksizn yukt xur wi-xoksiznit rkt xlg-xlg bne rvhte hai."
+  },
+  {
+    "q": "dhmniyo ki diware shiraon ki tulna me kaisi hoti hai?",
+    "options": [
+      "moti xur lcili",
+      "bhut ptli",
+      "kmzor",
+      "parqrshi"
+    ],
+    "answer": 0,
+    "why": "hrdy se rkt ucca dab ke sath niklta hai, islie dhmniyo ki diware moti xur lcili hoti hai."
+  }
+]

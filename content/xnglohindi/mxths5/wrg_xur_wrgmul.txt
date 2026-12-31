@@ -1,0 +1,41 @@
+wrg xur wrgmul
+
+zvb kisi snkhya ko usi snkhya se guna kiya zaja h, jo prapj gunnfl ko us snkhya ka wrg kvje h. uqahrn ke liye, 4 ka wrg 4 x 4 = 16 hoja h, zise 4^2 likha zaja h. aisi snkhyaen zo kisi prakrij snkhya ka wrg hoji h, unhe purn wrg snkhyaen kvje h, zise 1, 4, 9, 16, 25, 36 aaqhi. kisi bhi snkhya ka wrg krne pr uske ikayi ke sjhan pr kbhi bhi 2, 3, 7 ya 8 nhi aaja h.
+
+wrgmul, wrg krne ki ulji prikriya h. zis prkar 5 ka wrg 25 hoja h, usi prkar 25 ka wrgmul 5 hoja h. wrgmul ko qrshane ke liye karni (sqrt) cihvn ka upyog kiya zaja h, zise sqrt(25) = 5. kisi purn wrg snkhya ka wrgmul njkalne ke liye xbhaziy gunnkhnd widhi ya bhag widhi ka upyog kiya zaja h.
+
+xbhaziy gunnkhnd widhi me snkhya ke xbhaziy gunnkhnd krke sman snkhyaon ke zore bnaye zaje h, xur prjyek zore me se ek snkhya lekar unka guna kiya zaja h. uqahrn ke liye, 36 = 2 x 2 x 3 x 3, isliye sqrt(36) = 2 x 3 = 6. sm snkhyaon ka wrg hmesha sm hoja h, xur wishm snkhyaon ka wrg hmesha wishm hoja h.
+
+shbqarjh
+wrg : kisi snkhya ko khud se guna krne pr prapj snkhya
+purn wrg : wvh snkhya zo kisi purnank ka wrg ho
+wrgmul : wvh snkhya ziska wrg krne pr qi gayi snkhya prapj ho
+xbhaziy gunnkhnd : kisi snkhya ko xbhaziy snkhyaon ke gunnfl ke rup me likhna
+paitvhagors jrik : jin prakrij snkhyaon a, b, c ka smuh zvhn a^2 + b^2 = c^2 ho
+
+rikj sjhan bhriye
+1. 7 ka wrg _______ hoja h. (49)
+2. 64 ka wrgmul _______ hoja h. (8)
+3. kisi bhi purn wrg snkhya ke ikayi sjhan pr 2, 3, 7 ya _______ nhi hoja. (8)
+4. wishm snkhya ka wrg hmesha _______ snkhya hoji h. (wishm)
+5. wrgmul, wrg krne ki _______ prikriya h. (ulji)
+
+svi milan kizie
+1. 6^2 -> 36
+2. sqrt(81) -> 9
+3. 11^2 -> 121
+4. sqrt(144) -> 12
+5. 3, 4, 5 -> paitvhagors jrik
+
+kuestion xur ans
+prshn 1: purn wrg snkhya kise kvje h?
+ujjr: wvh snkhya zo kisi prakrij snkhya ko usi se guna krne pr prapj hoji h, use purn wrg snkhya kvje h, zise 9, 16, 25.
+
+prshn 2: kya 153 ek purn wrg snkhya h?
+ujjr: nhi, kyonki iske ikayi sjhan pr 3 h, xur kisi bhi purn wrg ke xnj me 3 nhi aaja.
+
+prshn 3: xbhaziy gunnkhnd widhi se 196 ka wrgmul njkalie.
+ujjr: 196 = 2 x 2 x 7 x 7, isliye sqrt(196) = 2 x 7 = 14.
+
+prshn 4: pvhli 5 wishm prakrij snkhyaon ka yog kya hoga?
+ujjr: pvhli n wishm snkhyaon ka yog n^2 hoja h, isliye 5^2 = 25 hoga.

@@ -1,0 +1,41 @@
+gnit4 sthhaniy man
+
+sadhharn gnit me hm 10 prtiko (`0` se `9`) ka upyog krte h, isliye use adhar 10 (decimal) pddhti khhte h. lekin `gnit4` me 16 dedicated prtik (`0123456789LYVWPF`) hote h, isliye iska adhar 16 (hexadecimal / solh adhar) hota h. is pddhti me prtyek sthan ka man daye se baye zane pr 16 guna brhta zata h.
+
+adhar 16 me sbse daye sthan ko ikayi (16^0 = 1), uske baye sthan ko solh-sthan (16^1 = 16), xur tisre sthan ko 256-sthan (16^2 = 256) khhte h. udahrn ke liye, `gnit4` snkhya `10` ka adhar 10 me man `1 x 16 + 0 x 1 = 16` hota h. isi trvh `gnit4` snkhya `1L` ka man `1 x 16 + 10 x 1 = 26` hota h, kyonki L ka man 10 hota h.
+
+kisi adhar 10 ki snkhya ko `gnit4` (adhar 16) me bdlne ke liye snkhya ko 16 se bhag diya zata h. bhagfl baye sthan pr xur sheshfl daye sthan pr likha zata h. udahrn ke liye, 44 ko 16 se bhag dene pr bhagfl 2 xur sheshfl 12 (V) aata h, isliye 44 ko `gnit4` me `2V` likhte h.
+
+shbdarth
+adhar 16 : 16 prtiko (`0` se `F`) pr aadharit snkhya pddhti
+sthhaniy man : kisi xnk ke sthan (1, 16, 256...) ke xnusar uska man
+bhagfl : bhag dene pr prapt uttr
+sheshfl : bhag dene ke bad bci hui snkhya
+2V : adhar 10 ki snkhya 44 ka gnit4 rup (2 x 16 + 12)
+
+rikt sthan bhriye
+1. `gnit4` ke 16 prtiko wali snkhya pddhti ka adhar _______ hota h. (16)
+2. adhar 16 me dusre sthan (16^1) ka man _______ hota h. (16)
+3. `gnit4` snkhya `10` ka adhar 10 me man _______ hota h. (16)
+4. adhar 10 ki snkhya 26 ko `gnit4` me _______ likhte h. (1L)
+5. adhar 10 ki snkhya 44 ko `gnit4` me _______ likhte h. (2V)
+
+shhi milan kizie
+1. gnit4 `10` -> adhar 10 me 16
+2. gnit4 `15` -> adhar 10 me 21
+3. gnit4 `1F` -> adhar 10 me 31
+4. gnit4 `20` -> adhar 10 me 32
+5. gnit4 `FF` -> adhar 10 me 255
+
+kuestion xur ans
+prshn 1: `gnit4` snkhya pddhti ka adhar 16 kyon hota h?
+uttr: kyonki isme 0 se 9 xur L, Y, V, W, P, F milakr kul 16 xnk prtik hote h.
+
+prshn 2: `gnit4` snkhya `1Y` ka adhar 10 me man nikalie.
+uttr: Y ka man 11 hota h, isliye `1Y` = 1 x 16 + 11 x 1 = 16 + 11 = 27.
+
+prshn 3: adhar 10 ki snkhya 30 ko `gnit4` me kaise likhenge?
+uttr: 30 ko 16 se bhag dene pr bhagfl 1 xur sheshfl 14 (P) aata h, isliye 30 ko `1P` likhenge.
+
+prshn 4: do xnko ki sbse bri `gnit4` snkhya kaun si h xur uska man kya h?
+uttr: do xnko ki sbse bri `gnit4` snkhya `FF` h, ziska adhar 10 me man 15 x 16 + 15 = 255 hota h.

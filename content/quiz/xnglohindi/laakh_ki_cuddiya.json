@@ -1,0 +1,112 @@
+[
+  {
+    "q": "laakh ki cuddiya path ke lekhk kaun hai?",
+    "options": [
+      "kamtanath",
+      "premcnd",
+      "hrishnkr prsai",
+      "nagarzun"
+    ],
+    "answer": 0,
+    "why": "is khani ke lekhk kamtanath hai zo bcpn me xapne mama ke gaw zate the."
+  },
+  {
+    "q": "gaw me cuddiya bnane wale mnihar ka nam kya tha?",
+    "options": [
+      "bdlu",
+      "ramu",
+      "kalu",
+      "shyamu"
+    ],
+    "answer": 0,
+    "why": "gaw me bdlu nam ka ek mnihar rvhta tha zo laakh ki cuddiya bnata tha."
+  },
+  {
+    "q": "bdlu kis ciz ki sundr cuddiya bnata tha?",
+    "options": [
+      "laakh ki",
+      "kanc ki",
+      "sone ki",
+      "plastik ki"
+    ],
+    "answer": 0,
+    "why": "bdlu laakh ko pighlakr bhut sundr cuddiya bnata tha."
+  },
+  {
+    "q": "bdlu xapni cuddiya kis ke bdle becta tha?",
+    "options": [
+      "xnaz ke bdle",
+      "kagz ke paiso ke bdle",
+      "kpdo ke bdle",
+      "mitthi ke bdle"
+    ],
+    "answer": 0,
+    "why": "bdlu wstu winimy ke zriye paiso ke bzaay xnaz ke bdle cuddiya deta tha."
+  },
+  {
+    "q": "bdlu ko kis ciz ki cuddiyo se bhut cirr thi?",
+    "options": [
+      "kanc ki cuddiyo se",
+      "laakh ki cuddiyo se",
+      "candi ki cuddiyo se",
+      "lkddi ki cuddiyo se"
+    ],
+    "answer": 0,
+    "why": "bdlu ko kanc ki cuddiyo se bhut cirr thi xur unhe dekhkr wh gussa ho zata tha."
+  },
+  {
+    "q": "bdlu ka kam bnd kyo ho gya?",
+    "options": [
+      "shhro se kanc ki cuddiya gaw me xane ke karn",
+      "laakh khtm hone ke karn",
+      "gaw choddne ke karn",
+      "barish hone ke karn"
+    ],
+    "answer": 0,
+    "why": "mshini yug me kanc ki cuddiyo ka cln bddhne se bdlu ke hath ka kam bnd ho gya."
+  },
+  {
+    "q": "bcpn me bdlu lekhk ko kya bna kr deta tha?",
+    "options": [
+      "laakh ki rng birngi goliya",
+      "mitti ke khilaune",
+      "lkddi ki gaddi",
+      "kagz ki naw"
+    ],
+    "answer": 0,
+    "why": "bdlu lekhk ko laakh ki sundr rng birngi goliya bna kr deta tha."
+  },
+  {
+    "q": "wstu winimy shbd ka kya xrth hai?",
+    "options": [
+      "saman ke bdle saman lena dena",
+      "paiso se saman khridna",
+      "udhar lena",
+      "dan krna"
+    ],
+    "answer": 0,
+    "why": "paiso ke bina ek wstu ke bdle dusri wstu lene dene ko wstu winimy khte hai."
+  },
+  {
+    "q": "kafi salo bad gaw zane pr lekhk ne bdlu ko kis halat me paya?",
+    "options": [
+      "bimar xur kmzor, phir bhi usne xapne usul nhi bdle",
+      "bhut xmir bna hua",
+      "kanc ki cuddiya becte hue",
+      "shhr me rvhje hue"
+    ],
+    "answer": 0,
+    "why": "bdlu bimar xur kmzor ho gya tha, lekin usne xntim zoda bhi km dam me nhi beca."
+  },
+  {
+    "q": "is path se hme kya shiksha milti hai?",
+    "options": [
+      "hath ke karigro ka smman krna xur xapne usulo pr tike rvhna cahie",
+      "purane karigro ko bhul zana cahie",
+      "kevl mshino ki cize hi khridni cahie",
+      "hmesha zidd krni cahie"
+    ],
+    "answer": 0,
+    "why": "path hme gramin karigro ka smman krne xur swabhiman se zine ki prerna deta hai."
+  }
+]

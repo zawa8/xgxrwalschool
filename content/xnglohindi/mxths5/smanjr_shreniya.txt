@@ -1,0 +1,41 @@
+smanjr shreniya
+
+qnik ziwn me hm xksr snkhyaon ke aiese krm qekhje h zisme prjyek xgli snkhya pichli snkhya me ek nishcij snkhya zorne se prapj hoji h. snkhyaon ki aisi suci ko smanjr shreni (a.p.) kvje h, xur suci ki prjyek snkhya ko ek pq kvje h. uqahrn ke liye, 2, 4, 6, 8, 10... ek smanjr shreni h kyonki yhan prjyek xgle pq me 2 ka xnjr h.
+
+smanjr shreni ke pvhle pq ko 'a' se qrshaya zaja h, xur qo lgajar pqo ke bic ke nishcij xnjr ko sarw xnjr 'd' kvje h. sarw xnjr 'd' dhnajmk, rinajmk ya shuny kuch bhi ho skja h. yqi pvhla pq 'a' xur sarw xnjr 'd' ho, jo smanjr shreni ka wyapk rup a, a + d, a + 2d, a + 3d... hoja h.
+
+kisi smanjr shreni ka n-wa pq (an) njkalne ka sujr an = a + (n - 1)d hoja h, zvan n pqo ki snkhya h. isi prkar, smanjr shreni ke pvhle n pqo ka yog (sn) njkalne ke liye sujr sn = (n / 2) x [2a + (n - 1)d] ka upyog kiya zaja h. yqi shreni ka xnjim pq 'l' gyaj ho, jo yog ka sujr sn = (n / 2) x (a + l) bhi hoja h.
+
+shbqarjh
+smanjr shreni : snkhyaon ki wvh suci zisme lgajar pqo ka xnjr sman ho
+pq : smanjr shreni ki prjyek snkhya
+prjvvm pq : shreni ki svbse pvhli snkhya, zise 'a' se likhje h
+sarw xnjr : qo lgajar pqo ka xnjr (d = a2 - a1)
+wyapk rup : a, a + d, a + 2d, a + 3d...
+
+rikj sjhan bhriye
+1. smanjr shreni ke prjvvm pq ko _______ se qrshaya zaja h. (a)
+2. qo lgajar pqo ke nishcij xnjr ko _______ kvje h. (sarw xnjr)
+3. smanjr shreni ka n-wa pq an = a + _______ hoja h. ((n - 1)d)
+4. shreni 5, 10, 15, 20... ka sarw xnjr _______ h. (5)
+5. sarw xnjr dhnajmk, rinajmk ya _______ bhi ho skja h. (shuny)
+
+svi milan kizie
+1. n-wa pq (an) -> a + (n - 1)d
+2. n pqo ka yog (sn) -> (n / 2) x [2a + (n - 1)d]
+3. sarw xnjr (d) -> a2 - a1
+4. 10, 7, 4, 1... ka sarw xnjr -> -3
+5. xnjim pq 'l' ke sajvh yog -> (n / 2) x (a + l)
+
+kuestion xur ans
+prshn 1: smanjr shreni kise kvje h?
+ujjr: snkhyaon ki aisi suci zisme prjvvm pq ke xjirikj prjyek pq xpne pichle pq me ek nishcij snkhya zorne pr prapj hoja h, use smanjr shreni kvje h.
+
+prshn 2: smanjr shreni 3, 7, 11, 15... ka prjvvm pq xur sarw xnjr likhie.
+ujjr: yhan prjvvm pq a = 3 h xur sarw xnjr d = 7 - 3 = 4 h.
+
+prshn 3: a.p. 2, 5, 8, 11... ka 10-wa pq njkalie.
+ujjr: yhan a = 2, d = 3 xur n = 10 h, isliye a10 = 2 + (10 - 1) x 3 = 2 + 27 = 29.
+
+prshn 4: kya 1, 2, 4, 8... ek smanjr shreni h?
+ujjr: nhi, kyonki yhan lgajar pqo ka xnjr sman nhi h (2 - 1 = 1, zvbki 4 - 2 = 2 h).

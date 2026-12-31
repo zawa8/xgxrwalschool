@@ -1,0 +1,56 @@
+jrikonmiji fln
+
+jrikonmiji gnit ki wh shakha h zisme jribhuz ki bhuzaon xur kono ke bic ke smbnqho ka xqhhyyn kiya zaja h.
+
+kon ko mapne ki qo mukhy ikaiya hoji h : digri xur rediyn. ek puurn ckkr 360 digri ya 2 pi rediyn ke brabr hoja h. 180 digri = pi rediyn hoja h.
+
+jrikonmiji ke chvh mukhy xnupaj hojye h : sin, cos, tan, cot, sec xur cosec.
+
+mulbhuj jrikonmijiya srwsmikae :
+1) sin^2 theta + cos^2 theta = 1
+2) 1 + tan^2 theta = sec^2 theta
+3) 1 + cot^2 theta = cosec^2 theta
+
+cjurjhash niym ke xnusar pvhle cjurjhash (0 se 90 digri) me sbhi chvh jrikonmijiya xnupaj qhnajmk hojye h, qusre me kevl sin w cosec, jisre me tan w cot, xur cauthe me cos w sec qhnajmk hojye h.
+
+shbqarjh
+
+jrikonmiji : jribhuz ke kono xur bhuzaon ka gnit
+rediyn : kon mapne ki s.i. ikai
+srwsmika : prjyek man ke lie sjy smikrn
+cjurjhash : sjh ke car brabr bhag
+
+rikj sjhan bhriye (svayja shbq : 1, rediyn, chvh, 180)
+
+1) kon mapne ki s.i. ikai ____ hoji h.
+ans) rediyn
+
+2) pi rediyn brabr ____ digri hoja h.
+ans) 180
+
+3) jrikonmiji me kul ____ mukhy xnupaj hojye h.
+ans) chvh
+
+4) sin^2 theta + cos^2 theta ka man ____ hoja h.
+ans) 1
+
+svi milan kizie
+
+1) 180 digri -> pi rediyn
+2) sin^2 theta + cos^2 theta -> 1
+3) 1 + tan^2 theta -> sec^2 theta
+4) pvhla cjurjhash -> sbhi xnupaj qhnajmk
+
+kuestion xur ans
+
+kuestion 1) digri ko rediyn me bqlne ka sujr kya h? 90 digri ko rediyn me bqlie.
+ans) rediyn map = (pi / 180) x digri map. 90 digri = (pi / 180) x 90 = pi / 2 rediyn hoga.
+
+kuestion 2) jrikonmiji ki jin mukhy srwsmikae likhie.
+ans) 1) sin^2 theta + cos^2 theta = 1, 2) 1 + tan^2 theta = sec^2 theta, 3) 1 + cot^2 theta = cosec^2 theta.
+
+kuestion 3) wibhinn cjurjhasho me kaun se xnupaj qhnajmk hojye h?
+ans) pvhle me sbhi, qusre me sin w cosec, jisre me tan w cot xur cauthe me cos w sec qhnajmk hojye h.
+
+kuestion 4) sin 30 digri xur cos 60 digri ka man kijna hoja h?
+ans) sin 30 digri = 1/2 xur cos 60 digri = 1/2 hoja h.

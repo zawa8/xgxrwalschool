@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi bnd aakriti ke caro kinare ki kul lmbayi ko kya khte h?",
+    "options": [
+      "primap",
+      "kshetrfl",
+      "aaytn",
+      "wiyas"
+    ],
+    "answer": 0,
+    "why": "bahri kinare ki kul lmbayi ko primap kha zata h."
+  },
+  {
+    "q": "kisi bnd aakriti dwara gheri gayi kul zgh ko kya khte h?",
+    "options": [
+      "kshetrfl",
+      "primap",
+      "pridhi",
+      "rekha"
+    ],
+    "answer": 0,
+    "why": "aakriti ke xndr gheri gayi stvh ya zgh ko kshetrfl khte h."
+  },
+  {
+    "q": "aayt ka primap nikalne ka sutr kya h?",
+    "options": [
+      "2 x (lmbayi + caurayi)",
+      "lmbayi x caurayi",
+      "4 x bhuza",
+      "bhuza x bhuza"
+    ],
+    "answer": 0,
+    "why": "aayt ki do lmbayi xur do caurayi ko zorne pr 2 x (lmbayi + caurayi) milta h."
+  },
+  {
+    "q": "wrg ka primap nikalne ka sutr kya h?",
+    "options": [
+      "4 x bhuza",
+      "bhuza x bhuza",
+      "2 x bhuza",
+      "3 x bhuza"
+    ],
+    "answer": 0,
+    "why": "wrg ki caro bhuzaye brabr hoti h, isliye primap 4 x bhuza hota h."
+  },
+  {
+    "q": "aayt ka kshetrfl nikalne ka sutr kya h?",
+    "options": [
+      "lmbayi x caurayi",
+      "2 x (lmbayi + caurayi)",
+      "4 x bhuza",
+      "lmbayi + caurayi"
+    ],
+    "answer": 0,
+    "why": "aayt ke kshetrfl ke liye lmbayi xur caurayi ka guna kiya zata h."
+  },
+  {
+    "q": "wrg ka kshetrfl nikalne ka sutr kya h?",
+    "options": [
+      "bhuza x bhuza",
+      "4 x bhuza",
+      "2 x bhuza",
+      "bhuza + bhuza"
+    ],
+    "answer": 0,
+    "why": "wrg ki do bhuzhao ka guna krne se uska kshetrfl prapt hota h."
+  },
+  {
+    "q": "kshetrfl ko kis ikayi me mapa zata h?",
+    "options": [
+      "wrg ikayi (sq cm ya sq m)",
+      "kewl mitr",
+      "kilogram",
+      "litr"
+    ],
+    "answer": 0,
+    "why": "do mapo ka guna hone ke karn kshetrfl hmesha wrg ikayi me likha zata h."
+  },
+  {
+    "q": "6 mitr bhuza wale ek wrg ka primap kitna hoga?",
+    "options": [
+      "24 mitr",
+      "36 mitr",
+      "12 mitr",
+      "10 mitr"
+    ],
+    "answer": 0,
+    "why": "wrg ka primap = 4 x 6 = 24 mitr."
+  },
+  {
+    "q": "7 mitr lmbayi xur 3 mitr caurayi wale aayt ka kshetrfl kya hoga?",
+    "options": [
+      "21 wrg mitr",
+      "20 wrg mitr",
+      "10 wrg mitr",
+      "42 wrg mitr"
+    ],
+    "answer": 0,
+    "why": "aayt ka kshetrfl = 7 x 3 = 21 wrg mitr."
+  },
+  {
+    "q": "5 sentimitr bhuza wale ek wrg ka kshetrfl kitna hoga?",
+    "options": [
+      "25 wrg sentimitr",
+      "20 wrg sentimitr",
+      "10 wrg sentimitr",
+      "15 wrg sentimitr"
+    ],
+    "answer": 0,
+    "why": "wrg ka kshetrfl = 5 x 5 = 25 wrg sentimitr."
+  }
+]

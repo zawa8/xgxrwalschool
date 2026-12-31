@@ -1,0 +1,112 @@
+[
+  {
+    "q": "do ya do se xdhik pdartho ke smangi mishrn ko kya khte hai?",
+    "options": [
+      "wilyn",
+      "nilmbn",
+      "koloid",
+      "yaugik"
+    ],
+    "answer": 0,
+    "why": "do ya xdhik pdartho ke smangi mishrn ko wilyn khte hai."
+  },
+  {
+    "q": "wilyn me zo ghtk km matra me upsthit hota hai use kya khte hai?",
+    "options": [
+      "wiley",
+      "wilayk",
+      "utpad",
+      "sucak"
+    ],
+    "answer": 0,
+    "why": "wilyn me km matra me ghulne wale ghtk ko wiley khte hai."
+  },
+  {
+    "q": "wilyn me zo ghtk xdhik matra me upsthit hota hai use kya khte hai?",
+    "options": [
+      "wilayk",
+      "wiley",
+      "lwn",
+      "mishrn"
+    ],
+    "answer": 0,
+    "why": "wilyn me xdhik matra me ghulane wale ghtk ko wilayk khte hai."
+  },
+  {
+    "q": "ek litr wilyn me ghule hue wiley ke molo ki snkhya ko kya khte hai?",
+    "options": [
+      "molrta",
+      "molalta",
+      "mol xansh",
+      "normlta"
+    ],
+    "answer": 0,
+    "why": "prti litr wilyn me upsthit wiley ke molo ki snkhya molrta khlati hai."
+  },
+  {
+    "q": "molrta ka matrk kya hota hai?",
+    "options": [
+      "mol prti litr (mol/l)",
+      "mol prti kg",
+      "gram prti litr",
+      "matrk hin"
+    ],
+    "answer": 0,
+    "why": "molrta ko mol prti litr (mol/l) me wykt kiya zata hai."
+  },
+  {
+    "q": "ek kilogram wilayk me ghule hue wiley ke molo ki snkhya ko kya khte hai?",
+    "options": [
+      "molalta",
+      "molrta",
+      "mol xansh",
+      "ghntw"
+    ],
+    "answer": 0,
+    "why": "prti kilogram wilayk me ghule wiley ke molo ki snkhya ko molalta khte hai."
+  },
+  {
+    "q": "inme se kaun si sandrta ikai tapman pr nirbhr nhi krti hai?",
+    "options": [
+      "molalta",
+      "molrta",
+      "normlta",
+      "xaytn prtishat"
+    ],
+    "answer": 0,
+    "why": "molalta wilayk ke drwyman pr xadharit hoti hai zo tapman ke sath nhi bdlta."
+  },
+  {
+    "q": "kisi wilyn ke sbhi ghtko ke mol xansho ka kul yog kitna hota hai?",
+    "options": [
+      "ek (1)",
+      "shuny (0)",
+      "sau (100)",
+      "ds (10)"
+    ],
+    "answer": 0,
+    "why": "wilyn me upsthit sbhi ghtko ke mol xansho ka yog sdaiv 1 hota hai."
+  },
+  {
+    "q": "cini xur pani ke wilyn me cini kya hai?",
+    "options": [
+      "wiley",
+      "wilayk",
+      "gais",
+      "dhaju"
+    ],
+    "answer": 0,
+    "why": "cini km matra me ghulti hai islie cini wiley hai xur pani wilayk hai."
+  },
+  {
+    "q": "mol xansh ki ikai kya hoti hai?",
+    "options": [
+      "yh ek matrk hin rashi hai",
+      "mol/l",
+      "mol/kg",
+      "gram"
+    ],
+    "answer": 0,
+    "why": "mol xansh do molo ki snkhya ka xnupat hai islie iska koi matrk nhi hota."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kompyutr wigyan ki wvh shakha zisme mshinon ko insano ki trvh socne xur sikhne ke yogy bnaya zata h, kya khhlati h?",
+    "options": [
+      "artifishiyxll intelizens (ai)",
+      "hardweyr",
+      "netwrking",
+      "spredshit"
+    ],
+    "answer": 0,
+    "why": "ai (artificial intelligence) mshinon ko data se sikhne xur nirnny lene ki kshmta deta h."
+  },
+  {
+    "q": "aaz duniya me upyog hone wale sbhi ai sistm kis shrenni me aate h?",
+    "options": [
+      "nero ai (narrow ai)",
+      "znrl ai (general ai)",
+      "supr ai (super ai)",
+      "bina data ai"
+    ],
+    "answer": 0,
+    "why": "aaz ke sbhi ai sistm kisi ek khas kam (zise xnuwad ya fesh lok) ke liye bne h, zinhe nero ai khhte h."
+  },
+  {
+    "q": "insano ke sman hr trvh ka buddhimani wala kam kr skne wali kalpnik ai kya khhlati h?",
+    "options": [
+      "znrl ai (general ai)",
+      "nero ai",
+      "kalkuletr",
+      "robtik arm"
+    ],
+    "answer": 0,
+    "why": "znrl ai (agi) wvh kalpnik xwsthha h zhan mshin insano ki trvh hr kam kr skegi."
+  },
+  {
+    "q": "inme se kaun sa hmare rozmrra ke ziwn me ai ka ek udahrn h?",
+    "options": [
+      "mobail ka fesh lok xur wois xsistent",
+      "sadhharn kenci",
+      "lkri ki mez",
+      "kagz ki kitab"
+    ],
+    "answer": 0,
+    "why": "fesh lok, wois xsistent xur bhasha xnuwad ai ke aam udahrn h."
+  },
+  {
+    "q": "kisi ai sistm ko sikhane (train krne) ke liye sbse zruri ciz kya hoti h?",
+    "options": [
+      "bhhut sara data",
+      "kewl rngin skrin",
+      "kewl printr",
+      "bina bizli ke mshin"
+    ],
+    "answer": 0,
+    "why": "ai sistm data (tswwiren, xnk, shbd) se hi petrn sikhkr nirnny leta h."
+  },
+  {
+    "q": "swasthy (healthcare) ke kshetr me ai kis trvh mdd krta h?",
+    "options": [
+      "x-ray xur sken dekhkr bimari ki zldi phhcan krne me",
+      "mriz ka khana khane me",
+      "xspatal ki diwar rngne me",
+      "dwa ki dukan bnd krne me"
+    ],
+    "answer": 0,
+    "why": "ai medikl sken ka wishleshn krke bimariyon ko shuruati crn me pkd skta h."
+  },
+  {
+    "q": "binking ke kshetr me ai ka ek mukhy upyog kya h?",
+    "options": [
+      "saibr dhokhadhri (fraud) ko pkdna xur rokna",
+      "note chapna",
+      "tala todna",
+      "kagz khrab krna"
+    ],
+    "answer": 0,
+    "why": "ai sandigdh len-den ko turnt phhcankr binking dhokhadhri rokta h."
+  },
+  {
+    "q": "kshmta ke adhar pr ai ko mukhy rup se kitne prkaro me banta gya h?",
+    "options": [
+      "tin (nero, znrl, supr)",
+      "ek",
+      "das",
+      "shuny"
+    ],
+    "answer": 0,
+    "why": "nero ai, znrl ai xur supr ai kshmta ke adhar pr ai ke tin prkar h."
+  },
+  {
+    "q": "sadhharn kompyutr program xur ai me kya mukhy xntr h?",
+    "options": [
+      "ai data se khud sikhta h, zbki sadhharn program nishcit niyamo pr clta h",
+      "ai bina bizli ke clta h",
+      "sadhharn program khud soc skta h",
+      "dono me koi xntr nhi h"
+    ],
+    "answer": 0,
+    "why": "ai sistm naye data se apne anubhaw me sudhar krte h."
+  },
+  {
+    "q": "bolne pr hmare aadesh smzhne wale ai sistm ko kya khhte h?",
+    "options": [
+      "wois xsistent",
+      "kibord",
+      "mous",
+      "monitr"
+    ],
+    "answer": 0,
+    "why": "wois xsistent awaz ko smzhkr prshno ke uttr deta h."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "q": "zis priwar me kewl mami-papa xur unke bcche rhte h, use kya khte h?",
+    "options": [
+      "chota priwar",
+      "snyukt priwar",
+      "bra priwar",
+      "prosi priwar"
+    ],
+    "answer": 0,
+    "why": "kewl mata-pita xur bcche wale priwar ko chota ya ekal priwar kha zata h."
+  },
+  {
+    "q": "dada-dadi, caca-caci xur bcche sb ek sath kis priwar me rhte h?",
+    "options": [
+      "snyukt priwar",
+      "chota priwar",
+      "ekal priwar",
+      "skul"
+    ],
+    "answer": 0,
+    "why": "snyukt priwar me priwar ke sbhi sdsy ek hi ghr me mil-zulkr rhte h."
+  },
+  {
+    "q": "ghr me bhozn khan bnaya zata h?",
+    "options": [
+      "rsoighr",
+      "snanghr",
+      "sone ka kmra",
+      "chat pr"
+    ],
+    "answer": 0,
+    "why": "rsoighr me priwar ke liye khana pkaya zata h."
+  },
+  {
+    "q": "hmara ghr hme kisse bcata h?",
+    "options": [
+      "grmi, srdi xur barish se",
+      "kewl dhoop se",
+      "kewl pani se",
+      "kisi se nhi"
+    ],
+    "answer": 0,
+    "why": "ghr hme grmi, srdi, barish, tufan xur zngli zanwro se surksha deta h."
+  },
+  {
+    "q": "hme kcra hmesha khan dalna cahiye?",
+    "options": [
+      "kcredan me",
+      "srk pr",
+      "kmre ke kone me",
+      "khirki ke bahar"
+    ],
+    "answer": 0,
+    "why": "ghr xur aas-pas safai rkhne ke liye kcra hmesha kcredan me dalna cahiye."
+  },
+  {
+    "q": "priwar me hme xcchi-xcchi khaniyan kaun sunate h?",
+    "options": [
+      "dada-dadi",
+      "prosi",
+      "dukandar",
+      "drzi"
+    ],
+    "answer": 0,
+    "why": "dada-dadi bcche ko pyar se xcchi khaniyan xur siksha dete h."
+  },
+  {
+    "q": "hme xpne brro ke sath kaisa wywhar krna cahiye?",
+    "options": [
+      "aadr xur smman ka",
+      "zhgra krna",
+      "bat n manna",
+      "shor mcana"
+    ],
+    "answer": 0,
+    "why": "hme hmesha xpne mata-pita xur brro ka aadr krna cahiye."
+  },
+  {
+    "q": "nhane ke liye ghr ke kis bhag ka upyog hota h?",
+    "options": [
+      "snanghr",
+      "rsoighr",
+      "bthk",
+      "angn"
+    ],
+    "answer": 0,
+    "why": "nhane xur saf-safai ke liye snanghr (bathroom) ka upyog hota h."
+  },
+  {
+    "q": "mehman aane pr unhe ghr ke kis kmre me bithaya zata h?",
+    "options": [
+      "bthk",
+      "rsoighr",
+      "snanghr",
+      "chat"
+    ],
+    "answer": 0,
+    "why": "mehmno ke bthne xur batcit krne ke liye bthk (drawing room) hota h."
+  },
+  {
+    "q": "ghr ko saf-suthra rkhne se kya fayda hota h?",
+    "options": [
+      "hm swsth rhte h",
+      "bimariyan brhti h",
+      "gndgi flti h",
+      "koi fayda nhi"
+    ],
+    "answer": 0,
+    "why": "saf-suthre ghr me rvne se bimariyan nhi hoti xur hm swsth rhte h."
+  }
+]

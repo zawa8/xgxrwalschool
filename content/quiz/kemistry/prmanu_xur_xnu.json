@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi ttw ke sbse chote sukshm kn ko kya khte hai zo rasaynik xbhikriya me bhag leta hai?",
+    "options": [
+      "prmanu",
+      "xnu",
+      "mishrn",
+      "lwn"
+    ],
+    "answer": 0,
+    "why": "prmanu ttw ka wh sukshm kn hai zo rasaynik xbhikriya me bhag leta hai."
+  },
+  {
+    "q": "prmanu ke nabhik me kaun se kn upsthit hote hai?",
+    "options": [
+      "proton xur nyutron",
+      "kevl ilektron",
+      "ilektron xur proton",
+      "kevl nyutron"
+    ],
+    "answer": 0,
+    "why": "prmanu ke kendriy nabhik me dhnaweshit proton xur udasin nyutron hote hai."
+  },
+  {
+    "q": "nabhik ke caaro xor kkshao me kaun sa kn ckkr lgata hai?",
+    "options": [
+      "ilektron",
+      "proton",
+      "nyutron",
+      "xnu"
+    ],
+    "answer": 0,
+    "why": "rinaweshit ilektron nabhik ke caaro xor kkshao me ckkr lgate hai."
+  },
+  {
+    "q": "proton pr kaisa xawesh hota hai?",
+    "options": [
+      "dhnawesh (+)",
+      "rinawesh (-)",
+      "udasin (0)",
+      "koi xawesh nhi"
+    ],
+    "answer": 0,
+    "why": "proton ek dhnaweshit mulbhut kn hai."
+  },
+  {
+    "q": "ilektron pr kaisa xawesh hota hai?",
+    "options": [
+      "rinawesh (-)",
+      "dhnawesh (+)",
+      "udasin (0)",
+      "dugna dhnawesh"
+    ],
+    "answer": 0,
+    "why": "ilektron ek rinaweshit mulbhut kn hai."
+  },
+  {
+    "q": "nyutron pr kaisa xawesh hota hai?",
+    "options": [
+      "udasin (koi xawesh nhi)",
+      "dhnawesh",
+      "rinawesh",
+      "tinguna xawesh"
+    ],
+    "answer": 0,
+    "why": "nyutron widhyut rup se udasin kn hota hai."
+  },
+  {
+    "q": "do ya do se xdhik prmanuo ke rasaynik bndh se zuddne pr kya bnta hai?",
+    "options": [
+      "xnu",
+      "nabhik",
+      "ilektron",
+      "proton"
+    ],
+    "answer": 0,
+    "why": "do ya xdhik prmanuo ke smuh ko xnu khte hai, zaise h2o xur o2."
+  },
+  {
+    "q": "kisi prmanu ke nabhik me mojud protono ki snkhya ko kya khte hai?",
+    "options": [
+      "prmanu snkhya",
+      "drwyman snkhya",
+      "xnu bhar",
+      "snyozkta"
+    ],
+    "answer": 0,
+    "why": "nabhik me upsthit kul protono ki snkhya us ttw ki prmanu snkhya khlati hai."
+  },
+  {
+    "q": "drwyman snkhya kin kno ke yog ke brabr hoti hai?",
+    "options": [
+      "proton xur nyutron ke yog ke",
+      "proton xur ilektron ke yog ke",
+      "kevl ilektron ke",
+      "kevl nyutron ke"
+    ],
+    "answer": 0,
+    "why": "nabhik me mojud protono xur nyutrono ki snkhya ko zod kr drwyman snkhya nikali zati hai."
+  },
+  {
+    "q": "zl ka ek xnu (h2o) kin prmanuo se mil kr bna hota hai?",
+    "options": [
+      "haidrozn ke do xur xoksizn ke ek prmanu se",
+      "kevl xoksizn se",
+      "karbn xur xoksizn se",
+      "naitrozn xur haidrozn se"
+    ],
+    "answer": 0,
+    "why": "zl ke ek xnu (h2o) me haidrozn ke 2 xur xoksizn ka 1 prmanu hota hai."
+  }
+]

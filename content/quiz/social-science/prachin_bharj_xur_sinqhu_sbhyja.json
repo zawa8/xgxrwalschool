@@ -1,0 +1,112 @@
+[
+  {
+    "q": "hrppa sbhyta ki khoz sn 1921 me kis ne ki thi?",
+    "options": [
+      "dyaram sahni",
+      "rakhaldas bnrzi",
+      "cankya",
+      "xshok"
+    ],
+    "answer": 0,
+    "why": "sn 1921 me dyaram sahni ne hrppa namk sthl ki khoz ki thi."
+  },
+  {
+    "q": "sindhu ghati sbhyta ko kis dusre nam se bhi zana zata hai?",
+    "options": [
+      "hrppa sbhyta",
+      "waidik sbhyta",
+      "maury sbhyta",
+      "gupt sbhyta"
+    ],
+    "answer": 0,
+    "why": "sbse phle hrppa ngr ki khoz hone ke karn ise hrppa sbhyta bhi khte hai."
+  },
+  {
+    "q": "sindhu sbhyta ke ghr kis ciz ke bne hue the?",
+    "options": [
+      "pki intto ke",
+      "kanci mitti ke",
+      "plastik ke",
+      "lohe ke"
+    ],
+    "answer": 0,
+    "why": "sindhu sbhyta ke ngro me pki intto ke mzbut ghr bne hue the."
+  },
+  {
+    "q": "sindhu sbhyta ki sddke ek dusre ko kis kon pr kattti thi?",
+    "options": [
+      "smkon (90 digri) pr",
+      "45 digri pr",
+      "30 digri pr",
+      "gol ghumti thi"
+    ],
+    "answer": 0,
+    "why": "suniyozit ngr nirman ke karn sddke ek dusre ko smkon pr kattti thi."
+  },
+  {
+    "q": "wishal snanaghar (nhane ka kund) kis sthl se mila hai?",
+    "options": [
+      "mohenzodddo",
+      "lothl",
+      "kalibnga",
+      "dholawira"
+    ],
+    "answer": 0,
+    "why": "mohenzodddo se ek wishal snanaghar xur wishal xnnaghar mila hai."
+  },
+  {
+    "q": "sindhu sbhyta ke logo ne tanbe xur tin ko milakr kaun si dhatu bnai thi?",
+    "options": [
+      "kansa",
+      "loha",
+      "sona",
+      "candi"
+    ],
+    "answer": 0,
+    "why": "tanba xur tin milakr kansa bnane ke karn ise kansy yugin sbhyta bhi khte hai."
+  },
+  {
+    "q": "sindhu sbhyta kaisi sbhyta thi?",
+    "options": [
+      "ngriy (shhri) sbhyta",
+      "gramin sbhyta",
+      "zngli sbhyta",
+      "pashan sbhyta"
+    ],
+    "answer": 0,
+    "why": "sindhu ghati sbhyta bhrt ki sbse prachin ngriy sbhyta thi."
+  },
+  {
+    "q": "sindhu sbhyta me zl nikasi ki wywstha kaisi thi?",
+    "options": [
+      "bhut uttm xur dhki hui naliya thi",
+      "koi nali nhi thi",
+      "khuli gndi naliya thi",
+      "kevl kuen the"
+    ],
+    "answer": 0,
+    "why": "hr ghr ki nali sddk ki dhki hui mukhy nali se zuddi hoti thi."
+  },
+  {
+    "q": "sindhu sbhyta ke logo ke mukhy wywsay kya the?",
+    "options": [
+      "kheti, pshupaln xur wyapar",
+      "kevl shikar krna",
+      "kevl mchli pkddna",
+      "kevl yuddh krna"
+    ],
+    "answer": 0,
+    "why": "wey gehu, zau, kpas ki kheti, pshupaln xur wyapar krte the."
+  },
+  {
+    "q": "prachin shbd ka kya xrth hai?",
+    "options": [
+      "bhut purana",
+      "bilkul nya",
+      "xadhunik",
+      "bhawishy ka"
+    ],
+    "answer": 0,
+    "why": "prachin ka xrth bhut purana hota hai."
+  }
+]

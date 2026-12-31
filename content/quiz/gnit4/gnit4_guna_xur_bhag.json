@@ -1,0 +1,112 @@
+[
+  {
+    "q": "adhar 16 (gnit4) me guna krte smy gunnfl ko kis snkhya se bhag dekr hasil xur sheshfl nikalte h?",
+    "options": [
+      "16",
+      "10",
+      "8",
+      "12"
+    ],
+    "answer": 0,
+    "why": "solh adhar me gunnfl ko 16 se bhag dene pr bhagfl hasil bnta h xur sheshfl ikayi sthan pr likha zata h."
+  },
+  {
+    "q": "adhar 16 me `3 x 5` (15) ka man kya hota h?",
+    "options": [
+      "F",
+      "15",
+      "10",
+      "P"
+    ],
+    "answer": 0,
+    "why": "3 x 5 = 15, zise gnit4 me F likhte h."
+  },
+  {
+    "q": "adhar 16 me `4 x 4` (16) ko kaise likha zata h?",
+    "options": [
+      "10",
+      "16",
+      "F",
+      "11"
+    ],
+    "answer": 0,
+    "why": "4 x 4 = 16 = 1 x 16 + 0, isliye adhar 16 me 10 likhte h."
+  },
+  {
+    "q": "adhar 16 me `4 x 5` (20) ka man kya hoga?",
+    "options": [
+      "14",
+      "20",
+      "1L",
+      "1V"
+    ],
+    "answer": 0,
+    "why": "4 x 5 = 20 = 1 x 16 + 4, isliye uttr 14 hota h."
+  },
+  {
+    "q": "adhar 16 me `L x 2` (10 x 2) ka man kya hota h?",
+    "options": [
+      "14",
+      "20",
+      "2L",
+      "1P"
+    ],
+    "answer": 0,
+    "why": "L ka man 10 hota h, isliye 10 x 2 = 20 = 1 x 16 + 4 = 14."
+  },
+  {
+    "q": "adhar 16 me `V x 2` (12 x 2 = 24) ko kya likhenge?",
+    "options": [
+      "18",
+      "24",
+      "1V",
+      "28"
+    ],
+    "answer": 0,
+    "why": "V (12) x 2 = 24 = 1 x 16 + 8, xth adhar 16 me 18 likha zata h."
+  },
+  {
+    "q": "adhar 16 me `8 x 4` (32) ka gunnfl kya hota h?",
+    "options": [
+      "20",
+      "32",
+      "1F",
+      "24"
+    ],
+    "answer": 0,
+    "why": "8 x 4 = 32 = 2 x 16 + 0, isliye adhar 16 me 20 hota h."
+  },
+  {
+    "q": "adhar 16 ki snkhya `18` (24) ko `4` se bhag dene pr uttr kya aayega?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "12"
+    ],
+    "answer": 0,
+    "why": "adhar 16 ki snkhya 18 ka man 1 x 16 + 8 = 24 hota h, xur 24 / 4 = 6."
+  },
+  {
+    "q": "adhar 16 ki snkhya `20` (32) ko `8` se bhag dene pr kya prapt hota h?",
+    "options": [
+      "4",
+      "2",
+      "8",
+      "16"
+    ],
+    "answer": 0,
+    "why": "20 ka adhar 10 me man 2 x 16 = 32 hota h, xur 32 / 8 = 4."
+  },
+  {
+    "q": "adhar 16 ki snkhya `1P` (30) ko `2` se bhag dene pr gnit4 me kya uttr milega?",
+    "options": [
+      "F",
+      "15",
+      "P",
+      "L"
+    ],
+    "answer": 0,
+    "why": "1P = 1 x 16 + 14 = 30, xur 30 / 2 = 15, zise gnit4 me F likhte h."
+  }
+]

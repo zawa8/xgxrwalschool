@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi zghh ki hwa, dhhup, barish xur thnd ki rozana ki sthiti ko kya khhte h?",
+    "options": [
+      "mosm",
+      "ritu",
+      "smy",
+      "disha"
+    ],
+    "answer": 0,
+    "why": "rozana bdlne wali hwa, dhhup xur barish ki sthiti ko mosm khhte h."
+  },
+  {
+    "q": "zb ek hi trvh ka mosm kai mhino tk bna rhta h, to use kya khhte h?",
+    "options": [
+      "ritu",
+      "mosm",
+      "tufan",
+      "andhhi"
+    ],
+    "answer": 0,
+    "why": "lmbhe smy tk rhhne wale ek sman mosm ko ritu khhte h."
+  },
+  {
+    "q": "bharxt me mukhy rup se kitni ritue hoti h?",
+    "options": [
+      "tin",
+      "do",
+      "ek",
+      "aath"
+    ],
+    "answer": 0,
+    "why": "grishm ritu, wrsha ritu xur shit ritu bharxt ki tin mukhy ritue h."
+  },
+  {
+    "q": "grmi ke mosm me clne wali tez grm hwa ko kya khhte h?",
+    "options": [
+      "lu",
+      "shitlhr",
+      "os",
+      "kohra"
+    ],
+    "answer": 0,
+    "why": "grishm ritu me clne wali tez grm hwa ko lu khhte h."
+  },
+  {
+    "q": "grmi ke mosm me hm kis trvh ke kpre phnte h?",
+    "options": [
+      "hllke suuti kpre",
+      "mote uni kpre",
+      "renkot",
+      "zket xur sol"
+    ],
+    "answer": 0,
+    "why": "suuti kpre psina sokhte h xur shrir ko thnda rkhte h."
+  },
+  {
+    "q": "kis ritu me kale badl aate h xur zhor-shor se barish hoti h?",
+    "options": [
+      "wrsha ritu",
+      "shit ritu",
+      "grishm ritu",
+      "shishir ritu"
+    ],
+    "answer": 0,
+    "why": "wrsha ritu (brsat) me bhhut barish hoti h xur ndiyo-talabo me pani bhr zata h."
+  },
+  {
+    "q": "srdi se bcne ke liye hm kaise kpre phnte h?",
+    "options": [
+      "uni kpre",
+      "suuti kpre",
+      "reshmi kpre",
+      "kagz ke kpre"
+    ],
+    "answer": 0,
+    "why": "swetr, sol xur zket zise uni kpre shrir ko grm rkhte h."
+  },
+  {
+    "q": "suuti kpre kisse bnte h?",
+    "options": [
+      "kpas se",
+      "bherri ki un se",
+      "plastic se",
+      "lkri se"
+    ],
+    "answer": 0,
+    "why": "kpas ke paudhe se rui milti h, zisse suuti kpre bnte h."
+  },
+  {
+    "q": "barish me ghr se bahar niklte smy hm kiska upyog krte h?",
+    "options": [
+      "chata xur renkot",
+      "swetr xur topi",
+      "sol",
+      "kisi ka nhi"
+    ],
+    "answer": 0,
+    "why": "chata xur renkot hme barish me bhigne se bcate h."
+  },
+  {
+    "q": "kis ritu me pvarro pr brf girti h?",
+    "options": [
+      "shit ritu",
+      "grishm ritu",
+      "wrsha ritu",
+      "bsnt ritu"
+    ],
+    "answer": 0,
+    "why": "shit ritu (srdi) me pvarro pr brf girti h xur mdano me bhhut thnd prti h."
+  }
+]

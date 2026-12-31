@@ -1,0 +1,112 @@
+[
+  {
+    "q": "32-bit single-precision floting point snkhya ko kul kitne `gnit4` xnko me likha zata h?",
+    "options": [
+      "8 gnit4 xnk",
+      "4 gnit4 xnk",
+      "16 gnit4 xnk",
+      "2 gnit4 xnk"
+    ],
+    "answer": 0,
+    "why": "32 bits me aath 4-bit nibble hote h, isliye ise 8 gnit4 xnko me likhte h."
+  },
+  {
+    "q": "32-bit single-precision float ke tin mukhy bhag kaun se hote h?",
+    "options": [
+      "1 sign bit, 8 exponent bits, 23 mantissa bits",
+      "8 sign bits, 8 exponent bits, 16 mantissa bits",
+      "1 sign bit, 16 exponent bits, 15 mantissa bits",
+      "2 sign bits, 10 exponent bits, 20 mantissa bits"
+    ],
+    "answer": 0,
+    "why": "ieee-754 single-precision me 1 + 8 + 23 = 32 bits hote h."
+  },
+  {
+    "q": "32-bit float me exponent ka bias kitna hota h?",
+    "options": [
+      "127 (7F)",
+      "255 (FF)",
+      "64 (40)",
+      "128 (80)"
+    ],
+    "answer": 0,
+    "why": "32-bit float me exponent bias 127 hota h, zise gnit4 me 7F likhte h."
+  },
+  {
+    "q": "32-bit float me `+1.0` ka `gnit4` kod kya hota h?",
+    "options": [
+      "3F800000",
+      "YF800000",
+      "40000000",
+      "3F000000"
+    ],
+    "answer": 0,
+    "why": "sign 0, biased exponent 127 (0111 1111) xur mantissa 0 milakr 3F800000 bnta h."
+  },
+  {
+    "q": "32-bit float me `-1.0` ka `gnit4` kod kya hota h?",
+    "options": [
+      "YF800000",
+      "3F800000",
+      "FF800000",
+      "V0000000"
+    ],
+    "answer": 0,
+    "why": "sign bit 1 hone pr phla nibble 0011 (3) se 1011 (11 = Y) ho zata h, isliye YF800000."
+  },
+  {
+    "q": "32-bit float me `+2.0` (`1.0 x 2^1`) ka `gnit4` kod kya hota h?",
+    "options": [
+      "40000000",
+      "3F800000",
+      "20000000",
+      "V0000000"
+    ],
+    "answer": 0,
+    "why": "biased exponent 1 + 127 = 128 (1000 0000) hone pr phla byte 0100 0000 = 40 bnta h."
+  },
+  {
+    "q": "32-bit float me `-2.0` ka `gnit4` kod kya hoga?",
+    "options": [
+      "V0000000",
+      "40000000",
+      "YF800000",
+      "80000000"
+    ],
+    "answer": 0,
+    "why": "sign bit 1 hone pr phla nibble 0100 (4) se 1100 (12 = V) ho zata h, isliye V0000000."
+  },
+  {
+    "q": "32-bit float me `+0.5` (`1.0 x 2^-1`) ka `gnit4` kod kya hota h?",
+    "options": [
+      "3F000000",
+      "3F800000",
+      "40000000",
+      "00500000"
+    ],
+    "answer": 0,
+    "why": "biased exponent -1 + 127 = 126 (0111 1110) hone pr 3F000000 prapt hota h."
+  },
+  {
+    "q": "32-bit float me `0.0` ka `gnit4` kod kya hota h?",
+    "options": [
+      "00000000",
+      "3F800000",
+      "FFFFFFFF",
+      "80000000"
+    ],
+    "answer": 0,
+    "why": "shuny (0.0) ke liye sbhi 32 bits 0 hote h, isliye 00000000 likhte h."
+  },
+  {
+    "q": "dhhnatmk float kod ko rinnatmk bnane pr phle `gnit4` xnk me kitne ka xntr aata h?",
+    "options": [
+      "8 (sign bit 0 se 1)",
+      "1",
+      "16",
+      "4"
+    ],
+    "answer": 0,
+    "why": "phle nibble ka sbse baya bit (man = 8) 0 se 1 ho zata h, zise 3 + 8 = 11 (Y) xur 4 + 8 = 12 (V)."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "q": "hr wh wstu ziska kuch drwyman hota hai xur zo sthan gherti hai kya khlati hai?",
+    "options": [
+      "pdarth",
+      "urza",
+      "prkash",
+      "dhwni"
+    ],
+    "answer": 0,
+    "why": "drwyman xur xaytn rkhne wali prtyek wstu ko pdarth khte hai."
+  },
+  {
+    "q": "pdarth ki kitni mukhy xwsthae hoti hai?",
+    "options": [
+      "tin",
+      "do",
+      "car",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "pdarth ki tin mukhy xwsthae thos, drw xur gais hoti hai."
+  },
+  {
+    "q": "kis xwstha me pdarth ka xakar xur xaytn dono nishcit hote hai?",
+    "options": [
+      "thos xwstha",
+      "drw xwstha",
+      "gais xwstha",
+      "plazma"
+    ],
+    "answer": 0,
+    "why": "thos ke kno ke bic xakarshn bl sbse xdhik hota hai, islie xakar xur xaytn dono nishcit hote hai."
+  },
+  {
+    "q": "kis xwstha me xaytn nishcit hota hai lekin xakar nishcit nhi hota?",
+    "options": [
+      "drw xwstha",
+      "thos xwstha",
+      "gais xwstha",
+      "lohe ki chdd"
+    ],
+    "answer": 0,
+    "why": "drw ko zis brtn me rkha zata hai wh usi ka xakar le leta hai."
+  },
+  {
+    "q": "kis xwstha me n xakar nishcit hota hai xur n hi xaytn?",
+    "options": [
+      "gais xwstha",
+      "thos xwstha",
+      "drw xwstha",
+      "brf"
+    ],
+    "answer": 0,
+    "why": "gais ke kn puri trh swtntr hote hai xur pura sthan gher lete hai."
+  },
+  {
+    "q": "kno ke bic rikt sthan sbse xdhik kis xwstha me hota hai?",
+    "options": [
+      "gais me",
+      "thos me",
+      "drw me",
+      "ptthr me"
+    ],
+    "answer": 0,
+    "why": "gais ke kno ke bic rikt sthan sbse xdhik xur xakarshn bl sbse km hota hai."
+  },
+  {
+    "q": "kno ke bic xakarshn bl sbse xdhik kis xwstha me hota hai?",
+    "options": [
+      "thos me",
+      "drw me",
+      "gais me",
+      "bhap me"
+    ],
+    "answer": 0,
+    "why": "thos ke kn ek dusre se bhut pas xur mzbuti se bndhe hote hai."
+  },
+  {
+    "q": "brf ko grm krne pr wh kis xwstha me bdlti hai?",
+    "options": [
+      "drw (pani) me",
+      "gais me",
+      "rakh me",
+      "dhaju me"
+    ],
+    "answer": 0,
+    "why": "thos brf grm hokr pighlti hai xur drw pani me bdl zati hai."
+  },
+  {
+    "q": "inme se kaun sa ek drw pdarth ka udahrn hai?",
+    "options": [
+      "dudh xur pani",
+      "lkddi ka tukdda",
+      "xoksizn gais",
+      "lohe ki kil"
+    ],
+    "answer": 0,
+    "why": "dudh xur pani bvhne wale drw pdarth hai."
+  },
+  {
+    "q": "gaiso me wicrn ki dr sbse tez kyo hoti hai?",
+    "options": [
+      "kno ke bic rikt sthan xdhik xur gti tez hone ke karn",
+      "kn bhut bhari hone ke karn",
+      "xakar nishcit hone ke karn",
+      "tapman shuny hone ke karn"
+    ],
+    "answer": 0,
+    "why": "gais ke kn tez gti se caaro xor ghumte hai, islie wicrn sbse tez hota hai."
+  }
+]

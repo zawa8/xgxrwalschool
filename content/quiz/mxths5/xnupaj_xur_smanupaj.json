@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bhag dwara do sman ikayi wali rasiyon ki tulna ko kya khte h?",
+    "options": [
+      "xnupat",
+      "smanupat",
+      "bhinn",
+      "aaytn"
+    ],
+    "answer": 0,
+    "why": "do sman ikayi wali rasiyon ki bhag dwara ki gayi tulna ko xnupat kha zata h."
+  },
+  {
+    "q": "xnupat ko drshane ke liye kis cihn ka upyog kiya zata h?",
+    "options": [
+      ":",
+      "::",
+      "+",
+      "%"
+    ],
+    "answer": 0,
+    "why": "xnupat ko drshane ke liye do bindu (:) cihn ka upyog hota h."
+  },
+  {
+    "q": "zb do xnupat aaps me brabr hote h, to unhe kya khte h?",
+    "options": [
+      "smanupat",
+      "ekik niym",
+      "gunnfl",
+      "xntr"
+    ],
+    "answer": 0,
+    "why": "do brabr xnupato ke smbndh ko smanupat kha zata h."
+  },
+  {
+    "q": "15 : 25 ka srltm xnupat kya hoga?",
+    "options": [
+      "3 : 5",
+      "5 : 3",
+      "15 : 5",
+      "1 : 2"
+    ],
+    "answer": 0,
+    "why": "15 xur 25 dono ko 5 se bhag dene pr 3 : 5 prapt hota h."
+  },
+  {
+    "q": "smanupat me phle xur cauthe pd ko kya khte h?",
+    "options": [
+      "crm pd",
+      "mdhy pd",
+      "ikayi pd",
+      "antim pd"
+    ],
+    "answer": 0,
+    "why": "smanupat ke phle xur cauthe pd ko crm pd kha zata h."
+  },
+  {
+    "q": "kisi bhi smanupat me crm pdo ka gunnfl kiske brabr hota h?",
+    "options": [
+      "mdhy pdo ke gunnfl ke",
+      "shuny ke",
+      "phle pd ke",
+      "unke yog ke"
+    ],
+    "answer": 0,
+    "why": "smanupat me hmesha crm pdo ka gunnfl mdhy pdo ke gunnfl ke brabr hota h."
+  },
+  {
+    "q": "xnupat nikalne ke liye dono rasiyon me kya sman hona cahiye?",
+    "options": [
+      "ikayi",
+      "rang",
+      "aakar",
+      "naam"
+    ],
+    "answer": 0,
+    "why": "xnupat ke liye dono rasiyon ki ikayi sman honi aawshyk h."
+  },
+  {
+    "q": "ek ikayi ka man nikalkr xnek ikayiyon ka man gyat krne ki widhi kya khlati h?",
+    "options": [
+      "ekik niym",
+      "bhag widhi",
+      "wrg widhi",
+      "rkha widhi"
+    ],
+    "answer": 0,
+    "why": "phle ek ikayi ka muliy nikalkr fir zrori snkhya se guna krne ko ekik niym khte h."
+  },
+  {
+    "q": "ydi 3 pen ka muliy 18 rupye h, to 5 pen ka muliy kitna hoga?",
+    "options": [
+      "30 rupye",
+      "15 rupye",
+      "25 rupye",
+      "54 rupye"
+    ],
+    "answer": 0,
+    "why": "1 pen ka muliy = 18 / 3 = 6 rupye, isliye 5 pen ka muliy = 5 x 6 = 30 rupye."
+  },
+  {
+    "q": "inme se kaun sa xnupat 2 : 5 ke smtuly h?",
+    "options": [
+      "6 : 15",
+      "4 : 15",
+      "6 : 10",
+      "5 : 2"
+    ],
+    "answer": 0,
+    "why": "6 : 15 ko 3 se srl krne pr 2 : 5 prapt hota h."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "q": "netwrk kard ka mac xdres kitne bits ka hota h?",
+    "options": [
+      "48 bits",
+      "32 bits",
+      "64 bits",
+      "128 bits"
+    ],
+    "answer": 0,
+    "why": "mac xdres 48 bits (6 bytes) ka sthhayi hardware pta hota h."
+  },
+  {
+    "q": "48-bit mac xdres ko kul kitne `gnit4` xnko me likha zata h?",
+    "options": [
+      "12 gnit4 xnk",
+      "8 gnit4 xnk",
+      "16 gnit4 xnk",
+      "32 gnit4 xnk"
+    ],
+    "answer": 0,
+    "why": "prtyek gnit4 xnk 4 bits drshata h, isliye 48 / 4 = 12 gnit4 xnk hote h."
+  },
+  {
+    "q": "mac xdres ke phle 6 `gnit4` xnk kya drshate h?",
+    "options": [
+      "nirmata kompni (oui)",
+      "desh ka kod",
+      "ipv6 xdres",
+      "paswrd hesh"
+    ],
+    "answer": 0,
+    "why": "mac xdres ke phle 6 xnk kompni (oui) xur aakhri 6 xnk upkrn ka serial nmbr hote h."
+  },
+  {
+    "q": "aadhunik ipv6 xdres kul kitne bits ka hota h?",
+    "options": [
+      "128 bits",
+      "32 bits",
+      "48 bits",
+      "64 bits"
+    ],
+    "answer": 0,
+    "why": "purane 32-bit ipv4 ke bhr zane pr 128-bit ipv6 pddhti bnayi gyi h."
+  },
+  {
+    "q": "128-bit ipv6 xdres me kul kitne `gnit4` xnk hote h?",
+    "options": [
+      "32 gnit4 xnk",
+      "12 gnit4 xnk",
+      "64 gnit4 xnk",
+      "16 gnit4 xnk"
+    ],
+    "answer": 0,
+    "why": "128 / 4 = 32 gnit4 xnk hote h, zinhe car-car xnko ke aath smuho me banta zata h."
+  },
+  {
+    "q": "ipv6 xdres me `:` se bnte hue kul kitne smuh (groups) hote h?",
+    "options": [
+      "aath (8) smuh",
+      "car (4) smuh",
+      "che (6) smuh",
+      "solh (16) smuh"
+    ],
+    "answer": 0,
+    "why": "prtyek smuh 16 bits (4 gnit4 xnk) ka hota h, xur 8 x 16 = 128 bits."
+  },
+  {
+    "q": "ipv6 me lgaatar shuny smuho ko chhota krne ke liye kis cihn ka upyog hota h?",
+    "options": [
+      ":: (dbl koln)",
+      "//",
+      "..",
+      "##"
+    ],
+    "answer": 0,
+    "why": "lgaatar shuny smuho ki zghh ek bar :: (dbl koln) likha za skta h."
+  },
+  {
+    "q": "ipv6 me kompyutr ka lokal loopback (localhost) xdres kya hota h?",
+    "options": [
+      "::1",
+      "127.0.0.1",
+      "FF02::1",
+      "::0"
+    ],
+    "answer": 0,
+    "why": "0000:0000:0000:0000:0000:0000:0000:0001 ko chhota krke ::1 likhte h."
+  },
+  {
+    "q": "`2001:0WY8:0000:0000:0000:0000:0000:0001` ko shhi chhote rup me kaise likhenge?",
+    "options": [
+      "2001:WY8::1",
+      "2001::WY8::1",
+      "2001:0WY8:1",
+      "2001:WY8:0:1"
+    ],
+    "answer": 0,
+    "why": "shuruati shuny htakr 0WY8 -> WY8 xur 0001 -> 1 bnta h, xur lgaatar shuny smuh :: bn zate h."
+  },
+  {
+    "q": "ek ipv6 xdres me `::` (dbl koln) ka upyog kitni bar kiya za skta h?",
+    "options": [
+      "kewl ek bar",
+      "do bar",
+      "tin bar",
+      "kitni bhi bar"
+    ],
+    "answer": 0,
+    "why": "ek se xdhik bar :: lgane pr yhh pta nhi clega ki har zghh kitne shuny smuh chipaye gye h."
+  }
+]

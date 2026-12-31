@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi snkhya ko usi snkhya se guna krne pr prapt gunnfl ko kya khte h?",
+    "options": [
+      "wrg",
+      "wrgmul",
+      "ghn",
+      "gunnkhnd"
+    ],
+    "answer": 0,
+    "why": "kisi snkhya ko khud se guna krne pr uska wrg prapt hota h."
+  },
+  {
+    "q": "inme se kaun sa xnk kisi purn wrg snkhya ke ikayi sthan pr nhi ho skta?",
+    "options": [
+      "7",
+      "4",
+      "9",
+      "6"
+    ],
+    "answer": 0,
+    "why": "kisi bhi purn wrg snkhya ke ikayi sthan pr 2, 3, 7 ya 8 kbhi nhi aata."
+  },
+  {
+    "q": "9 ka wrg kitna hota h?",
+    "options": [
+      "81",
+      "18",
+      "27",
+      "3"
+    ],
+    "answer": 0,
+    "why": "9 x 9 = 81 hota h."
+  },
+  {
+    "q": "121 ka wrgmul kya hoga?",
+    "options": [
+      "11",
+      "12",
+      "21",
+      "13"
+    ],
+    "answer": 0,
+    "why": "11 x 11 = 121 hota h, isliye 121 ka wrgmul 11 h."
+  },
+  {
+    "q": "kisi sm snkhya ka wrg hmesha kaisi snkhya hoti h?",
+    "options": [
+      "sm snkhya",
+      "wishm snkhya",
+      "xbhaziy snkhya",
+      "rinatmk snkhya"
+    ],
+    "answer": 0,
+    "why": "sm snkhya ka wrg hmesha sm hota h, zise 4^2 = 16."
+  },
+  {
+    "q": "kisi wishm snkhya ka wrg hmesha kaisi snkhya hoti h?",
+    "options": [
+      "wishm snkhya",
+      "sm snkhya",
+      "shuny",
+      "dshmlw"
+    ],
+    "answer": 0,
+    "why": "wishm snkhya ka wrg hmesha wishm hota h, zise 5^2 = 25."
+  },
+  {
+    "q": "inme se kaun sa ek paitagors trik h?",
+    "options": [
+      "3, 4, 5",
+      "2, 3, 4",
+      "4, 5, 6",
+      "1, 2, 3"
+    ],
+    "answer": 0,
+    "why": "3^2 + 4^2 = 9 + 16 = 25 = 5^2, isliye 3, 4, 5 paitagors trik h."
+  },
+  {
+    "q": "phli 4 wishm prakrit snkhyaon (1 + 3 + 5 + 7) ka yog kitna hoga?",
+    "options": [
+      "16",
+      "12",
+      "20",
+      "8"
+    ],
+    "answer": 0,
+    "why": "phli n wishm prakrit snkhyaon ka yog n^2 hota h, xth 4^2 = 16."
+  },
+  {
+    "q": "225 ka wrgmul kya hota h?",
+    "options": [
+      "15",
+      "25",
+      "12",
+      "14"
+    ],
+    "answer": 0,
+    "why": "15 x 15 = 225 hota h."
+  },
+  {
+    "q": "inme se kaun si snkhya ek purn wrg nhi h?",
+    "options": [
+      "78",
+      "64",
+      "100",
+      "49"
+    ],
+    "answer": 0,
+    "why": "78 ke ikayi sthan pr 8 h, xur kisi purn wrg ke xnt me 8 nhi hota."
+  }
+]

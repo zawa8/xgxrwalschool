@@ -1,0 +1,41 @@
+ai niyurl netwrk xur nlp
+
+artifishiyxll niyurl netwrk (ann) insan ke dimag ki tantrika koshikaon (neurons) ki nakl pr bna kompyutr sistm h. isme inpt leyr (layer), hidn leyr (hidden layers), xur outpt leyr hoti h. zb kisi niyurl netwrk me bhhut sari hidn leyr hoti h, to use dip lrning (deep learning) khhte h. dip lrning ka upyog cehra phhcanne, bina draiwr ki kar clane xur aawaz smzhne me hota h.
+
+necurxll lengwez prossesing (nlp) ai ki wvh shakha h zo mshinon ko insani bhasha (zise hindi ya xngrezi) prhne, smzhne xur bolne ke yogy bnati h. nlp me phle waky ko chhote shbdo me toda zata h, zise toknizashn (tokenization) khhte h. iske bad shbdo ke mool rup xur unke bhaw (sentiment) ko smzha zata h.
+
+chatbhot, bhasha xnuwad (translation), xur wois xsistent nlp ke sbse prsidh udahrn h. nlp ki mdd se kompyutr hmare prshno ka sidha xur spst uttr de skta h, xur lmbhe lekhon ka chhota saransh (summary) bhi bna skta h.
+
+shbdarth
+niyurl netwrk : insani dimag ke neurons ki trvh kam krne wala ai modl
+dip lrning : bhhut sari hidn leyr wale niyurl netwrk se sikhne ki tkniik
+nlp : necurxll lengwez prossesing, insani bhasha ko smzhne wali ai shakha
+toknizashn : kisi waky ko chhote shbdo ya hisso (tokens) me todna
+chatbhot : insano se bhasha me bat krne wala ai program
+
+rikt sthan bhriye
+1. insani dimag ke neurons ki trvh kam krne wale ai modl ko _______ netwrk khhte h. (niyurl)
+2. bhhut sari hidn leyr wale niyurl netwrk se sikhne ko _______ lrning khhte h. (dip)
+3. mshinon ko insani bhasha smzhne yogy bnane wali ai shakha _______ khhlati h. (nlp)
+4. kisi waky ko chhote shbdo ya hisso me todne ki kriya _______ khhlati h. (toknizashn)
+5. insano se bhasha me bat krne wale ai program ko _______ khhte h. (chatbhot)
+
+shhi milan kizie
+1. inpt leyr -> bahar se data lena
+2. hidn leyr -> data ke petrn smzhna
+3. outpt leyr -> final uttr dena
+4. nlp -> bhasha xnuwad xur chatbhot
+5. dip lrning -> bhhut sari hidn leyr wala netwrk
+
+kuestion xur ans
+prshn 1: artifishiyxll niyurl netwrk (ann) kise khhte h?
+uttr: insani dimag ki tantrika koshikaon (neurons) ki sanracna se prerit ai modl ko niyurl netwrk khhte h, zisme inpt, hidn xur outpt leyr hoti h.
+
+prshn 2: dip lrning (deep learning) kya h xur iska upyog khan hota h?
+uttr: bhhut sari hidn leyr wale ghre niyurl netwrk ko dip lrning khhte h; iska upyog cehra phhcanne, aawaz smzhne xur bina draiwr ki kar me hota h.
+
+prshn 3: nlp (necurxll lengwez prossesing) kya kam krta h?
+uttr: nlp kompyutr ko insani bhasha prhne, smzhne, xnuwad krne xur uttr likhne ke yogy bnata h.
+
+prshn 4: toknizashn kise khhte h?
+uttr: nlp me kisi waky ya anucched ko chhote shbdo ya tukrro (tokens) me todne ki kriya ko toknizashn khhte h.

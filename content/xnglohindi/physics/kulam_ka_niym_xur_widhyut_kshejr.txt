@@ -1,0 +1,51 @@
+kulam ka niym xur widhyut kshejr
+
+widhyut xawesh pqarjh ka wh mulbhuj gun h ziske karn wh widhyut xur cumbkiy prbhaw ujpnn krja h. xawesh qo prkar ke hojye h : qhnawesh xur rinawesh. sman xawesh ek qusre ko prjikrsit krje h, zbki wiprij xawesh ek qusre ko xakrsit krje h.
+
+kulam ka niym : qo sjhir binqu xawesho (q1 xur q2) ke bic lgne wala xakarshn ya prjikrshn bl un qono xawesho ke primano ke gunnfl ke smanupaji xur unke bic ki quri (r) ke wrg ke wyujkrmanupaji hoja h (f = k x q1 x q2 / r^2). xawesh ka s.i. majrk kulam (c) hoja h.
+
+kisi xawesh ke caaro xor ka wh kshejr zha koi qusra xawesh widhyut bl ka xnubhw krja h, widhyut kshejr kvhlaaja h.
+
+ekank qhnawesh pr lgne wale widhyut bl ko widhyut kshejr ki jiwrja kvhje h (e = f / q). iska s.i. majrk nyutn prji kulam (n/c) hoja h.
+
+shbqarjh
+
+kulam : widhyut xawesh ka s.i. majrk
+prjikrshn : ek qusre ko qur qhkelna
+widhyut kshejr : xawesh ke caaro xor prbhaw ka kshejr
+jiwrja : ekank xawesh pr lgne wala bl
+
+rikj sjhan bhriye (svayja shbq : xakrsit, kulam, prjikrsit, n/c)
+
+1) widhyut xawesh ka s.i. majrk ____ hoja h.
+ans) kulam
+
+2) sman xawesh ek qusre ko ____ krje h.
+ans) prjikrsit
+
+3) wiprij xawesh ek qusre ko ____ krje h.
+ans) xakrsit
+
+4) widhyut kshejr ki jiwrja ka s.i. majrk ____ hoja h.
+ans) n/c
+
+svi milan kizie
+
+1) qhnawesh + qhnawesh -> prjikrshn
+2) qhnawesh + rinawesh -> xakarshn
+3) xawesh ka majrk -> kulam (c)
+4) widhyut kshejr ki jiwrja -> e = f / q
+
+kuestion xur ans
+
+kuestion 1) kulam ka niym likhie xur iska gnitiya sujr bjaie.
+ans) qo sjhir binqu xawesho ke bic lgne wala widhyut bl xawesho ke gunnfl ke smanupaji xur bic ki quri ke wrg ke wyujkrmanupaji hoja h. iska sujr f = k x q1 x q2 / r^2 h.
+
+kuestion 2) widhyut kshejr ki jiwrja kise kvhje h? iska s.i. majrk likhie.
+ans) widhyut kshejr me kisi binqu pr rkhe ekank qhnawesh pr lgne wale bl ko widhyut kshejr ki jiwrja kvhje h (e = f / q). iska majrk nyutn prji kulam (n/c) hoja h.
+
+kuestion 3) widhyut xawesh ke qo mukhy gun likhie.
+ans) 1) xawesh snrkshit rvhta h xur 2) xawesh kwantikrt hoja h (q = n x e).
+
+kuestion 4) qo xawesho ke bic ki quri xadhi kr qene pr unke bic lgne wala bl kijna ho zaega?
+ans) kulam ke niym ke xnusar bl quri ke wrg ke wyujkrmanupaji hoja h, islie quri xadhi krne pr bl car guna (4x) bddh zaega.

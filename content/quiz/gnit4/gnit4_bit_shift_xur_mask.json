@@ -1,0 +1,112 @@
+[
+  {
+    "q": "1 bit baye shift (`<< 1`) krne pr kisi snkhya ka man kitna guna ho zata h?",
+    "options": [
+      "2 guna",
+      "4 guna",
+      "16 guna",
+      "adha"
+    ],
+    "answer": 0,
+    "why": "baye shift (`<< 1`) krne pr prtyek bit ek sthan baye khiskta h xur snkhya 2 guna ho zati h."
+  },
+  {
+    "q": "`gnit4` me `3 << 2` (`0011 << 2`) ka man kya hota h?",
+    "options": [
+      "V (12)",
+      "6",
+      "9",
+      "F (15)"
+    ],
+    "answer": 0,
+    "why": "3 ko 2 bit baye shift krne pr `1100` = 12 bnta h, ziska `gnit4` prtik V hota h."
+  },
+  {
+    "q": "1 bit daye shift (`>> 1`) krne pr snkhya ke man me kya bdlaw hota h?",
+    "options": [
+      "man adha (2 se bhag) ho zata h",
+      "man 2 guna ho zata h",
+      "man 16 guna ho zata h",
+      "koi bdlaw nhi hota"
+    ],
+    "answer": 0,
+    "why": "daye shift (`>> 1`) krne pr snkhya 2 se bhag ho kr adhi ho zati h."
+  },
+  {
+    "q": "`gnit4` me `V >> 1` (`1100 >> 1`) ka man kitna hoga?",
+    "options": [
+      "6",
+      "3",
+      "V",
+      "8"
+    ],
+    "answer": 0,
+    "why": "V = 12 (`1100`) ko 1 bit daye shift krne pr `0110` = 6 (12 / 2) prapt hota h."
+  },
+  {
+    "q": "`gnit4` me `L >> 1` (`1010 >> 1`) ka man kya hota h?",
+    "options": [
+      "5",
+      "L",
+      "2",
+      "8"
+    ],
+    "answer": 0,
+    "why": "L = 10 (`1010`) ko 1 bit daye shift krne pr `0101` = 5 (10 / 2) bnta h."
+  },
+  {
+    "q": "kisi snkhya ko 4 bit baye shift (`<< 4`) krne pr wvh kis snkhya se guna hoti h?",
+    "options": [
+      "16 se",
+      "4 se",
+      "8 se",
+      "2 se"
+    ],
+    "answer": 0,
+    "why": "4 bit baye shift krne pr pura ek `gnit4` xnk khiskta h, xrtat 2^4 = 16 se guna hota h."
+  },
+  {
+    "q": "`gnit4` xnk `5` ko 4 bit baye shift (`5 << 4`) krne pr kya likhenge?",
+    "options": [
+      "50",
+      "05",
+      "20",
+      "5F"
+    ],
+    "answer": 0,
+    "why": "5 ko 4 bit baye shift krne pr 5 solh-sthan pr chla zata h, isliye `50` (5 x 16 = 80) likhte h."
+  },
+  {
+    "q": "8-bit byte `Y9` me se daya nibble (`9`) bahar nikalne ke liye kis mask ke sath `and (&)` krte h?",
+    "options": [
+      "0F",
+      "F0",
+      "FF",
+      "00"
+    ],
+    "answer": 0,
+    "why": "`0F` (`0000 1111`) mask baye nibble ko 0 kr deta h xur daye nibble (`9`) ko bca rkhta h."
+  },
+  {
+    "q": "`Y9 & 0F` ka uttr kya prapt hota h?",
+    "options": [
+      "09",
+      "Y0",
+      "YF",
+      "0Y"
+    ],
+    "answer": 0,
+    "why": "`1011 1001 & 0000 1111 = 0000 1001`, xrtat `09` prapt hota h."
+  },
+  {
+    "q": "8-bit byte `VW` se baye nibble `V` ko bahar nikalne ka shhi trika kya h?",
+    "options": [
+      "(VW >> 4) & 0F",
+      "VW & 0F",
+      "VW << 4",
+      "VW | 0F"
+    ],
+    "answer": 0,
+    "why": "`VW >> 4` krne pr `0V` bnta h, xur fir `& 0F` lgane pr `V` alag ho zata h."
+  }
+]

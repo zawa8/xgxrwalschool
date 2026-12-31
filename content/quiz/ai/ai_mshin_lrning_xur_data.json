@@ -1,0 +1,112 @@
+[
+  {
+    "q": "ai ki wvh tkniik zisme mshin data ke udahrno se khud petrn sikhti h, kya khhlati h?",
+    "options": [
+      "mshin lrning (ml)",
+      "netwrking",
+      "web dizain",
+      "data entri"
+    ],
+    "answer": 0,
+    "why": "mshin lrning me kompyutr ko bina har niyam likhe data se khud sikhaya zata h."
+  },
+  {
+    "q": "mshin lrning ke mukhy rup se kitne prkar hote h?",
+    "options": [
+      "tin (suprwaizd, xnsuprwaizd, reinforsment)",
+      "ek",
+      "sat",
+      "das"
+    ],
+    "answer": 0,
+    "why": "suprwaizd, xnsuprwaizd xur reinforsment lrning mshin lrning ke tin mukhy prkar h."
+  },
+  {
+    "q": "lebl (uttr) wale udahrno se mshin ko sikhane ki pddhti kya khhlati h?",
+    "options": [
+      "suprwaizd lrning",
+      "xnsuprwaizd lrning",
+      "reinforsment lrning",
+      "rendm lrning"
+    ],
+    "answer": 0,
+    "why": "suprwaizd lrning me mshin ko phle se lebl kiye gye data se sikhaya zata h."
+  },
+  {
+    "q": "bina lebl wale data me mshin dwara khud sman smuh (klstr) bnane ki pddhti kaun si h?",
+    "options": [
+      "xnsuprwaizd lrning",
+      "suprwaizd lrning",
+      "reinforsment lrning",
+      "meniyul lrning"
+    ],
+    "answer": 0,
+    "why": "xnsuprwaizd lrning me data pr lebl nhi hota; modl khud petrn khozkr smuh bnata h."
+  },
+  {
+    "q": "inam (reward) xur dnd ke adhar pr koshish xur galti se sikhne wali pddhti kaun si h?",
+    "options": [
+      "reinforsment lrning",
+      "suprwaizd lrning",
+      "xnsuprwaizd lrning",
+      "stetik lrning"
+    ],
+    "answer": 0,
+    "why": "reinforsment lrning me shhi kam pr inam xur glt kam pr dnd dekr modl ko sikhaya zata h."
+  },
+  {
+    "q": "ai modl ko sikhane ke liye upyog kiye zane wale shuruati data ko kya khhte h?",
+    "options": [
+      "trening data",
+      "testing data",
+      "dilit data",
+      "kucra data"
+    ],
+    "answer": 0,
+    "why": "trening data se modl petrn sikhta h, xur testing data se uski zanc hoti h."
+  },
+  {
+    "q": "ai modl kitna shhi sikh paya h, iski zanc kis data pr ki zati h?",
+    "options": [
+      "testing data",
+      "trening data",
+      "purana program",
+      "kewl ek xnk"
+    ],
+    "answer": 0,
+    "why": "testing data wvh naya data hota h zis pr modl ki skshmta prkhi zati h."
+  },
+  {
+    "q": "robt ko clna sikhana ya shtrnz khelna sikhana kis lrning ka udahrn h?",
+    "options": [
+      "reinforsment lrning",
+      "xnsuprwaizd lrning",
+      "suprwaizd lrning",
+      "data klining"
+    ],
+    "answer": 0,
+    "why": "robt har kdm pr inam ya girne pr dnd se sikhta h, zo reinforsment lrning h."
+  },
+  {
+    "q": "grahko ki khridari ki aadto ke xnusar bina lebl ke unke smuh (klstr) bnana kya h?",
+    "options": [
+      "xnsuprwaizd lrning",
+      "suprwaizd lrning",
+      "reinforsment lrning",
+      "print fnkshn"
+    ],
+    "answer": 0,
+    "why": "bina lebl ke sman guno wale smuh bnana xnsuprwaizd lrning (clustering) h."
+  },
+  {
+    "q": "ydi trening data glt ya gnda ho, to ai modl ke nirnny pr kya xsr prega?",
+    "options": [
+      "modl glt nirnny lega",
+      "modl xur tez clega",
+      "koi xsr nhi prega",
+      "modl khud data thik kr lega"
+    ],
+    "answer": 0,
+    "why": "shhi xur saf data se hi ai modl shhi nirnny lena sikhta h."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "q": "budhe kisan ke kitne bete the?",
+    "options": [
+      "caar_4",
+      "do_2",
+      "tin_3",
+      "pac_5"
+    ],
+    "answer": 0,
+    "why": "khani me btaya gya hai ki budhe kisan ke car bete the."
+  },
+  {
+    "q": "kisan ke caro_4 bete kyese the?",
+    "options": [
+      "bhut alsi xur koi kam nhi krte the",
+      "bhut mehnti",
+      "hoshiyar wyapari",
+      "bhadur sipahi"
+    ],
+    "answer": 0,
+    "why": "kisan ke caron bete bhut alsi the zisse kisan cintit rvhta tha."
+  },
+  {
+    "q": "bimar pddne pr kisan ne beto se kya kha?",
+    "options": [
+      "mere kheto me bhot sara khzana gdda hua hai",
+      "shhr zaa kr naukri kr lo",
+      "khet bec do",
+      "ghr chodd do"
+    ],
+    "answer": 0,
+    "why": "kisan ne kha ki mere zane ke bad khet khod kr wh khzana nikal lena."
+  },
+  {
+    "q": "kisan ki mrtyu ke bad caron beto ne kya kiya?",
+    "options": [
+      "milkr pura khet xcchi trvh khod dala",
+      "khet bec diya",
+      "gaw chodd diya",
+      "so gye"
+    ],
+    "answer": 0,
+    "why": "khzane ke lalch me caron beto ne pura khet khod dala."
+  },
+  {
+    "q": "khet khodne pr beto ko zmin me kya mila?",
+    "options": [
+      "koi khzana nhi mila",
+      "sone ke sikke",
+      "candi ka bksa",
+      "purane brtn"
+    ],
+    "answer": 0,
+    "why": "pura khet khodne pr bhi unhe zmin me koi khzana nhi mila."
+  },
+  {
+    "q": "nirash beto ko gaw ke buzurg ne kya slah di?",
+    "options": [
+      "zb khet khod hi liya hai to isme biz bo do",
+      "dubara khet khodo",
+      "khet khali chodd do",
+      "shhr cle zao"
+    ],
+    "answer": 0,
+    "why": "buzurg ne unhe khode hue khet me biz bone ki slah di."
+  },
+  {
+    "q": "beto ne khet me kis ciz ke biz boe?",
+    "options": [
+      "gehu ke",
+      "am ke",
+      "gulaab ke",
+      "kpas ke"
+    ],
+    "answer": 0,
+    "why": "beto ne khet me gehu ke biz boe xur smy pr sincai ki."
+  },
+  {
+    "q": "xcchi fsl hone pr beto ko kya labh hua?",
+    "options": [
+      "fsl bec kr unhe bhot sara dhn mila",
+      "fsl khrab ho gi",
+      "unhe nuksan hua",
+      "khet banjr ho gya"
+    ],
+    "answer": 0,
+    "why": "kadi mehnt se hui fsl bec kr beto ko bhot sara dhn mila."
+  },
+  {
+    "q": "sincai shbd ka kya xrth hai?",
+    "options": [
+      "kheto me pani dena",
+      "fsl katna",
+      "biz khridna",
+      "khet becna"
+    ],
+    "answer": 0,
+    "why": "fslo ko ugane ke lie kheto me pani dene ko sincai khte hai."
+  },
+  {
+    "q": "is khani se hme kya shiksha milti hai?",
+    "options": [
+      "kadi mehnt hi xsli khzana hai",
+      "als krna xccha hota hai",
+      "bina mehnt ke khzana mil zata hai",
+      "kheti nhi krni cahie"
+    ],
+    "answer": 0,
+    "why": "beto ko smzh xaya ki kadi mehnt hi ziwon ka xsli khzana hai."
+  }
+]

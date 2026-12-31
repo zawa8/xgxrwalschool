@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi wstu pr lgne wale dhkke ya khicaw ko kya khte hai?",
+    "options": [
+      "bl",
+      "dab",
+      "urza",
+      "cal"
+    ],
+    "answer": 0,
+    "why": "kisi wstu pr lgne wale dhkke ya khicaw ko bl khte hai."
+  },
+  {
+    "q": "bl ka S.I. matrk kya hota hai?",
+    "options": [
+      "nyutn",
+      "paskl",
+      "mitr",
+      "kilogram"
+    ],
+    "answer": 0,
+    "why": "bl ka S.I. matrk nyutn (N) hota hai."
+  },
+  {
+    "q": "prti ekank kshetrfl pr lgne wale bl ko kya khte hai?",
+    "options": [
+      "dab",
+      "bl",
+      "ghrshn",
+      "bhar"
+    ],
+    "answer": 0,
+    "why": "dab = bl / kshetrfl hota hai."
+  },
+  {
+    "q": "dab ka S.I. matrk kya hota hai?",
+    "options": [
+      "paskl",
+      "nyutn",
+      "zul",
+      "wat"
+    ],
+    "answer": 0,
+    "why": "dab ka S.I. matrk paskl (Pa) ya nyutn prti wrg mitr hota hai."
+  },
+  {
+    "q": "prthwi hr wstu ko xpni xor kis bl se khicti hai?",
+    "options": [
+      "gurutwakarshn bl se",
+      "cumbkiy bl se",
+      "peshiy bl se",
+      "ghrshn bl se"
+    ],
+    "answer": 0,
+    "why": "prthwi ke xakarshn bl ko gurutwakarshn bl khte hai."
+  },
+  {
+    "q": "nukili kil ya tez caku se cize xasani se kyo kat zati hai?",
+    "options": [
+      "kshetrfl km hone ke karn dab xdhik pddta hai",
+      "kshetrfl xdhik hone ke karn",
+      "wzn km hone ke karn",
+      "lmbai zyada hone ke karn"
+    ],
+    "answer": 0,
+    "why": "kshetrfl km hone pr km bl lgane pr bhi dab bhut xdhik lgta hai."
+  },
+  {
+    "q": "kuli sir pr bhari bozh rkhne se phle kpde ko gol lpet kr kyo rkhte hai?",
+    "options": [
+      "snprk ka kshetrfl bddhane xur dab km krne ke lie",
+      "bozh bddhane ke lie",
+      "sundr dikhne ke lie",
+      "thnd se bcne ke lie"
+    ],
+    "answer": 0,
+    "why": "gol kpda rkhne se kshetrfl bddh zata hai xur sir pr lgne wala dab km ho zata hai."
+  },
+  {
+    "q": "cumbk dwara lohe ke tukdo ko khicna kaun sa bl hai?",
+    "options": [
+      "cumbkiy bl",
+      "gurutwakarshn bl",
+      "peshiy bl",
+      "ghrshn bl"
+    ],
+    "answer": 0,
+    "why": "cumbk dwara lgaye zane wale bl ko cumbkiy bl khte hai."
+  },
+  {
+    "q": "bl lgane se wstu me kya priwrtn ho skta hai?",
+    "options": [
+      "gti, disha xur xakar sbhi bdl skte hai",
+      "kevl rng bdlta hai",
+      "kevl tapman bdlta hai",
+      "koi bdlaw nhi hota"
+    ],
+    "answer": 0,
+    "why": "bl wstu ki gti, disha xur xakar me priwrtn kr skta hai."
+  },
+  {
+    "q": "dab ka sutr kya hai?",
+    "options": [
+      "dab = bl / kshetrfl",
+      "dab = bl x kshetrfl",
+      "dab = kshetrfl / bl",
+      "dab = bl + kshetrfl"
+    ],
+    "answer": 0,
+    "why": "prti ekank kshetrfl pr lgne wale bl ko dab khte hai (dab = bl / kshetrfl)."
+  }
+]

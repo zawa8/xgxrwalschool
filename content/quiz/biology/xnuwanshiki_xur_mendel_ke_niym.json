@@ -1,0 +1,112 @@
+[
+  {
+    "q": "xnuwanshiki (zenetiks) ka znk kis waigyanik ko kha zata hai?",
+    "options": [
+      "gregar zohn mendel ko",
+      "carls darwin ko",
+      "robart huk ko",
+      "lui pashcr ko"
+    ],
+    "answer": 0,
+    "why": "gregar zohn mendel ne wanshagti ke niymo ki khoz ki, islie unhe xnuwanshiki ka znk khte hai."
+  },
+  {
+    "q": "mendel ne xapne wanshagti ke priyog kis paudhe pr kiye the?",
+    "options": [
+      "udhyan mtr (paisam saitiwm)",
+      "gehu",
+      "cawl",
+      "gulab"
+    ],
+    "answer": 0,
+    "why": "mendel ne udyan mtr ke sat wiprit lkshno pr snkrn priyog kiye the."
+  },
+  {
+    "q": "mendel ne wanshagti ke kitne mukhy niym die the?",
+    "options": [
+      "tin",
+      "do",
+      "car",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "prbhawita ka niym, prthkkrn ka niym xur swtntr xpwiyuhn ka niym tin mukhy niym hai."
+  },
+  {
+    "q": "ziwon ka mukhy xnuwanshik pdarth kya hota hai?",
+    "options": [
+      "dna",
+      "protin",
+      "wsa",
+      "starch"
+    ],
+    "answer": 0,
+    "why": "dna (di-xoksiraibonyuklik xmxl) ek pidhi se dusri pidhi me xnuwanshik sucna le zata hai."
+  },
+  {
+    "q": "dna ki dwikundlit snrcna (dabl heliks modl) kis ne prstut ki thi?",
+    "options": [
+      "wotsn xur krik ne",
+      "mendel ne",
+      "robart huk ne",
+      "nyutn ne"
+    ],
+    "answer": 0,
+    "why": "1953 me zems wotsn xur fransis krik ne dna ka dwikundlit modl prstut kiya."
+  },
+  {
+    "q": "f1 pidhi me dikhai dene wale lkshn ko kya khte hai?",
+    "options": [
+      "prbhawi lkshn",
+      "xprbhawi lkshn",
+      "xrzit lkshn",
+      "shuny lkshn"
+    ],
+    "answer": 0,
+    "why": "prbhawita ke niym ke xnusar f1 pidhi me prkt hone wala lkshn prbhawi khlata hai."
+  },
+  {
+    "q": "gunshutro pr sthit dna ke kriyatmk khnq zo lkshno ko niyntrit krte hai kya khlate hai?",
+    "options": [
+      "zin",
+      "raibosom",
+      "klorofil",
+      "atp"
+    ],
+    "answer": 0,
+    "why": "zin xnuwanshikta ki kriyatmk ikai hote hai."
+  },
+  {
+    "q": "yugmk bnte smy dono elil ka ek dusre se xlg-xlg ho zana mendel ka kaun sa niym hai?",
+    "options": [
+      "prthkkrn ka niym",
+      "prbhawita ka niym",
+      "swtntr xpwiyuhn ka niym",
+      "urza snrkshn ka niym"
+    ],
+    "answer": 0,
+    "why": "prthkkrn ke niym ko yugmko ki shuddhata ka niym bhi khte hai."
+  },
+  {
+    "q": "znko se sntano me lkshno ke sthanantrn ko kya khte hai?",
+    "options": [
+      "xnuwanshikta",
+      "prkash snshleshn",
+      "pacn",
+      "utsrzn"
+    ],
+    "answer": 0,
+    "why": "mata-pita ke lkshno ka bccon me phucna xnuwanshikta (herediti) khlata hai."
+  },
+  {
+    "q": "ek hi zin ke do wiprit rupo ko kya khte hai?",
+    "options": [
+      "elil",
+      "kendrk",
+      "utk",
+      "enzaim"
+    ],
+    "answer": 0,
+    "why": "kisi zin ke wikalpi rupo ko elil (yuqmwikalpi) khte hai, zaise lmba (t) xur bauna (t)."
+  }
+]

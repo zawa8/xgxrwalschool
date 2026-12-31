@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi wstu ki grm ya thnda hone ki xwstha ke map ko kya khte hai?",
+    "options": [
+      "tapman",
+      "wzn",
+      "lmbai",
+      "cal"
+    ],
+    "answer": 0,
+    "why": "kisi wstu ki ushnja ki kotii ka map uska tapman khlata hai."
+  },
+  {
+    "q": "tapman mapne ke lie kis yntr ka upyog kiya zata hai?",
+    "options": [
+      "thrmamitr",
+      "trazu",
+      "bairamitr",
+      "spidomitr"
+    ],
+    "answer": 0,
+    "why": "tapman mapne wale yntr ko tapmapi ya thrmamitr khte hai."
+  },
+  {
+    "q": "swsth mnushy ke shrir ka samany tapman kitna hota hai?",
+    "options": [
+      "37 digri selsiys",
+      "98 digri selsiys",
+      "100 digri selsiys",
+      "25 digri selsiys"
+    ],
+    "answer": 0,
+    "why": "manw shrir ka samany tapman 37 digri selsiys hota hai."
+  },
+  {
+    "q": "ushma hmesha kis disha me bwhti hai?",
+    "options": [
+      "grm wstu se thndi wstu ki xor",
+      "thndi wstu se grm wstu ki xor",
+      "kevl upar ki xor",
+      "kevl nice ki xor"
+    ],
+    "answer": 0,
+    "why": "ushma hmesha xdhik tap wali grm wstu se km tap wali thndi wstu ki xor bwhti hai."
+  },
+  {
+    "q": "thos pdartho me ushma kis widhi se phucti hai?",
+    "options": [
+      "caln widhi se",
+      "swwhn widhi se",
+      "wikirn widhi se",
+      "washpn widhi se"
+    ],
+    "answer": 0,
+    "why": "thos pdartho me ushma ek sire se dusre sire tk caln widhi dwara zati hai."
+  },
+  {
+    "q": "sury se prthwi tk ushma kis widhi se phucti hai?",
+    "options": [
+      "wikirn widhi se",
+      "caln widhi se",
+      "swwhn widhi se",
+      "calan widhi se"
+    ],
+    "answer": 0,
+    "why": "wikirn widhi ko kisi madhym ki xawshykta nhi hoti, sury ki ushma isi widhi se aati hai."
+  },
+  {
+    "q": "zo pdarth xapne me se ushma ko xasani se zane dete hai unhe kya khte hai?",
+    "options": [
+      "ushma ka calk",
+      "ushma ka kucalk",
+      "prziwi",
+      "sucak"
+    ],
+    "answer": 0,
+    "why": "loha, tanba xur xelyuminiym ushma ke xcchhe calk hai."
+  },
+  {
+    "q": "inme se kaun sa pdarth ushma ka kucalk hai?",
+    "options": [
+      "lkddi xur plastik",
+      "loha",
+      "tanba",
+      "candi"
+    ],
+    "answer": 0,
+    "why": "lkddi xur plastik ushma ko xapne me se nhi guzrne dete, islie kucalk hai."
+  },
+  {
+    "q": "khana pkane ke brtno ke hyndl plastik ya lkddi ke kyo bnaye zate hai?",
+    "options": [
+      "kyoki ye ushma ke kucalk hote hai xur hath nhi zlta",
+      "kyoki ye bhut bhari hote hai",
+      "kyoki ye grm ho zate hai",
+      "kyoki ye sundr lgte hai"
+    ],
+    "answer": 0,
+    "why": "kucalk hone ke karn hyndl grm nhi hota xur brtn pkddna xasan rvhta hai."
+  },
+  {
+    "q": "drw xur gaiso me ushma ka sncrn kis widhi se hota hai?",
+    "options": [
+      "swwhn widhi se",
+      "caln widhi se",
+      "wikirn widhi se",
+      "hst cyn widhi se"
+    ],
+    "answer": 0,
+    "why": "pani xur hwa me ushma ka sncrn swwhn widhi dwara hota hai."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "q": "baynri snkhya pddhti ka adhar kitna hota h?",
+    "options": [
+      "2",
+      "10",
+      "16",
+      "8"
+    ],
+    "answer": 0,
+    "why": "baynri me kewl do xnk (`0` xur `1`) hote h, isliye iska adhar 2 hota h."
+  },
+  {
+    "q": "baynri ke sbse chhote xnk (`0` ya `1`) ko kya khhte h?",
+    "options": [
+      "bit",
+      "byte",
+      "nibble",
+      "word"
+    ],
+    "answer": 0,
+    "why": "baynri digit ko snkshep me bit khhte h."
+  },
+  {
+    "q": "kitne baynri bits ka smuh ek `gnit4` xnk (`0` se `F`) ke brabr hota h?",
+    "options": [
+      "4 bits",
+      "2 bits",
+      "8 bits",
+      "16 bits"
+    ],
+    "answer": 0,
+    "why": "16 = 2^4 hota h, isliye car baynri bits (ek nibble) ek gnit4 xnk bnate h."
+  },
+  {
+    "q": "baynri `1010 1100` ko `gnit4` me kya likhte h?",
+    "options": [
+      "LV",
+      "YF",
+      "VW",
+      "PL"
+    ],
+    "answer": 0,
+    "why": "`1010` = 10 (L) xur `1100` = 12 (V), isliye uttr LV hota h."
+  },
+  {
+    "q": "`gnit4` xnk `F` ka 4-bit baynri rup kya hota h?",
+    "options": [
+      "1111",
+      "1010",
+      "1100",
+      "0111"
+    ],
+    "answer": 0,
+    "why": "F ka man 15 hota h, zo 8 + 4 + 2 + 1 = `1111` ke brabr h."
+  },
+  {
+    "q": "`gnit4` snkhya `Y9` ka 8-bit baynri rup kya hoga?",
+    "options": [
+      "10111001",
+      "10101001",
+      "11001001",
+      "10110101"
+    ],
+    "answer": 0,
+    "why": "Y (11) = `1011` xur 9 = `1001`, milakr `10111001` bnta h."
+  },
+  {
+    "q": "12-bit baynri `1110 1100 0011` ko `gnit4` me kya likhenge?",
+    "options": [
+      "PV3",
+      "FV3",
+      "PW3",
+      "LV3"
+    ],
+    "answer": 0,
+    "why": "`1110` = P (14), `1100` = V (12), xur `0011` = 3, isliye PV3 bnta h."
+  },
+  {
+    "q": "ek 16-bit word ko likhne ke liye kitne `gnit4` xnko ki zrrurt hoti h?",
+    "options": [
+      "4 gnit4 xnk",
+      "2 gnit4 xnk",
+      "8 gnit4 xnk",
+      "16 gnit4 xnk"
+    ],
+    "answer": 0,
+    "why": "16 bits me car 4-bit nibble hote h, isliye car gnit4 xnk lgte h."
+  },
+  {
+    "q": "baynri `1100 1101` ka `gnit4` man kya hoga?",
+    "options": [
+      "VW",
+      "YP",
+      "LW",
+      "PF"
+    ],
+    "answer": 0,
+    "why": "`1100` = V (12) xur `1101` = W (13), xth VW."
+  },
+  {
+    "q": "kompyutr me baynri ki zghh `gnit4` (adhar 16) ka upyog kyon kiya zata h?",
+    "options": [
+      "lmbhi baynri snkhyaon ko chhote rup me prhna asan hota h",
+      "bainri me kewl ek xnk hota h",
+      "adhar 16 me 10 xnk hote h",
+      "kompyutr adhar 10 smzhta h"
+    ],
+    "answer": 0,
+    "why": "lmbhi `0` xur `1` ki ladiyon ko gnit4 me chhota krke likhne se galti ki smbhawna km rhti h."
+  }
+]

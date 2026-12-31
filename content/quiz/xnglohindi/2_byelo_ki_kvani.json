@@ -1,0 +1,112 @@
+[
+  {
+    "q": "zhuri kachi ke pas kaun se do bail the?",
+    "options": [
+      "hira xur moti",
+      "ram xur shyam",
+      "sona xur candi",
+      "badl xur pwn"
+    ],
+    "answer": 0,
+    "why": "zhuri kachi ke pas hira xur moti nam ke do sundr xur blwan bail the."
+  },
+  {
+    "q": "hira xur moti ke bic kaisa smbndh tha?",
+    "options": [
+      "bhut ghri mitrta thi",
+      "dushmni thi",
+      "koi smbndh nhi tha",
+      "hmesha lddte the"
+    ],
+    "answer": 0,
+    "why": "dono me bhut ghri mitrta thi, we ek sath khate, pite xur kam krte the."
+  },
+  {
+    "q": "zhuri ne dono bailo ko kis ke gaw bhez diya?",
+    "options": [
+      "xapne rishtedar gya ke gaw",
+      "bazar me",
+      "zngl me",
+      "pddosi ke ghr"
+    ],
+    "answer": 0,
+    "why": "zhuri ne dono bailo ko xapne rishtedar gya ke gaw bhez diya tha."
+  },
+  {
+    "q": "gya bailo ko khane ke lie kya deta tha?",
+    "options": [
+      "sirf sukha bhusa",
+      "hri ghas xur khli",
+      "gehu ki roti",
+      "gud xur cna"
+    ],
+    "answer": 0,
+    "why": "gya unse kddi mehnt krwata xur khane ko sirf sukha bhusa deta tha."
+  },
+  {
+    "q": "gya ke ghr se bail phli bar kaise bhag nikle?",
+    "options": [
+      "rat ko rssi todd kr",
+      "din me darwaza khulne pr",
+      "gya ke sone pr",
+      "khet me kam krte smy"
+    ],
+    "answer": 0,
+    "why": "xnyay se dukhi hokr hira xur moti rat ko rssi todd kr waps zhuri ke ghr xa gye."
+  },
+  {
+    "q": "dusri bar bhagne pr raste me bailo ka samna kisse hua?",
+    "options": [
+      "ek khunkhar sand se",
+      "ek sher se",
+      "ek bhalu se",
+      "ek hathi se"
+    ],
+    "answer": 0,
+    "why": "raste me ek khunkhar sand se unka samna hua, zise dono ne mil kr hra diya."
+  },
+  {
+    "q": "xage cl kr dono bail kha bnd ho gye?",
+    "options": [
+      "kanzihaus me",
+      "gufa me",
+      "mndir me",
+      "school me"
+    ],
+    "answer": 0,
+    "why": "xage cl kr we kanzihaus me bnd ho gye, zha se ek wyapari ne unhe khrid liya."
+  },
+  {
+    "q": "kanzihaus shbd ka kya xrth hai?",
+    "options": [
+      "lawaris pshuo ko rkhne ka sthan",
+      "anaz rkhne ka godam",
+      "ghode bandhne ka sthan",
+      "khelne ka maidan"
+    ],
+    "answer": 0,
+    "why": "lawaris ya bhtke hue pshuo ko bnd krke rkhne ke sthan ko kanzihaus khte hai."
+  },
+  {
+    "q": "wyapari ke hath se chut kr dono bail kha phuce?",
+    "options": [
+      "xapne malik zhuri ke ghr",
+      "gya ke ghr",
+      "zngl me",
+      "ndi kinare"
+    ],
+    "answer": 0,
+    "why": "dono bail bhagte hue waps xapne malik zhuri ke ghr phuc gye."
+  },
+  {
+    "q": "is khani se hme kya shiksha milti hai?",
+    "options": [
+      "xazadi ke lie snghrsh krna cahie xur ekta me bhut takt hoti hai",
+      "xnyay chupcap shna cahie",
+      "mitro ka sath nhi dena cahie",
+      "mehnt nhi krni cahie"
+    ],
+    "answer": 0,
+    "why": "hira xur moti ne ekta xur sahs se hr musibt ka samna kiya xur xazadi pai."
+  }
+]

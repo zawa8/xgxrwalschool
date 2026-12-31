@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kompyutr ki memori me prtyek byte ke nishcit adhar 16 pte ko kya khhte h?",
+    "options": [
+      "memori xdres",
+      "rng kod",
+      "nibble",
+      "pixel"
+    ],
+    "answer": 0,
+    "why": "ram me prtyek byte ko ek nishcit adhar 16 pta diya zata h, zise memori xdres khhte h."
+  },
+  {
+    "q": "256 bytes ke memori blok ke xdres `0x00` se khan tk hote h?",
+    "options": [
+      "0xFF",
+      "0x0F",
+      "0x100",
+      "0x99"
+    ],
+    "answer": 0,
+    "why": "0x00 se 0xFF (0 se 255) tk kul 256 bytes hote h."
+  },
+  {
+    "q": "1 kilobyte (1024 bytes) ko `gnit4` (adhar 16) me kya likhte h?",
+    "options": [
+      "0x400",
+      "0x100",
+      "0x1024",
+      "0x1000"
+    ],
+    "answer": 0,
+    "why": "1024 = 4 x 256 = 4 x 16^2 hota h, isliye adhar 16 me ise 0x400 likhte h."
+  },
+  {
+    "q": "1 kb memori blok ke phle xur aakhri byte ka xdres kya hota h?",
+    "options": [
+      "0x000 se 0x3FF",
+      "0x000 se 0x400",
+      "0x00 se 0xFF",
+      "0x000 se 0xFFF"
+    ],
+    "answer": 0,
+    "why": "0x000 se 0x3FF (0 se 1023) tk kul 1024 bytes hote h."
+  },
+  {
+    "q": "4 kb (`4096 = 16^3` bytes) ka `gnit4` rup kya hota h?",
+    "options": [
+      "0x1000",
+      "0x400",
+      "0x4096",
+      "0x10000"
+    ],
+    "answer": 0,
+    "why": "4096 = 16^3 hota h, zise gnit4 me 0x1000 likha zata h."
+  },
+  {
+    "q": "64 kb (`65536 = 16^4` bytes) ko `gnit4` me kaise likhte h?",
+    "options": [
+      "0x10000",
+      "0x6400",
+      "0xFFFF",
+      "0x1000"
+    ],
+    "answer": 0,
+    "why": "65536 = 16^4 hota h, isliye gnit4 me 1 ke bad car shuny (0x10000) likhte h."
+  },
+  {
+    "q": "64 kb memori ke aakhri byte ka xdres kya hota h?",
+    "options": [
+      "0xFFFF",
+      "0x3FF",
+      "0xFF",
+      "0x10000"
+    ],
+    "answer": 0,
+    "why": "0x0000 se 0xFFFF (0 se 65535) tk kul 65536 bytes hote h."
+  },
+  {
+    "q": "1 megabyte (`1048576` bytes) 16 ki kis ghat (`16^n`) ke brabr hota h?",
+    "options": [
+      "16^5",
+      "16^4",
+      "16^3",
+      "16^6"
+    ],
+    "answer": 0,
+    "why": "1 mb = 1024 x 1024 = 1048576 = 16^5 bytes hota h."
+  },
+  {
+    "q": "1 mb (`16^5` bytes) ko `gnit4` me kya likha zata h?",
+    "options": [
+      "0x100000",
+      "0x10000",
+      "0x1000",
+      "0xFFFFF"
+    ],
+    "answer": 0,
+    "why": "16^5 ko adhar 16 me 1 ke bad panc shuny (0x100000) likhte h."
+  },
+  {
+    "q": "16 bytes ke chhote memori blok ke xdres `0x00` se khan tk hote h?",
+    "options": [
+      "0x0F",
+      "0xFF",
+      "0x10",
+      "0x15"
+    ],
+    "answer": 0,
+    "why": "0x00 se 0x0F (0 se 15) tk kul 16 bytes hote h."
+  }
+]

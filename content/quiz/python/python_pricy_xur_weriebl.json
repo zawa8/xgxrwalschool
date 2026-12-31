@@ -1,0 +1,112 @@
+[
+  {
+    "q": "python me skrin pr koi sndesh ya outpt dikhane ke liye kis fnkshn ka upyog hota h?",
+    "options": [
+      "print()",
+      "input()",
+      "type()",
+      "len()"
+    ],
+    "answer": 0,
+    "why": "print() fnkshn skrin pr text ya weriebl ka man dikhata h."
+  },
+  {
+    "q": "memori me kisi man (data) ko store krne ke liye bnaye gye nam ko kya khhte h?",
+    "options": [
+      "weriebl",
+      "lup",
+      "list",
+      "koment"
+    ],
+    "answer": 0,
+    "why": "weriebl ek kntnr ki trvh hota h zisme data store kiya zata h."
+  },
+  {
+    "q": "inme se kaun sa ek shhi python weriebl nam h?",
+    "options": [
+      "kul_xnk",
+      "1st_nmbr",
+      "my name",
+      "for"
+    ],
+    "answer": 0,
+    "why": "weriebl ka nam xkshr ya `_` se shuru hona cahiye xur usme space ya reserved keyword nhi hona cahiye."
+  },
+  {
+    "q": "bina dshmlw wali purnank snkhya (zise `25`) ka data taip kya hota h?",
+    "options": [
+      "int",
+      "float",
+      "str",
+      "bool"
+    ],
+    "answer": 0,
+    "why": "purnank snkhyaon ke liye python me int (integer) data taip hota h."
+  },
+  {
+    "q": "dshmlw wali snkhya (zise `3.14`) kis data taip me aati h?",
+    "options": [
+      "float",
+      "int",
+      "str",
+      "bool"
+    ],
+    "answer": 0,
+    "why": "dshmlw bindu wali snkhyaon ko float data taip khhte h."
+  },
+  {
+    "q": "kots (`\"\"` ya `''`) ke xndr likhe gye shbd ya waky ka data taip kya hota h?",
+    "options": [
+      "str",
+      "int",
+      "float",
+      "bool"
+    ],
+    "answer": 0,
+    "why": "shbdo ya akshro ke smuh ko str (string) data taip khhte h."
+  },
+  {
+    "q": "kisi weriebl ka data taip zanne ke liye kaun sa fnkshn upyog hota h?",
+    "options": [
+      "type()",
+      "print()",
+      "id()",
+      "input()"
+    ],
+    "answer": 0,
+    "why": "type(x) fnkshn btata h ki x kis data taip ka h."
+  },
+  {
+    "q": "python me `print(5 + 3 * 2)` ka outpt kya hoga?",
+    "options": [
+      "11",
+      "16",
+      "13",
+      "10"
+    ],
+    "answer": 0,
+    "why": "guna (*) phle hota h: 3 * 2 = 6, xur fir 5 + 6 = 11."
+  },
+  {
+    "q": "upyogkrta (user) se kibord ke dwara inpt lene ke liye kis fnkshn ka upyog hota h?",
+    "options": [
+      "input()",
+      "print()",
+      "scan()",
+      "read()"
+    ],
+    "answer": 0,
+    "why": "input() fnkshn upyogkrta se data lene ke kam aata h."
+  },
+  {
+    "q": "python me `type(\"123\")` ka uttr kis data taip ko dikhayega?",
+    "options": [
+      "str",
+      "int",
+      "float",
+      "bool"
+    ],
+    "answer": 0,
+    "why": "kots (`\"\"`) me bnd hone ke karn \"123\" ek string (str) mana zata h."
+  }
+]

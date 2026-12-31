@@ -1,0 +1,112 @@
+[
+  {
+    "q": "hmare caro xor ka watavrn, zisme hwa, pani, miti xur ziw-zntu shamil h, kya khhlata h?",
+    "options": [
+      "pryawrn",
+      "bazar",
+      "skul",
+      "mkan"
+    ],
+    "answer": 0,
+    "why": "hmare aas-pas ke sbhi prkritik ghtko ke smuh ko pryawrn khhte h."
+  },
+  {
+    "q": "prdushn mukhy rup se kitne prkar ka hota h?",
+    "options": [
+      "car",
+      "do",
+      "ek",
+      "sat"
+    ],
+    "answer": 0,
+    "why": "wayu, zl, bhhumi xur dhhwni prdushn milkr car mukhy prkar bnte h."
+  },
+  {
+    "q": "fktriyo xur gadiyo ke dhhuen se kaun sa prdushn hota h?",
+    "options": [
+      "wayu prdushn",
+      "zl prdushn",
+      "dhhwni prdushn",
+      "bhhumi prdushn"
+    ],
+    "answer": 0,
+    "why": "zhrila dhhuan hwa me milkr wayu prdushn flata h."
+  },
+  {
+    "q": "ndiyo xur talabo me kcra dalne se kaun sa prdushn hota h?",
+    "options": [
+      "zl prdushn",
+      "wayu prdushn",
+      "dhhwni prdushn",
+      "prkash prdushn"
+    ],
+    "answer": 0,
+    "why": "gnda pani xur kcra ndiyo me milne se zl prdushn hota h."
+  },
+  {
+    "q": "tez horn xur shor se kaun sa prdushn flta h?",
+    "options": [
+      "dhhwni prdushn",
+      "zl prdushn",
+      "bhhumi prdushn",
+      "wayu prdushn"
+    ],
+    "answer": 0,
+    "why": "xtydhik shor se dhhwni prdushn hota h, zo kano ko nuksan pvhuncata h."
+  },
+  {
+    "q": "sbziyo ke chilke xur bca hua bhozn kis trvh ka kcra h?",
+    "options": [
+      "gila kcra",
+      "sukha kcra",
+      "plastic kcra",
+      "dhatu kcra"
+    ],
+    "answer": 0,
+    "why": "sbziyo ke chilke xur bca khana gila kcra khhlata h, zisse khad bnayi za skti h."
+  },
+  {
+    "q": "kagz, plastic xur kanc kis trvh ke kcre me aate h?",
+    "options": [
+      "sukha kcra",
+      "gila kcra",
+      "miti",
+      "khad"
+    ],
+    "answer": 0,
+    "why": "kagz, plastic xur kanc ko sukhe kcre wale kcredan me dalna cahiye."
+  },
+  {
+    "q": "plastic ki thliyo ki zghh hme kiske thle upyog krne cahiye?",
+    "options": [
+      "kpre ya zut ke",
+      "kanc ke",
+      "lohe ke",
+      "kisi ke nhi"
+    ],
+    "answer": 0,
+    "why": "kpre ya zut ke thle pryawrn ko nuksan nhi pvhuncate."
+  },
+  {
+    "q": "wayu ko shuddh rkhne ke liye hme kya krna cahiye?",
+    "options": [
+      "xdhik se xdhik perr lgane cahiye",
+      "perr katne cahiye",
+      "kcra zlana cahiye",
+      "plastic flana cahiye"
+    ],
+    "answer": 0,
+    "why": "perr-poudhe hwa ko saf krte h xur hme xoksizn dete h."
+  },
+  {
+    "q": "gila xur sukha kcra hmesha khan dalna cahiye?",
+    "options": [
+      "xlg-xlg kcredan me",
+      "srk ke kinare",
+      "ndi me",
+      "prk me"
+    ],
+    "answer": 0,
+    "why": "gila xur sukha kcra xlg-xlg kcredan me dalne se safai xur punr-upyg asan hota h."
+  }
+]

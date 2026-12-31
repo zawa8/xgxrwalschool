@@ -1,0 +1,41 @@
+bvupq
+
+bijiy wynzko ka ek wishesh rup bvupq kvlaja h, zisme cr x ki ghaj hmesha ek purn snkhya (0, 1, 2, 3...) hoji h. uqahrn ke liye, 3x^2 + 2x + 5 ek bvupq h, zvbki 1/x ya sqrt(x) + 2 bvupq nhi h kyonki yhan x ki ghaj purn snkhya nhi h. bvupq ke prjyek pq ke sajvh guna wali snkhya ko us pq ka gunank kvje h. zise 4x^3 - 2x + 7 me x^3 ka gunank 4 xur x ka gunank -2 h.
+
+kisi bvupq me cr ki svbse bri ghaj ko us bvupq ki ghaj kvje h. ghaj ke aaqhar pr bvupqo ko jhin mukhy bhago me banta zaja h: rkhik bvupq (ghaj 1, zise 2x + 3), qwighaj bvupq (ghaj 2, zise x^2 - 5x + 6), xur jrighaj bvupq (ghaj 3, zise x^3 + 2x^2 - 1). pqo ki snkhya ke aaqhar pr inhe ekpqhi (1 pq), qwipqhi (2 pq) xur jripqhi (3 pq) kvje h.
+
+cr x ka wvh man zise bvupq p(x) me rkhne pr pure bvupq ka man shuny ho zaye (p(x) = 0), use bvupq ka shunyk kvje h. uqahrn ke liye, bvupq p(x) = x - 4 ka shunyk 4 h kyonki p(4) = 4 - 4 = 0 hoja h. sheshfl prmey ke xnusar, yqi kisi bvupq p(x) ko (x - a) se bhag qiya zaye, jo sheshfl p(a) prapj hoja h, xur yqi p(a) = 0 ho, jo (x - a) bvupq p(x) ka ek gunnkhnd hoja h.
+
+shbqarjh
+bvupq : aiesa bijiy wynzk zisme cr ki svbi ghaje purn snkhyaen hon
+bvupq ki ghaj : bvupq me cr ki xdhikjm ghaj
+gunank : kisi pq me cr ke sajvh guna wali xcr snkhya
+shunyk : cr ka wvh man zo bvupq ko shuny bna qe
+rkhik bvupq : ghaj 1 wala bvupq
+
+rikj sjhan bhriye
+1. bvupq me cr ki ghaj hmesha ek _______ snkhya hoji h. (purn)
+2. 5x^3 + 4x^2 + 7x me bvupq ki ghaj _______ h. (3)
+3. ghaj 2 wale bvupq ko _______ bvupq kvje h. (qwighaj)
+4. p(x) = x + 6 ka shunyk _______ hoga. (-6)
+5. 3x^2 - 5x + 1 me x^2 ka gunank _______ h. (3)
+
+svi milan kizie
+1. 2x + 5 -> rkhik bvupq
+2. x^2 + 3x + 2 -> qwighaj bvupq
+3. x^3 - 1 -> jrighaj bvupq
+4. p(x) = x - 3 ka shunyk -> 3
+5. xcr bvupq (zise 5) ki ghaj -> 0
+
+kuestion xur ans
+prshn 1: bvupq kise kvje h?
+ujjr: aiesa bijiy wynzk zisme cr ki svbi ghaje purn snkhyaen (0, 1, 2...) hon, use bvupq kvje h.
+
+prshn 2: bvupq 4x^4 - 3x^2 + 8x - 1 ki ghaj kya h?
+ujjr: is bvupq me cr x ki svbse bri ghaj 4 h, isliye bvupq ki ghaj 4 h.
+
+prshn 3: bvupq p(x) = 2x - 6 ka shunyk njkalie.
+ujjr: shunyk ke liye p(x) = 0 rkhne pr 2x - 6 = 0, xrjhat 2x = 6, isliye x = 3 hoga.
+
+prshn 4: kya x + 1/x ek bvupq h?
+ujjr: nhi, kyonki 1/x = x^(-1) hoja h, xur -1 ek purn snkhya nhi h.

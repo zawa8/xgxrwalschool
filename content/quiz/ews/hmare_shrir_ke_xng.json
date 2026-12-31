@@ -1,0 +1,112 @@
+[
+  {
+    "q": "hmare shrir me kitni gyanendriyan hoti h?",
+    "options": [
+      "panc",
+      "do",
+      "tin",
+      "dus"
+    ],
+    "answer": 0,
+    "why": "aakhen, kan, nak, zibh xur twca hmari panc gyanendriyan h."
+  },
+  {
+    "q": "hm aas-pas ki cizo ko kisse dekhte h?",
+    "options": [
+      "aakho se",
+      "kano se",
+      "nak se",
+      "hatho se"
+    ],
+    "answer": 0,
+    "why": "aakhen hme dekhne me mdd krti h."
+  },
+  {
+    "q": "khane ke mithe ya khtte swad ka pta kisse clta h?",
+    "options": [
+      "zibh se",
+      "danto se",
+      "nak se",
+      "kano se"
+    ],
+    "answer": 0,
+    "why": "zibh se hme mithe, khtte, nmkin xur krwe swad ka pta clta h."
+  },
+  {
+    "q": "fulo ki khushbu ka pta kis xng se clta h?",
+    "options": [
+      "nak se",
+      "kan se",
+      "aakh se",
+      "pair se"
+    ],
+    "answer": 0,
+    "why": "nak se hm sunghne xur sans lene ka kam krte h."
+  },
+  {
+    "q": "koi ciz grm h ya thndi, yvh hme kisse mhhus hota h?",
+    "options": [
+      "twca se",
+      "kan se",
+      "zibh se",
+      "bal se"
+    ],
+    "answer": 0,
+    "why": "twca se hm grm, thnda, nrm ya skht cizo ko chukr mhhus krte h."
+  },
+  {
+    "q": "inme se kaun sa shrir ke xndr ka xng h?",
+    "options": [
+      "dil",
+      "nak",
+      "hath",
+      "kan"
+    ],
+    "answer": 0,
+    "why": "dimag, dil, fefre xur pet shrir ke xndr ke xng h."
+  },
+  {
+    "q": "xlg-xlg aawazen sunne me kaun sa xng mdd krta h?",
+    "options": [
+      "kan",
+      "nak",
+      "zibh",
+      "aakh"
+    ],
+    "answer": 0,
+    "why": "kano se hm sngit xur xlg-xlg aawazen sunte h."
+  },
+  {
+    "q": "likhne xur cizo ko pkrrne ke liye hm kiska upyog krte h?",
+    "options": [
+      "hatho ka",
+      "pairo ka",
+      "kano ka",
+      "sir ka"
+    ],
+    "answer": 0,
+    "why": "hatho xur ungliyon se hm likhte, khate xur cizen pkrrte h."
+  },
+  {
+    "q": "danto ko saf xur mzbut rkhne ke liye rozana kya krna cahiye?",
+    "options": [
+      "brsh krna",
+      "mithai khana",
+      "nakhun cban",
+      "kuch nhi"
+    ],
+    "answer": 0,
+    "why": "rozana subvh xur rat me danto me brsh krne se dant saf xur mzbut rhte h."
+  },
+  {
+    "q": "clne, daurne xur kudne me kaun sa xng kam aata h?",
+    "options": [
+      "pyer",
+      "hath",
+      "grdn",
+      "kohni"
+    ],
+    "answer": 0,
+    "why": "pairo se hm clte, daurte xur kudte h."
+  }
+]

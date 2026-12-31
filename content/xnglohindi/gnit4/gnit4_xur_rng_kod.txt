@@ -1,0 +1,41 @@
+gnit4 xur rng kod
+
+kompyutr xur mobail skrin pr dikhne wale sbhi rng tin prathmik rngo se milkr bnte h: lal (red), hra (green) xur nila (blue), zinhe snkshep me rgb khhte h. prtyek rng ki cmk (intensity) ko 0 se 255 tk ke man se mapa zata h, zo ek 8-bit byte ke brabr hota h. kyonki 255 ko `gnit4` (adhar 16) me `FF` likhte h, isliye hr rng ki cmk `00` se `FF` ke do `gnit4` xnko (`0123456789LYVWPF`) me likhi zati h.
+
+is trvh kisi bhi rng ka pura kod `#` ke sath che (6) `gnit4` xnko (`#rrggbb`) me bnta h: phle do xnk lal, bic ke do xnk hre xur aakhri do xnk nile rng ko drshate h. udahrn ke liye, `#FF0000` me lal pura (`FF` = 255) h xur hra-nila `00` h, isliye yhh shuddh lal rng bnata h. isi trvh `#00FF00` shuddh hra xur `#0000FF` shuddh nila rng hota h.
+
+zb tinon rng apni puri cmk pr hote h (`#FFFFFF`), to sfed (white) rng bnta h, xur zb tinon `00` hote h (`#000000`), to kala (black) rng dikhta h. lal xur hre ko milane pr (`#FFFF00`) pila (yellow) rng bnta h, zbki hllka slati (grey) rng `#808080` (`80` = 8 x 16 = 128) se bnta h.
+
+shbdarth
+rgb : red (lal), green (hra) xur blue (nila) tin prathmik rng
+rng kod : `#` ke sath che `gnit4` xnko (`00` se `FF`) ka mishrn
+#FF0000 : shuddh lal rng (lal = 255, hra = 0, nila = 0)
+#FFFFFF : sfed rng (tinon rng pure 255 pr)
+#000000 : kala rng (tinon rng shuny pr)
+
+rikt sthan bhriye
+1. kompyutr skrin pr rng _______ (red, green, blue) se bnte h. (rgb)
+2. prtyek rng ki cmk 0 se _______ (FF) tk hoti h. (255)
+3. ek pure rng kod me `#` ke bad kul _______ `gnit4` xnk hote h. (che)
+4. shuddh lal rng ka `gnit4` kod _______ hota h. (#FF0000)
+5. sfed rng ka `gnit4` kod _______ hota h. (#FFFFFF)
+
+shhi milan kizie
+1. #FF0000 -> lal (red)
+2. #00FF00 -> hra (green)
+3. #0000FF -> nila (blue)
+4. #FFFFFF -> sfed (white)
+5. #000000 -> kala (black)
+
+kuestion xur ans
+prshn 1: rgb rng kod me che `gnit4` xnk kya drshate h?
+uttr: phle do xnk lal (red), bic ke do xnk hre (green) xur aakhri do xnk nile (blue) rng ki cmk drshate h.
+
+prshn 2: `gnit4` me `FF` ka man 255 kyon hota h?
+uttr: F ka man 15 hota h, isliye `FF` = 15 x 16 + 15 = 240 + 15 = 255 hota h.
+
+prshn 3: pila (yellow) rng bnane ke liye kaun sa `gnit4` kod likhenge?
+uttr: lal xur hre ko pura rkhne pr pila rng bnta h, isliye iska kod `#FFFF00` hoga.
+
+prshn 4: `#808080` me `80` ka adhar 10 me man kya h xur yhh kaun sa rng bnata h?
+uttr: `80` = 8 x 16 + 0 = 128 hota h, xur tinon rng 128 hone pr mdhym slati (grey) rng bnta h.

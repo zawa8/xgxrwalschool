@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bs ki yatra path ke lekhk kaun hai?",
+    "options": [
+      "hrishnkr prsai",
+      "premcnd",
+      "kamtanath",
+      "nagarzun"
+    ],
+    "answer": 0,
+    "why": "yh wyngy khani prasiddh wyngykar hrishnkr prsai ne likhi hai."
+  },
+  {
+    "q": "lekhk xapne kitne mitro ke sath bs me swar hue?",
+    "options": [
+      "car",
+      "do",
+      "tin",
+      "pac"
+    ],
+    "answer": 0,
+    "why": "lekhk xapne car mitro ke sath pnna se stna zane wali bs me swar hue."
+  },
+  {
+    "q": "lekhk ko bs kha se kha zana tha?",
+    "options": [
+      "pnna se stna",
+      "bhopal se indor",
+      "dilli se xagra",
+      "zypur se xzmerr"
+    ],
+    "answer": 0,
+    "why": "lekhk xur unke mitr pnna se stna zane wali sham ki bs me baithe the."
+  },
+  {
+    "q": "logone lekhk ko sham wali bs se sfr n krne ki slah kyo di?",
+    "options": [
+      "kyoki bs bhut purani xur khrab halat me thi",
+      "kyoki ticket bhut mhnga tha",
+      "kyoki rasta bnd tha",
+      "kyoki barish ho rhi thi"
+    ],
+    "answer": 0,
+    "why": "smzhdar log is sham wali bs se sfr nhi krte the kyoki uska koi bhrosa nhi tha."
+  },
+  {
+    "q": "purani bs ko dekhkr lekhk ke mn me kaisa bhaw xaya?",
+    "options": [
+      "shrddha ka bhaw, mano bs puza krne layak ho",
+      "gussa xaya",
+      "rona xaya",
+      "nind xane lgi"
+    ],
+    "answer": 0,
+    "why": "khub wrddh bs ko dekhkr lekhk ko lga ki yh clne ke nhi blki puza krne ke layak hai."
+  },
+  {
+    "q": "inzn calu hone pr lekhk ko kaisa xnubhw hua?",
+    "options": [
+      "puri bs hilne lgi, mano we inzn ke xndr hi baithe ho",
+      "bs bhut shant clne lgi",
+      "bs hwa me uddne lgi",
+      "inzn bnd ho gya"
+    ],
+    "answer": 0,
+    "why": "inzn calu hote hi sari bs itni zor se hilne lgi ki lga seat nhi blki inzn ke xndr baithe hai."
+  },
+  {
+    "q": "raste me petol ki tnki me kya khrabi ho gi?",
+    "options": [
+      "tnki me ched ho gya",
+      "petol khtm ho gya",
+      "tnki gir gi",
+      "dhkkn kho gya"
+    ],
+    "answer": 0,
+    "why": "petol ki tnki me ched ho gya tha islie balti me petol nikal kr nli se inzn me bheza gya."
+  },
+  {
+    "q": "lekhk ko raste me hr perr xapna dushmn kyo lg rha tha?",
+    "options": [
+      "unhe dr tha ki bs kisi bhi perr se tkra skti hai",
+      "perro pr bhut the",
+      "perro se ptte gir rhe the",
+      "perro ne rasta roka tha"
+    ],
+    "answer": 0,
+    "why": "bs ke brek kmzor the xur steering ka bhrosa nhi tha, islie hr perr dushmn lg rha tha."
+  },
+  {
+    "q": "wyngy shbd ka kya xrth hai?",
+    "options": [
+      "hnsi mzak me ki gi xalocna",
+      "tarif krna",
+      "gana gana",
+      "rona"
+    ],
+    "answer": 0,
+    "why": "hnsi mzak ke mdhym se kisi burai pr cot krne ko wyngy khte hai."
+  },
+  {
+    "q": "is path se hme kya sndesh milta hai?",
+    "options": [
+      "khrab yajayat wywstha ko sudharne xur yatriyo ki surksha ka dhyan rkhna cahie",
+      "purani bso me hi sfr krna cahie",
+      "bina brek ki gaddi clani cahie",
+      "yatra nhi krni cahie"
+    ],
+    "answer": 0,
+    "why": "yh wyngy khrab priwhn wywstha xur laparwahi pr cot krta hai."
+  }
+]

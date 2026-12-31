@@ -1,0 +1,112 @@
+[
+  {
+    "q": "widhyut xawesh ka s.i. matrk kya hota hai?",
+    "options": [
+      "kulam",
+      "empiyr",
+      "wolt",
+      "om"
+    ],
+    "answer": 0,
+    "why": "widhyut xawesh ka s.i. matrk kulam (c) hota hai."
+  },
+  {
+    "q": "sman xawesh ek dusre ke sath kya krte hai?",
+    "options": [
+      "prtikrsit krte hai",
+      "xakrsit krte hai",
+      "udasin ho zate hai",
+      "zudd zate hai"
+    ],
+    "answer": 0,
+    "why": "sman prkrti ke xawesh ek dusre ko dur dhkelte (prtikrsit) hai."
+  },
+  {
+    "q": "wiprit xawesh ek dusre ke sath kya krte hai?",
+    "options": [
+      "xakrsit krte hai",
+      "prtikrsit krte hai",
+      "koi kriya nhi krte",
+      "nasht ho zate hai"
+    ],
+    "answer": 0,
+    "why": "dhnawesh xur rinawesh ek dusre ko xakrsit krte hai."
+  },
+  {
+    "q": "kulam ke niym ke xnusar do bindu xawesho ke bic lgne wala bl kis ke wyutkrmanupati hota hai?",
+    "options": [
+      "bic ki duri ke wrg ke",
+      "bic ki duri ke",
+      "xawesho ke yog ke",
+      "tapman ke"
+    ],
+    "answer": 0,
+    "why": "kulam bl f = k x c1 x c2 / r^2 hota hai, xrthat duri ke wrg ke wyutkrmanupati."
+  },
+  {
+    "q": "ekank dhnawesh pr lgne wale widhyut bl ko kya khte hai?",
+    "options": [
+      "widhyut kshetr ki tiwrta",
+      "widhyut dhara",
+      "prtirodh",
+      "wibhwantr"
+    ],
+    "answer": 0,
+    "why": "ekank dhnawesh pr lgne wale bl ko widhyut kshetr ki tiwrta (e = f / c) khte hai."
+  },
+  {
+    "q": "widhyut kshetr ki tiwrta ka s.i. matrk kya hota hai?",
+    "options": [
+      "nyutn prti kulam (n/c)",
+      "kulam prti mitr",
+      "wolt x mitr",
+      "empiyr prti seknd"
+    ],
+    "answer": 0,
+    "why": "e = f / c hone ke karn iska s.i. matrk nyutn prti kulam (n/c) hota hai."
+  },
+  {
+    "q": "do xawesho ke bic ki duri xadhi kr dene pr unke bic lgne wala bl kitna ho zaega?",
+    "options": [
+      "car guna bddh zaega",
+      "xadha ho zaega",
+      "ek cauthai ho zaega",
+      "dugna ho zaega"
+    ],
+    "answer": 0,
+    "why": "bl duri ke wrg ke wyutkrmanupati hota hai, islie duri 1/2 krne pr bl 4 guna ho zata hai."
+  },
+  {
+    "q": "xawesh ke kwantikrn ka sutr kya hota hai?",
+    "options": [
+      "c = n x e",
+      "c = i / t",
+      "c = m x a",
+      "c = f x r"
+    ],
+    "answer": 0,
+    "why": "kisi wstu pr kul xawesh mul xawesh (e) ka purn gunz (c = n x e) hota hai."
+  },
+  {
+    "q": "kisi xawesh ke caaro xor ka wh kshetr zha koi dusra xawesh bl ka xnubhw krta hai kya khlata hai?",
+    "options": [
+      "widhyut kshetr",
+      "cumbkiy kshetr",
+      "gurutwiy kshetr",
+      "prkash kshetr"
+    ],
+    "answer": 0,
+    "why": "xawesh ke caaro xor prbhaw wale kshetr ko widhyut kshetr khte hai."
+  },
+  {
+    "q": "kulam bl kis prkar ka bl hai?",
+    "options": [
+      "kendriy xur snrkshi bl",
+      "kevl ghrshn bl",
+      "kevl peshiy bl",
+      "xsnrkshi bl"
+    ],
+    "answer": 0,
+    "why": "kulam bl dono xawesho ko milane wali rekha ke xnudish lgta hai, islie yh kendriy xur snrkshi bl hai."
+  }
+]

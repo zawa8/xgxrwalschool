@@ -1,0 +1,41 @@
+ai mshin lrning xur data
+
+mshin lrning (ml) ai ki wvh mukhy tkniik h zisme kompyutr ko bina har niyam alag se likhe, data ke udahrno se khud sikhna sikhaya zata h. mshin lrning me phle purane data (trening data) se modl ko sikhaya zata h, xur fir naye data (testing data) pr uski shhi zanc ki zati h. data zitna saf xur shhi hoga, ai modl utna hi shhi nirnny lega.
+
+mshin lrning ke mukhy tin prkar hote h: suprwaizd lrning (supervised learning), xnsuprwaizd lrning (unsupervised learning), xur reinforsment lrning (reinforcement learning). suprwaizd lrning me mshin ko lebl wale udahrn diye zate h—zise hazaro tswwiro pr "billi" ya "kutta" likhkr sikhaya zata h, taki naya foto dekhkr wvh shhi nam bta ske.
+
+xnsuprwaizd lrning me data pr koi lebl nhi hota, blki mshin khud sman guno wale smuh (klstr) bnati h—zise grahko ki khridari ki aadto ke xnusar smuh bnana. reinforsment lrning me mshin koshish xur galti (trial and error) se sikhti h: shhi kam pr inam (reward) xur glt kam pr dnd milta h, zise robt ko clna sikhana ya shtrnz khelna.
+
+shbdarth
+mshin lrning : data ke udahrno se mshin ko khud sikhane ki tkniik
+suprwaizd lrning : lebl wale (uttr ke sath) data se sikhne ki pddhti
+xnsuprwaizd lrning : bina lebl wale data me petrn xur smuh khozne ki pddhti
+reinforsment lrning : inam (reward) xur dnd se sikhne ki pddhti
+trening data : modl ko sikhane ke liye upyog kiya zane wala shuruati data
+
+rikt sthan bhriye
+1. mshin ko data ke udahrno se khud sikhane ki tkniik ko _______ khhte h. (mshin lrning)
+2. mshin lrning ke mukhy rup se _______ prkar hote h. (tin)
+3. lebl wale data se sikhne ki pddhti ko _______ lrning khhte h. (suprwaizd)
+4. bina lebl wale data me smuh bnane ki pddhti _______ lrning khhlati h. (xnsuprwaizd)
+5. inam (reward) xur dnd ke adhar pr sikhne ko _______ lrning khhte h. (reinforsment)
+
+shhi milan kizie
+1. suprwaizd lrning -> lebl wala data
+2. xnsuprwaizd lrning -> bina lebl ke smuh (klstr)
+3. reinforsment lrning -> inam xur dnd
+4. trening data -> modl ko sikhane ka data
+5. testing data -> modl ki shhi zanc ka data
+
+kuestion xur ans
+prshn 1: mshin lrning (ml) kise khhte h?
+uttr: ai ki wvh tkniik zisme mshin ko har niyam likhne ke bzay data ke udahrno se khud petrn sikhne ke yogy bnaya zata h, use mshin lrning khhte h.
+
+prshn 2: suprwaizd xur xnsuprwaizd lrning me kya xntr h?
+uttr: suprwaizd lrning me data ke sath shhi lebl (uttr) diye zate h, zbki xnsuprwaizd lrning me bina lebl ke mshin khud sman smuh bnati h.
+
+prshn 3: reinforsment lrning kaise kam krti h? ek udahrn dijiye.
+uttr: isme mshin bar-bar prayas krti h; shhi kdm pr inam (reward) milta h xur glti pr xnk kt-te h—zise robt ka clna ya shtrnz khelna sikhna.
+
+prshn 4: trening data xur testing data me kya xntr h?
+uttr: trening data ka upyog modl ko sikhane ke liye hota h, zbki testing data ka upyog yhh zancne ke liye hota h ki modl kitna shhi sikh paya h.

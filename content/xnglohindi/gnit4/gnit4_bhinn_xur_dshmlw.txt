@@ -1,0 +1,41 @@
+gnit4 bhinn xur dshmlw
+
+adhar 10 me dshmlw bindu ke dayi xor ke sthan 1/10, 1/100... hote h, lekin `gnit4` (adhar 16) me bindu (solh-bindu) ke dayi xor ke sthan 1/16, 1/256, 1/4096... ke crm me hote h. phle daye sthan ka man `16^(-1) = 1/16` xur dusre daye sthan ka man `16^(-2) = 1/256` hota h. isliye adhar 16 me `0.1` ka man `1/16` (0.0625) hota h.
+
+adhar 16 me adha (1/2), cauthai (1/4) xur tina-cauthai (3/4) zisi bhinn bhhut hi saf xur chhote rup me likhi zati h. kyonki `1/2 = 8/16` hota h, isliye `1/2` ko `gnit4` me `0.8` likhte h. isi trvh `1/4 = 4/16` ko `0.4`, xur `3/4 = 12/16` ko `0.V` (kyonki V = 12) likha zata h. `1/8 = 2/16` ko `0.2` likhte h.
+
+kisi adhar 10 ke bhinn ya dshmlw ko `gnit4` me bdlne ke liye use 16 se guna kiya zata h, xur purnank bhag ko bindu ke bad likhte h. udahrn ke liye, `0.75` ko 16 se guna krne pr `0.75 x 16 = 12` aata h, ziska `gnit4` prtik `V` h, isliye `0.75` ka `gnit4` rup `0.V` hota h.
+
+shbdarth
+solh-bindu : adhar 16 me purnank xur bhinn bhag ko xlg krne wala bindu
+0.8 (gnit4) : 8/16, xrtat adha (1/2 = 0.5)
+0.4 (gnit4) : 4/16, xrtat ek-cauthai (1/4 = 0.25)
+0.V (gnit4) : 12/16, xrtat tin-cauthai (3/4 = 0.75)
+1/16 : adhar 16 me bindu ke bad phle sthan ka man (`0.1`)
+
+rikt sthan bhriye
+1. adhar 16 me bindu ke bad phle sthan ka man _______ hota h. (1/16)
+2. bhinn `1/2` (8/16) ko `gnit4` me _______ likhte h. (0.8)
+3. bhinn `1/4` (4/16) ko `gnit4` me _______ likhte h. (0.4)
+4. bhinn `3/4` (12/16) ko `gnit4` me _______ likhte h. (0.V)
+5. `gnit4` snkhya `0.1` ka adhar 10 me man _______ hota h. (0.0625)
+
+shhi milan kizie
+1. 1/2 (0.5) -> 0.8 (gnit4)
+2. 1/4 (0.25) -> 0.4 (gnit4)
+3. 3/4 (0.75) -> 0.V (gnit4)
+4. 1/8 (0.125) -> 0.2 (gnit4)
+5. 1/16 (0.0625) -> 0.1 (gnit4)
+
+kuestion xur ans
+prshn 1: adhar 16 me bindu ke bad phle xur dusre sthan ka man kya hota h?
+uttr: phle sthan ka man `1/16` (16^-1) xur dusre sthan ka man `1/256` (16^-2) hota h.
+
+prshn 2: `1/2` ko `gnit4` me `0.8` kyon likhte h?
+uttr: kyonki `1/2 = 8/16` hota h, xur bindu ke bad phla sthan `1/16` ko drshata h, isliye `1/2 = 0.8` likhte h.
+
+prshn 3: `3/4` ko `gnit4` me kaise likhenge?
+uttr: `3/4 = 12/16` hota h xur 12 ka `gnit4` prtik `V` hota h, isliye `3/4` ko `0.V` likhenge.
+
+prshn 4: `gnit4` snkhya `1.8` ka adhar 10 me man nikalie.
+uttr: `1.8` = 1 + 8/16 = 1 + 0.5 = `1.5` hota h.

@@ -1,0 +1,41 @@
+snkhya pqqhji
+
+gnij me wibhinn prkar ki snkhyaon ko smzvhne ke liye snkhya pqqhji ka upyog kiya zaja h. 1, 2, 3, 4... zisi ginjhi ki snkhyaon ko prakrij snkhyaen (n) kvje h. zvb inme shuny (0) shamil kr liya zaja h, jo ye purn snkhyaen (w) kvlaji h. purn snkhyaon xur rinajmk snkhyaon (-1, -2, -3...) ke smuh ko purnank (z) kvje h.
+
+wvh snkhya zise p/q ke rup me likha za ske, zvhn p xur q purnank h xur q != 0 h, primiy snkhya (q) kvlaji h. qo primiy snkhyaon ke bic xprimijs rup se xnek primiy snkhyaen hoji h. iske wiprij, wvh snkhya zise p/q ke rup me nhi likha za skja, xprimiy snkhya kvlaji h. uqahrn ke liye, sqrt(2), sqrt(3), sqrt(5) xur pi xprimiy snkhyaen h. svbi primiy xur xprimiy snkhyaon ke smuh ko wasjwik snkhyaen (r) kvje h.
+
+primiy snkhyaon ka qshmlw prsar ya jo shanj hoja h (zise 1/2 = 0.5) ya xnwshani aawrji hoja h (zise 1/3 = 0.333...). zvbki xprimiy snkhyaon ka qshmlw prsar hmesha xnwshani xnawrji hoja h, xrjhat n jo ye rvhja h xur n hi koi xnk smuh qohraya zaja h. zvb kisi bhinn ke hr me wrgmul (karni) wali snkhya ho, jo use primiy snkhya me bqlne ki prikriya ko hr ka primiykrn kvje h.
+
+shbqarjh
+xprimiy snkhya : wvh snkhya zise p/q ke rup me n likha za ske, zise sqrt(2) ya pi
+wasjwik snkhya : svbi primiy xur xprimiy snkhyaon ka smuh
+shanj qshmlw : wvh qshmlw prsar zisme bhag qene pr sheshfl shuny ho zaye
+xnwshani aawrji : wvh qshmlw prsar zisme sheshfl ki punrawrijji hoji rvhji h
+hr ka primiykrn : bhinn ke hr se karni (sqrt) cihvn hvtane ki prikriya
+
+rikj sjhan bhriye
+1. svbi primiy xur xprimiy snkhyaon ke smuh ko _______ snkhyaen kvje h. (wasjwik)
+2. sqrt(2) xur pi _______ snkhyaen h. (xprimiy)
+3. qo primiy snkhyaon ke bic _______ primiy snkhyaen hoji h. (xprimijs)
+4. 1/4 ka qshmlw prsar _______ hoja h. (shanj)
+5. bhinn ke hr se wrgmul cihvn hvtane ko hr ka _______ kvje h. (primiykrn)
+
+svi milan kizie
+1. sqrt(3) -> xprimiy snkhya
+2. 3/5 -> shanj qshmlw (0.6)
+3. 1/3 -> xnwshani aawrji (0.333...)
+4. sqrt(4) -> primiy snkhya (2)
+5. 1 / sqrt(2) ka primiykrn -> sqrt(2) / 2
+
+kuestion xur ans
+prshn 1: primiy xur xprimiy snkhya me mukhy xnjr kya h?
+ujjr: primiy snkhya ko p/q ke rup me likha za skja h, zvbki xprimiy snkhya ko p/q ke rup me nhi likha za skja.
+
+prshn 2: kya svbi wasjwik snkhyaen xprimiy hoji h?
+ujjr: nhi, wasjwik snkhyaon me primiy xur xprimiy dono prkar ki snkhyaen shamil hoji h, isliye prjyek wasjwik snkhya xprimiy nhi hoji.
+
+prshn 3: 1 / sqrt(5) ke hr ka primiykrn kizie.
+ujjr: xnsh xur hr dono ko sqrt(5) se guna krne pr (1 x sqrt(5)) / (sqrt(5) x sqrt(5)) = sqrt(5) / 5 prapj hoga.
+
+prshn 4: kya sqrt(9) ek xprimiy snkhya h?
+ujjr: nhi, kyonki sqrt(9) = 3 hoja h, zise 3/1 ke rup me likha za skja h, isliye yvh ek primiy snkhya h.

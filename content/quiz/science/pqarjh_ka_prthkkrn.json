@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi mishrn se uske xwywo ko xlg krne ki prikriya ko kya khte hai?",
+    "options": [
+      "prthkkrn",
+      "snghn",
+      "washpn",
+      "ghulna"
+    ],
+    "answer": 0,
+    "why": "mishrn se upyogi xur xnupayogi pdartho ko xlg krne ki prikriya prthkkrn khlati hai."
+  },
+  {
+    "q": "cawl ya gehu se knkdd ptthr hath se cun kr xlg krne ki widhi kya khlati hai?",
+    "options": [
+      "hst cyn",
+      "nishpawan",
+      "calan",
+      "washpn"
+    ],
+    "answer": 0,
+    "why": "hath se bddi xshuddhiyo ko cun kr xlg krne ki widhi ko hst cyn khte hai."
+  },
+  {
+    "q": "hwa ke jhoke se bhuse ko xnaz ke dano se xlg krne ki widhi ko kya khte hai?",
+    "options": [
+      "nishpawan",
+      "hst cyn",
+      "xwsadn",
+      "nisyandn"
+    ],
+    "answer": 0,
+    "why": "hwa ke jhoke se hlke bhuse ko bhari xnaz se xlg krne ko nishpawan khte hai."
+  },
+  {
+    "q": "aate se chokar xlg krne ke lie kis widhi ka upyog hota hai?",
+    "options": [
+      "calan widhi",
+      "washpn widhi",
+      "nishpawan widhi",
+      "xwsadn widhi"
+    ],
+    "answer": 0,
+    "why": "chlni dwara aate se chokar xlg krne ki widhi ko calan khte hai."
+  },
+  {
+    "q": "pani me ghwule bhari kno ke niche baith zane ki prikriya ko kya khte hai?",
+    "options": [
+      "xwsadn",
+      "washpn",
+      "calan",
+      "nishpawan"
+    ],
+    "answer": 0,
+    "why": "mishrn me pani dalne pr bhari xwyw ke tli me baith zane ko xwsadn khte hai."
+  },
+  {
+    "q": "xwsadn ke bad bina hilaye upar ke saf pani ko xlg krne ko kya khte hai?",
+    "options": [
+      "nistarn",
+      "washpn",
+      "calan",
+      "hst cyn"
+    ],
+    "answer": 0,
+    "why": "bina hilaye upar ke zl ko dusre brtn me udelne ki prikriya nistarn khlati hai."
+  },
+  {
+    "q": "smudr ke pani se nmk kis widhi se prapt kiya zata hai?",
+    "options": [
+      "washpn widhi",
+      "hst cyn widhi",
+      "nishpawan widhi",
+      "calan widhi"
+    ],
+    "answer": 0,
+    "why": "sury ki grmi se smudr ka zl washpit hokr udd zata hai xur niche nmk bcc zata hai."
+  },
+  {
+    "q": "drw ka bhap bnkr uddna kya khlata hai?",
+    "options": [
+      "washpn",
+      "snghn",
+      "xwsadn",
+      "nistarn"
+    ],
+    "answer": 0,
+    "why": "zl ke washp me bdlne ki prikriya ko washpn khte hai."
+  },
+  {
+    "q": "cay ki pttiyo ko cay se xlg krne ke lie kis widhi ka upyog hota hai?",
+    "options": [
+      "nisyandn (chanana)",
+      "nishpawan",
+      "washpn",
+      "hst cyn"
+    ],
+    "answer": 0,
+    "why": "chnni ki mdd se drw ko chan kr thos kn xlg krne ko nisyandn khte hai."
+  },
+  {
+    "q": "mishrn shbd ka kya xrth hai?",
+    "options": [
+      "do ya xdhik pdartho ka mel",
+      "kevl ek shuddh pdarth",
+      "ek gais",
+      "ek yntr"
+    ],
+    "answer": 0,
+    "why": "do ya xdhik xwywo ke milne se bne pdarth ko mishrn khte hai."
+  }
+]

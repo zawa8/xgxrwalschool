@@ -1,0 +1,51 @@
+mol snklpna xur molar qrwyaman
+
+rsayn wigyan me prmanuo, xnuo xur aayno ki snkhya ko mapne ke lie mol namk ikai ka upyog kiya zaja h. kisi pqarjh ke ek mol me kno ki snkhya nishcit hoji h, zise xawogaqro snkhya (n_a) kvhje h.
+
+ek mol me kul 6.022 x 10^23 kn (prmanu, xnu ya aayn) hojye h. yh snkhya karbn-12 smsjhanik ke thik 12 gram me upwishthit prmanuo ki snkhya ke brabr hoji h.
+
+kisi pqarjh ke ek mol ke gram me wykt qrwyaman ko uska molar qrwyaman kvhje h. iska majrk gram prji mol (g/mol) hoja h. zaise zl (h2o) ka molar qrwyaman 18 g/mol xur karbn dai xoksaid (co2) ka molar qrwyaman 44 g/mol hoja h.
+
+molo ki snkhya (n) nikalne ke lie qiye gye qrwyaman (w) ko molar qrwyaman (m) se bhag qiya zaja h (n = w / m).
+
+shbqarjh
+
+mol : pqarjh ki majra mapne ki s.i. ikai
+xawogaqro snkhya : 6.022 x 10^23 kn prji mol
+molar qrwyaman : ek mol pqarjh ka gram me qrwyaman
+smsjhanik : sman prmanu snkhya wale ek hi jjw ke prmanu
+
+rikj sjhan bhriye (svayja shbq : 18, 6.022 x 10^23, mol, 44)
+
+1) pqarjh ki majra mapne ki s.i. ikai ____ hoji h.
+ans) mol
+
+2) ek mol me kul ____ kn hojye h.
+ans) 6.022 x 10^23
+
+3) zl (h2o) ka molar qrwyaman ____ g/mol hoja h.
+ans) 18
+
+4) karbn dai xoksaid (co2) ka molar qrwyaman ____ g/mol hoja h.
+ans) 44
+
+svi milan kizie
+
+1) xawogaqro snkhya -> 6.022 x 10^23
+2) h2o ka molar qrwyaman -> 18 g/mol
+3) co2 ka molar qrwyaman -> 44 g/mol
+4) molo ki snkhya -> n = w / m
+
+kuestion xur ans
+
+kuestion 1) mol kise kvhje h? xawogaqro snkhya ka man likhie.
+ans) kisi pqarjh ki wh majra zisme utne hi kn hojye h zijne karbn-12 ke 12 gram me prmanu hojye h, ek mol kvhlaaji h. xawogaqro snkhya ka man 6.022 x 10^23 hoja h.
+
+kuestion 2) molar qrwyaman kya hoja h?
+ans) kisi pqarjh ke ek mol ke gram me wykt qrwyaman ko uska molar qrwyaman kvhje h. iska majrk g/mol hoja h.
+
+kuestion 3) 36 gram zl (h2o) me kitne mol honge?
+ans) zl ka molar qrwyaman 18 g/mol h. molo ki snkhya n = 36 / 18 = 2 mol honge.
+
+kuestion 4) molo ki snkhya gyaj krne ke qo mukhy sujr likhie.
+ans) 1) n = qiya gya qrwyaman / molar qrwyaman (w / m), 2) n = qiye gye kno ki snkhya / xawogaqro snkhya.

@@ -1,0 +1,41 @@
+python if else xur lup
+
+program me kisi shrt (condition) ke adhar pr nirnny lene ke liye `if`, `elif` xur `else` ka upyog hota h. zb `if` ke bad likhi shrt sct hoti h, to uske nice indent (car space aage) likha gya kod clta h. ydi phli shrt glt ho to `elif` (else if) ki shrt zanci zati h, xur sbhi shrten glt hone pr `else` wala hissa clta h. python me kod blok dikhane ke liye brikit ki zghh indent (space) xur `:` (koln) ka upyog hota h.
+
+ek hi kam ko bar-bar duhrane ke liye lup (loop) ka upyog kiya zata h. python me do mukhy lup hote h: `for` lup xur `while` lup. `for` lup ka upyog kisi nishcit ginti ya shrenni (`range()`) pr clne ke liye hota h—udahrn ke liye, `for i in range(5):` likhne pr `i` ka man `0` se `4` tk panc bar clta h.
+
+`while` lup tb tk lgaatar clta rhta h zb tk uski shrt sct rhti h. kisi lup ko bic me hi rokne ke liye `break` shbd ka upyog hota h, zbki kisi ek crn ko chorkr aage brhne ke liye `continue` ka upyog kiya zata h. lup ka upyog krne se kod chhota, saf xur tez bnta h.
+
+shbdarth
+indent : python me kod blok dikhane ke liye line ke shuru me chora gya space
+elif : phli shrt glt hone pr dusri shrt zancne wala shbd
+range(n) : `0` se `n - 1` tk ki snkhyaon ki shrenni bnane wala fnkshn
+while lup : shrt ke sct rhne tk bar-bar clne wala lup
+break : kisi lup ko turnt bic me rokne wala kmd
+
+rikt sthan bhriye
+1. python me kod blok dikhane ke liye line ke shuru me _______ (space) diya zata h. (indent)
+2. `if` ki phli shrt glt hone pr dusri shrt zancne ke liye _______ likhte h. (elif)
+3. `range(5)` fnkshn `0` se _______ tk ki snkhyaen bnata h. (4)
+4. kisi lup ko bic me hi turnt rokne ke liye _______ ka upyog hota h. (break)
+5. lup ke kisi ek crn ko chorkr xgle crn pr zane ke liye _______ likhte h. (continue)
+
+shhi milan kizie
+1. if -> phli shrt zancna
+2. else -> sbhi shrten glt hone pr clna
+3. range(3) -> 0, 1, 2
+4. break -> lup ko rokna
+5. continue -> xgle crn pr zana
+
+kuestion xur ans
+prshn 1: python me indent (indentation) ka kya mhtw h?
+uttr: python me kod blok (`if`, `for`, `while` ke xndr ka hissa) phhcanne ke liye indent (space) zruri hota h; glt indent dene pr erxr aati h.
+
+prshn 2: `for i in range(1, 5):` likhne pr kaun-kaun si snkhyaen print hongi?
+uttr: `range(1, 5)` me aakhri snkhya `5` shamil nhi hoti, isliye `1, 2, 3, 4` print hongi.
+
+prshn 3: `for` lup xur `while` lup me kya xntr h?
+uttr: `for` lup nishcit bar (zise `range` ya list ke xnusar) clta h, zbki `while` lup kisi shrt ke sct rhne tk clta rhta h.
+
+prshn 4: `break` xur `continue` me kya xntr h?
+uttr: `break` pure lup ko bnd krke bahar nikal deta h, zbki `continue` kewl us ek crn ko chorkr lup ka xgla crn clata h.

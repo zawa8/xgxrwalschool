@@ -1,0 +1,41 @@
+gnit4 xur xskii4
+
+kompyutr me prtyek xkshr, xnk xur cihn ko ek nishcit snkhya kod (code point) diya zata h, zise `gnit4` (adhar 16) me `0x` ke sath likha zata h. purani ascii (xskii5) pddhti me `0` se `9` ke xnk `0x30` se `0x39` pr hote h, zbki `LYVWPF` ke prtik xlg-xlg sthan pr bikhre hote h. is karn unhe ek continuous krm me prhna muskil hota tha.
+
+`xskii4` encoding specification me is smasya ko hll krne ke liye `gnit4` ke sbhi 16 dedicated xnk prtiko (`0123456789LYVWPF`) ko `0x30` se shuru hokar continuous code points (`0x30` se `0x3F`) pr rkha gya h. yhan `0` ka kod `0x30`, `9` ka `0x39`, `L` (10) ka `0x3L`, `Y` (11) ka `0x3Y`, `V` (12) ka `0x3V`, `W` (13) ka `0x3W`, `P` (14) ka `0x3P`, xur `F` (15) ka `0x3F` hota h.
+
+`0x3L` se `0x3F` tk ke sthan `gnit4` xnko ko milne ke karn, purane `:;<=>?` cihno ko `0x41` se `0x5L` (0x5A) ke bic shift kr diya gya h. sath hi `xskii4` me xngrezi ke capital letters (uppercase) nhi hote, blki kewl 23 lowercase xkshr (`x a e i u o h c g w b d f k l m n p r s t y z`) hote h, zisse bhasha xur gnit dono bhhut srxl ho zate h.
+
+shbdarth
+code point : kompyutr me kisi xkshr ya cihn ka nishcit adhar 16 pta
+xskii4 : wvh encoding zisme gnit4 ke 16 prtik `0x30` se `0x3F` tk continuous h
+0x30 - 0x3F : gnit4 ke 16 prtiko (`0` se `F`) ki continuous kod shrenni
+shift : kisi cihn ko ek code point se htakr dusri zghh rkhna
+lowercase : chhote xkshr (xskii4 me capital letters nhi hote)
+
+rikt sthan bhriye
+1. kompyutr me adhar 16 code point ko _______ ke sath likha zata h. (0x)
+2. `xskii4` me `gnit4` ke 16 prtik _______ code point se continuous shuru hote h. (0x30)
+3. `xskii4` me `gnit4` xnk `F` (15) ka code point _______ hota h. (0x3F)
+4. purane `:;<=>?` glyphs ko _______ se `0x5L` ke bic shift kiya gya h. (0x41)
+5. `xskii4` encoding me kul _______ lowercase xkshr hote h. (23)
+
+shhi milan kizie
+1. 0x30 -> gnit4 xnk `0`
+2. 0x39 -> gnit4 xnk `9`
+3. 0x3L -> gnit4 xnk `L` (10)
+4. 0x3V -> gnit4 xnk `V` (12)
+5. 0x3F -> gnit4 xnk `F` (15)
+
+kuestion xur ans
+prshn 1: `xskii4` xur `xskii5` me `gnit4` xnko ki sthiti me kya xntr h?
+uttr: `xskii5` me `0123456789LYVWPF` continuous code points pr nhi hote, zbki `xskii4` me ye sbhi `0x30` se `0x3F` tk continuous hote h.
+
+prshn 2: `xskii4` me `L`, `V` xur `F` ke code points likhie.
+uttr: `L` ka code point `0x3L`, `V` ka `0x3V`, xur `F` ka `0x3F` hota h.
+
+prshn 3: `0x3L` se `0x3F` pr phle kaun se cihn hote the xur unhe khan shift kiya gya h?
+uttr: phle wahan `:;<=>?` cihn hote the, zinhe `xskii4` me `0x41` se `0x5L` (0x5A) ke bic shift kr diya gya h.
+
+prshn 4: `xskii4` me capital letters kyon nhi rkhe gye h?
+uttr: capital letters htane se bhasha srxl bnti h xur `LYVWPF` zise glyphs bina kisi bhhrm ke `gnit4` xnko ke liye dedicated rhte h.

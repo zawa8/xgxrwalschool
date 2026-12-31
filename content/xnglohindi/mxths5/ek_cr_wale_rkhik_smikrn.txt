@@ -1,0 +1,41 @@
+ek cr wale rkhik smikrn
+
+bijgnij me hm snkhyaon ke sjhan pr xkshro zise x, y, z ka upyog krje h, zinhe cr kvje h. cr ka man sjhiji ke xnusar bqlja rvhja h, zvbki 2, 5, -7 zisi snkhyaon ko xcr kvje h kyonki inka man sjhir rvhja h. zvb qo bijiy wynzko ke bic brabri (=) ka cihvn lgaya zaja h, jo use smikrn kvje h. smikrn ke baye bhag ko l.h.s. (baya pksh) xur qaye bhag ko r.h.s. (qaya pksh) kvje h.
+
+aiesa smikrn zisme kewl ek hi cr ka upyog ho xur us cr ki xdhikjm ghaj 1 ho, use ek cr wala rkhik smikrn kvje h. uqahrn ke liye, 2x - 3 = 7 ek cr wala rkhik smikrn h, kyonki isme kewl ek cr x h xur x ki ghaj 1 h. lekin x^2 + 1 = 5 rkhik smikrn nhi h kyonki yhan cr ki ghaj 2 h.
+
+smikrn ko hvl krne ka xrjvh h cr ka wvh man gyaj krna ziske liye baya pksh xur qaya pksh brabr ho zaye. is man ko smikrn ka hvl ya mul kvje h. smikrn hvl krje smy pkshanjrn widhi ka upyog kiya zaja h, zisme kisi pq ko brabr (=) ke ek or se qusri or le zane pr uska cihvn bql zaja h: (+) ka (-), (-) ka (+), guna (x) ka bhag (/), xur bhag (/) ka guna (x) ho zaja h.
+
+shbqarjh
+cr : wvh rashi ziska man bqlja rvhja h, zise x, y, z
+xcr : wvh snkhya ziska man nishcij xur sjhir rvhja h
+smikrn : smja (=) ke cihvn wala ek bijiy kjvhn
+rkhik smikrn : wvh smikrn zisme cr ki xdhikjm ghaj 1 ho
+pkshanjrn : kisi pq ko smikrn ke ek pksh se qusre pksh me le zana
+
+rikj sjhan bhriye
+1. aiesa smikrn zisme cr ki xdhikjm ghaj _______ ho, rkhik smikrn kvlaja h. (1)
+2. smikrn me brabri (=) ke baye bhag ko _______ pksh kvje h. (baya)
+3. pkshanjrn krne pr (+) ka cihvn _______ me bql zaja h. (-)
+4. 3x = 12 me cr x ka man _______ hoga. (4)
+5. x + 5 = 9 me x = _______ hoga. (4)
+
+svi milan kizie
+1. x - 4 = 6 -> x = 10
+2. 2x = 14 -> x = 7
+3. x / 3 = 5 -> x = 15
+4. 3x + 1 = 10 -> x = 3
+5. x + 8 = 8 -> x = 0
+
+kuestion xur ans
+prshn 1: ek cr wala rkhik smikrn kise kvje h?
+ujjr: wvh smikrn zisme kewl ek cr ho xur us cr ki xdhikjm ghaj 1 ho, use ek cr wala rkhik smikrn kvje h.
+
+prshn 2: smikrn 2x - 3 = 7 ko hvl kizie.
+ujjr: -3 ka pkshanjrn qaye pksh me krne pr 2x = 7 + 3 = 10 hoga, fir x = 10 / 2 = 5 prapj hoga.
+
+prshn 3: yqi kisi snkhya ke jine me 5 zorne pr 20 prapj hoja h, jo wvh snkhya kya h?
+ujjr: mana snkhya x h, jo 3x + 5 = 20, 3x = 15, x = 15 / 3 = 5.
+
+prshn 4: kya y^2 + 3 = 12 ek rkhik smikrn h?
+ujjr: nhi, kyonki isme cr y ki ghaj 2 h, zvbki rkhik smikrn me cr ki ghaj 1 honi cahiye.

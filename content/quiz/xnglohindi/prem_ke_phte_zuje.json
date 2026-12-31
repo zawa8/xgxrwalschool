@@ -1,0 +1,112 @@
+[
+  {
+    "q": "prem ke phate zute path ke lekhk kaun hai?",
+    "options": [
+      "hrishnkr prsai",
+      "premcnd",
+      "kbiir",
+      "mhaqewi wrma"
+    ],
+    "answer": 0,
+    "why": "yh wyngy lekh hrishnkr prsai ne premcnd ki ek sadharn foto pr likha hai."
+  },
+  {
+    "q": "foto me premcnd kis ke sath baithe hai?",
+    "options": [
+      "xapni ptni ke sath",
+      "xapne mitr ke sath",
+      "xapne guru ke sath",
+      "xkele"
+    ],
+    "answer": 0,
+    "why": "foto me mhan kthanakar premcnd xapni ptni ke sath baithe hai."
+  },
+  {
+    "q": "foto me premcnd ke kis pair ka zuta phata hua tha?",
+    "options": [
+      "bae pair ka",
+      "dae pair ka",
+      "dono pairo ka",
+      "koi zuta nhi phata tha"
+    ],
+    "answer": 0,
+    "why": "foto me premcnd ke bae pair ka zuta phata hua tha zisse ungli bahr dikh rhi thi."
+  },
+  {
+    "q": "phate zute me se premcnd ke pair ka kaun sa hissa bahr dikh rha tha?",
+    "options": [
+      "ungli",
+      "xngutha",
+      "erri",
+      "takhna"
+    ],
+    "answer": 0,
+    "why": "bae pair ke phate zute me se unki ungli bahr dikh rhi thi."
+  },
+  {
+    "q": "premcnd kis ciz ki duniya se bilkul dur the?",
+    "options": [
+      "dikhawe ki duniya se",
+      "sahity ki duniya se",
+      "gaw ki duniya se",
+      "kitabo ki duniya se"
+    ],
+    "answer": 0,
+    "why": "premcnd dikhawe se bilkul dur the, we zaise xndr se the waise hi bahr se dikhte the."
+  },
+  {
+    "q": "aazkl ke log foto khicwane ke lie kya krte hai?",
+    "options": [
+      "dusro se kpde xur zute tk mang lete hai",
+      "phate kpde phnte hai",
+      "foto nhi khicwate",
+      "bazar bnd kr dete hai"
+    ],
+    "answer": 0,
+    "why": "lekhk khte hai ki aazkl ke log dikhawe ke lie dusro se kpde, zute xur ghddi tk mang lete hai."
+  },
+  {
+    "q": "lekhk ke xnusar premcnd ka zuta kaise phata hoga?",
+    "options": [
+      "smaz ki buraiyo xur xnyay pr thokre mar mar kr",
+      "tez daudne se",
+      "barish me bhigne se",
+      "khelne se"
+    ],
+    "answer": 0,
+    "why": "smaz ki kuritiyo xur xnyay ke khilaf snghrsh krte hue premcnd ka zuta phat gya hoga."
+  },
+  {
+    "q": "premcnd ne kis ciz se kbhi smzhota nhi kiya?",
+    "options": [
+      "xapne usulo xur sccai se",
+      "xapne pddosiyo se",
+      "dukanqar se",
+      "mitro se"
+    ],
+    "answer": 0,
+    "why": "premcnd ne xapne usulo xur sccai se kbhi smzhota nhi kiya."
+  },
+  {
+    "q": "kthanakar shbd ka kya xrth hai?",
+    "options": [
+      "khani likhne wala",
+      "gana gane wala",
+      "citr bnane wala",
+      "kheti krne wala"
+    ],
+    "answer": 0,
+    "why": "khani ya ktha likhne wale lekhk ko kthanakar khte hai."
+  },
+  {
+    "q": "is path se hme kya shiksha milti hai?",
+    "options": [
+      "dikhawa chodd kr sadgi, imandari xur usulo pr tike rvhna cahie",
+      "hmesha dikhawa krna cahie",
+      "dusro se cize mang kr phnni cahie",
+      "sccai chupani cahie"
+    ],
+    "answer": 0,
+    "why": "yh path hme sadgi, sccai xur swabhiman ka mhtw sikhata hai."
+  }
+]

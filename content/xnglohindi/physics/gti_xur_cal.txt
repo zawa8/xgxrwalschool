@@ -1,0 +1,52 @@
+gti xur cal
+
+zb koi wstu smy ke sath xpni sjhiji bdlji h, jo kvhje h ki wstu gti me h. yqi wstu ki sjhiji smy ke sath nhi bdlji, jo wh wiram xwsjha me kvhlaaji h.
+
+kisi wstu dwara jyy ki gyi kul rasje ki lmbai ko quri kvhje h. quri ek xqish rashi h xur iska S.I. majrk mitr (m) hoja h. prarambhik xur xnjim binqu ke bic ki nyunjm siqhi quri ko wisjhapn kvhje h. wisjhapn ek sqish rashi h xur yh shuny bhi ho skja h.
+
+prji ekank smy me jyy ki gyi quri ko cal kvhje h (cal = quri / smy). kisi nishcit qisha me cal ko weg kvhje h (weg = wisjhapn / smy). qono ka S.I. majrk mitr prji seknd (m/s) hoja h.
+
+weg me priwrjn ki qr ko jwrn kvhje h (jwrn = weg me priwrjn / smy). jwrn ka S.I. majrk mitr prji wrg seknd (m/s^2) hoja h.
+
+shbqarjh
+
+quri : kul jyy ki gyi lmbai
+wisjhapn : prarambhik xur xnjim binqu ke bic ki nyunjm quri
+cal : prji ekank smy me jyy ki gyi quri
+weg : nishcit qisha me cal
+jwrn : weg me priwrjn ki qr
+
+rikj sjhan bhriye (svayja shbq : weg, mitr, jwrn, shuny)
+
+1) quri ka S.I. majrk ____ hoja h.
+ans) mitr
+
+2) waps prarambhik binqu pr loutne pr wisjhapn ____ ho zaja h.
+ans) shuny
+
+3) nishcit qisha me kisi wstu ki cal ko ____ kvhje h.
+ans) weg
+
+4) weg me priwrjn ki qr ko ____ kvhje h.
+ans) jwrn
+
+svi milan kizie
+
+1) quri -> xqish rashi
+2) wisjhapn -> sqish rashi
+3) cal ka majrk -> m/s
+4) jwrn ka majrk -> m/s^2
+
+kuestion xur ans
+
+kuestion 1) quri xur wisjhapn me qo mukhy xnjr likhie.
+ans) quri kul jyy ki gyi lmbai h xur yh xqish rashi h, zbki wisjhapn prarambhik w xnjim binqu ke bic ki nyunjm quri h xur yh sqish rashi h.
+
+kuestion 2) cal xur weg me kya xnjr h?
+ans) prji ekank smy me jyy ki gyi quri ko cal kvhje h (xqish), zbki nishcit qisha me prji ekank smy me hue wisjhapn ko weg kvhje h (sqish).
+
+kuestion 3) jwrn kise kvhje h? iska sujr xur majrk likhie.
+ans) weg me priwrjn ki qr ko jwrn kvhje h. jwrn (a) = (v - u) / t. iska S.I. majrk mitr prji wrg seknd (m/s^2) hoja h.
+
+kuestion 4) ek wstu 10 mitr jrizhya wale wrjj ka ek pura ckkr lgati h, jo uska wisjhapn kijna hoga?
+ans) ek pura ckkr lgane pr wstu waps xpne prarambhik binqu pr lout xati h, islie uska wisjhapn shuny (0) hoga.

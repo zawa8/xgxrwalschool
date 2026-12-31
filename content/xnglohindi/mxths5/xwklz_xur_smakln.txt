@@ -1,0 +1,56 @@
+xwklz xur smakln
+
+kln (kelkyuls) ucca gnit ki wh shakha h zisme priwrjn ki qr xur sncijr rashi ka xqhhyyn kiya zaja h. iske qo mukhy bhag hojye h : xwkln xur smakln.
+
+kisi fln f(x) ke x ke sapeksh priwrjn ki qr ko uska xwklz kvhje h, zise dy/dx ya f'(x) se qrshaje h. zyamiy rup se xwklz kisi wkr ke kisi binqu pr sprsh rekha ki dhal (prwnja) ko wykt krja h.
+
+pramukh xwkln sujr :
+1) d/dx (x^n) = n x^(n-1)
+2) d/dx (sin x) = cos x
+3) d/dx (cos x) = -sin x
+4) d/dx (e^x) = e^x
+5) kisi xcr (k) ka xwklz sdaiv shuny (0) hoja h.
+
+smakln (intigreshn) xwkln ki wyujkrm (ulti) prikriya h. iska upyog wkro ke nice ka kshejrfl xur xayjn gyaj krne me kiya zaja h. intigrl x^n dx = x^(n+1)/(n+1) + c hoja h.
+
+shbqarjh
+
+xwklz : priwrjn ki qr
+smakln : xwkln ki wyujkrm prikriya
+sprsh rekha : wkr ko ek binqu pr chune wali rekha
+xcr : sjhir snkhya
+
+rikj sjhan bhriye (svayja shbq : wyujkrm, shuny, cos x, dhal)
+
+1) kisi xcr rashi ka xwklz sdaiv ____ hoja h.
+ans) shuny
+
+2) xwklz kisi wkr ki sprsh rekha ki ____ bjaaja h.
+ans) dhal
+
+3) sin x ka x के sapeksh xwklz ____ hoja h.
+ans) cos x
+
+4) smakln xwkln ki ____ prikriya h.
+ans) wyujkrm
+
+svi milan kizie
+
+1) d/dx (x^n) -> n x^(n-1)
+2) d/dx (e^x) -> e^x
+3) d/dx (cos x) -> -sin x
+4) smakln -> xwkln ki ulti prikriya
+
+kuestion xur ans
+
+kuestion 1) xwklz ka zyamiy xrth kya hoja h?
+ans) kisi fln ke wkr ke kisi binqu pr khici gyi sprsh rekha ki dhal (prwnja) us binqu pr fln ke xwklz ke brabr hoji h.
+
+kuestion 2) y = x^3 + 5x + 7 ka x ke sapeksh xwklz gyaj kizie.
+ans) dy/dx = 3x^2 + 5 + 0 = 3x^2 + 5 hoga.
+
+kuestion 3) smakln kise kvhje h xur iska ek mukhy upyog likhie.
+ans) xwkln ki wyujkrm prikriya ko smakln kvhje h. iska mukhy upyog wkro se ghire kshejr ka kshejrfl gyaj krne me hoja h.
+
+kuestion 4) xnishcit smakln me smakln niyjank (c) kyo zoda zaja h?
+ans) kyoki kisi xcr (c) ka xwklz shuny hoja h, islie smakln krne pr mool xcr ko wykt krne ke lie c zoda zaja h.

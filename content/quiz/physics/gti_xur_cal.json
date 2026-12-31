@@ -1,0 +1,112 @@
+[
+  {
+    "q": "kisi wstu dwara ty ki gyi kul raste ki lmbai ko kya khte hai?",
+    "options": [
+      "duri",
+      "wisthapn",
+      "twrn",
+      "bl"
+    ],
+    "answer": 0,
+    "why": "kisi wstu dwara ty ki gyi kul path ki lmbai ko duri khte hai."
+  },
+  {
+    "q": "prarambhik xur xntim bindu ke bic ki nyuntm sidhi duri ko kya khte hai?",
+    "options": [
+      "wisthapn",
+      "duri",
+      "cal",
+      "smy"
+    ],
+    "answer": 0,
+    "why": "prarambhik xur xntim bindu ke bic ki nyuntm duri ko wisthapn khte hai."
+  },
+  {
+    "q": "duri xur wisthapn ka S.I. matrk kya hota hai?",
+    "options": [
+      "mitr",
+      "seknd",
+      "kilogram",
+      "nyutn"
+    ],
+    "answer": 0,
+    "why": "duri xur wisthapn dono ka S.I. matrk mitr (m) hota hai."
+  },
+  {
+    "q": "prti ekank smy me ty ki gyi duri ko kya khte hai?",
+    "options": [
+      "cal",
+      "twrn",
+      "dab",
+      "urza"
+    ],
+    "answer": 0,
+    "why": "cal = duri / smy hota hai xur yh ek xdish rashi hai."
+  },
+  {
+    "q": "nishcit disha me kisi wstu ki cal ko kya khte hai?",
+    "options": [
+      "weg",
+      "duri",
+      "bhar",
+      "kary"
+    ],
+    "answer": 0,
+    "why": "nishcit disha me cal ko weg (wisthapn / smy) khte hai."
+  },
+  {
+    "q": "weg me priwrtn ki dr ko kya khte hai?",
+    "options": [
+      "twrn",
+      "cal",
+      "duri",
+      "bl"
+    ],
+    "answer": 0,
+    "why": "prti ekank smy me weg me hone wale priwrtn ko twrn khte hai."
+  },
+  {
+    "q": "twrn ka S.I. matrk kya hota hai?",
+    "options": [
+      "m/s^2",
+      "m/s",
+      "mitr",
+      "seknd"
+    ],
+    "answer": 0,
+    "why": "twrn ka S.I. matrk mitr prti wrg seknd (m/s^2) hota hai."
+  },
+  {
+    "q": "inme se kaun si ek xdish rashi hai?",
+    "options": [
+      "duri",
+      "wisthapn",
+      "weg",
+      "twrn"
+    ],
+    "answer": 0,
+    "why": "duri me kevl priman hota hai disha nhi, islie yh xdish rashi hai."
+  },
+  {
+    "q": "ek wstu 10 mitr trizhya wale wrtt ka ek pura ckkr lgati hai to uska wisthapn kitna hoga?",
+    "options": [
+      "shuny (0)",
+      "10 mitr",
+      "20 mitr",
+      "62.8 mitr"
+    ],
+    "answer": 0,
+    "why": "ek pura ckkr lgane pr wstu waps prarambhik bindu pr lout aati hai, islie wisthapn shuny hota hai."
+  },
+  {
+    "q": "cal ka sutr kya hai?",
+    "options": [
+      "cal = duri / smy",
+      "cal = duri x smy",
+      "cal = smy / duri",
+      "cal = duri + smy"
+    ],
+    "answer": 0,
+    "why": "prti ekank smy me ty ki gyi duri ko cal khte hai (cal = duri / smy)."
+  }
+]

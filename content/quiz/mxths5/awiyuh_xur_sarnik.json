@@ -1,0 +1,112 @@
+[
+  {
+    "q": "snkhyaon ya flno ke aaytakr krm-winyas ko kya khte hai?",
+    "options": [
+      "awiyuh (metriks)",
+      "smuccy",
+      "bhuupad",
+      "sarnik"
+    ],
+    "answer": 0,
+    "why": "pnktiyo xur stmbho me snkhyaon ki aaytakr wywstha ko awiyuh khte hai."
+  },
+  {
+    "q": "yadi kisi awiyuh me m pnktiya xur n stmbh ho, to uski koti kya hogi?",
+    "options": [
+      "m x n",
+      "m + n",
+      "n x m",
+      "m / n"
+    ],
+    "answer": 0,
+    "why": "phle pnktiyo ki snkhya (m) xur phir stmbho ki snkhya (n) likh kr koti m x n btai zati hai."
+  },
+  {
+    "q": "zis awiyuh me pnktiyo xur stmbho ki snkhya brabr (m = n) hoti hai use kya khte hai?",
+    "options": [
+      "wrg awiyuh",
+      "pnkti awiyuh",
+      "stmbh awiyuh",
+      "shuny awiyuh"
+    ],
+    "answer": 0,
+    "why": "m = n hone pr awiyuh wrgakar bnta hai, islie ise wrg awiyuh khte hai."
+  },
+  {
+    "q": "kisi awiyuh ki pnktiyo xur stmbho ko xaps me bdlne pr kya prapt hota hai?",
+    "options": [
+      "priwrt awiyuh (a')",
+      "shuny awiyuh",
+      "ikahi awiyuh",
+      "sarnik"
+    ],
+    "answer": 0,
+    "why": "pnktiyo ko stmbho me xur stmbho ko pnktiyo me bdlne pr priwrt awiyuh bnta hai."
+  },
+  {
+    "q": "sarnik (diterminant) kevl kis prkar ke awiyuh ka nikala za skta hai?",
+    "options": [
+      "kevl wrg awiyuh ka",
+      "kisi bhi aaytakr awiyuh ka",
+      "kevl pnkti awiyuh ka",
+      "kevl stmbh awiyuh ka"
+    ],
+    "answer": 0,
+    "why": "sarnik kevl wrg awiyuh (m = n) se smbndhit ek xdwitiy snkhya hoti hai."
+  },
+  {
+    "q": "zis wrg awiyuh ke wikrn ke sbhi xwyw 1 xur baki sbhi xwyw 0 ho use kya khte hai?",
+    "options": [
+      "ttsmk awiyuh (i)",
+      "shuny awiyuh",
+      "pnkti awiyuh",
+      "stmbh awiyuh"
+    ],
+    "answer": 0,
+    "why": "mukhy wikrn pr 1 xur xny sthanon pr 0 rkhne wale wrg awiyuh ko ttsmk awiyuh (i) khte hai."
+  },
+  {
+    "q": "yadi kisi wrg awiyuh ke sarnik ka man shuny (|a| = 0) ho, to use kya khte hai?",
+    "options": [
+      "xwyutkrmniy awiyuh",
+      "wyutkrmniy awiyuh",
+      "ttsmk awiyuh",
+      "stmbh awiyuh"
+    ],
+    "answer": 0,
+    "why": "|a| = 0 hone pr awiyuh ka wyutkrm (a^-1) snbhw nhi hota, islie ise xwyutkrmniy khte hai."
+  },
+  {
+    "q": "kisi awiyuh me khddi (udhwadhr) rekhaon ko kya kha zata hai?",
+    "options": [
+      "stmbh",
+      "pnkti",
+      "wikrn",
+      "koti"
+    ],
+    "answer": 0,
+    "why": "udhwadhr rekhaon ko stmbh xur kshitiz rekhaon ko pnkti khte hai."
+  },
+  {
+    "q": "3 x 2 koti wale awiyuh me kul kitne xwyw honge?",
+    "options": [
+      "6",
+      "5",
+      "3",
+      "2"
+    ],
+    "answer": 0,
+    "why": "kul xwywo ki snkhya = m x n = 3 x 2 = 6 hoti hai."
+  },
+  {
+    "q": "kisi awiyuh ke priwrt ka punvh priwrt ((a')') lene pr kya milta hai?",
+    "options": [
+      "mool awiyuh a",
+      "shuny awiyuh",
+      "-a",
+      "ttsmk awiyuh"
+    ],
+    "answer": 0,
+    "why": "do bar pnkti xur stmbh bdlne pr waps mool awiyuh a prapt hota hai."
+  }
+]

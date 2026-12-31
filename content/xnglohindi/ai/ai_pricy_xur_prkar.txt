@@ -1,0 +1,41 @@
+ai pricy xur prkar
+
+artifishiyxll intelizens (ai) kompyutr wigyan ki wvh shakha h zisme mshinon ko insano ki trvh socne, sikhne xur nirnny lene ke yogy bnaya zata h. sadhharn program kewl phle se likhe gye niyamo pr kam krte h, zbki ai sistm data se khud sikhkr naye hal nikalte h. hmare mobail fon ka wois xsistent, skrin pr cehra phhcanne wala lok, xur bhasha xnuwad (translation) ai ke aam udahrn h.
+
+kshmta ke adhar pr ai ko mukhy rup se tin prkaro me banta zata h: nero ai (narrow ai), znrl ai (general ai), xur supr ai (super ai). nero ai kewl ek khas kam me mahir hota h—zise shtrnz khelna, mosm ki bhawishywani krna, ya kar clana. aaz duniya me upyog hone wale sbhi ai sistm nero ai hi h.
+
+znrl ai wvh kalpnik xwsthha h zhan mshin insano ki trvh hr trvh ka buddhimani wala kam kr skegi. ai ka upyog aaz swasthy (bimariyon ki zldi phhcan), kheti (fsl ki dekhbhal), shiksha (smart tutr), xur binking me saibr dhokhadhri rokne ke liye bhhut tezi se ho rha h.
+
+shbdarth
+ai : artifishiyxll intelizens, mshinon ki socne xur sikhne ki shkti
+nero ai : kewl ek hi khas kam krne me mahir ai sistm
+znrl ai : insano ke sman sbhi kam krne me skshm ai ki kalpna
+wois xsistent : bolne pr aadesh smzhne wala ai (zise siri ya xleksa)
+data : ai ko sikhane ke liye di gyi zankari, tswwiren ya xnk
+
+rikt sthan bhriye
+1. mshinon ko insano ki trvh socne xur sikhne ke yogy bnana _______ khhlata h. (ai)
+2. aaz upyog hone wale sbhi ai sistm _______ ai ki shrenni me aate h. (nero)
+3. insano ke sman hr kam krne wali kalpnik ai ko _______ ai khhte h. (znrl)
+4. bolne pr hmare aadesh smzhne wale ai sistm ko _______ khhte h. (wois xsistent)
+5. ai sistm ko sikhane ke liye bhhut sare _______ ki aawshykta hoti h. (data)
+
+shhi milan kizie
+1. nero ai -> ek khas kam me mahir
+2. znrl ai -> insano zisi puri buddhimani
+3. fesh lok -> cehra phhcanne wala ai
+4. swasthy -> bimariyon ki zldi zanc
+5. binking -> dhokhadhri (fraud) rokna
+
+kuestion xur ans
+prshn 1: artifishiyxll intelizens (ai) kise khhte h?
+uttr: kompyutr wigyan ki wvh shakha zisme mshinon ko insano ki trvh sikhne, smzhne xur nirnny lene ke yogy bnaya zata h, use ai khhte h.
+
+prshn 2: nero ai (narrow ai) xur znrl ai (general ai) me kya xntr h?
+uttr: nero ai kewl ek hi khas kam (zise khel ya xnuwad) kr skta h, zbki znrl ai insano ki trvh hr trvh ke kam krne ki kalpna h.
+
+prshn 3: hmare rozmrra ke ziwn me ai ke koi tin udahrn likhie.
+uttr: mobail ka fesh lok, wois xsistent, xur bhasha xnuwad (translation) rozmrra ke ai ke tin udahrn h.
+
+prshn 4: kheti xur swasthy ke kshetr me ai kis trvh mdd kr rha h?
+uttr: swasthy me ai x-ray dekhkr bimari ki zldi phhcan krta h, xur kheti me miti w mosm ki zankari dekr fsl bcata h.

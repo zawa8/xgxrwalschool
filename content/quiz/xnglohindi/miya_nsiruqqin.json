@@ -1,0 +1,112 @@
+[
+  {
+    "q": "miya nsiruddin path ki lekhika kaun hai?",
+    "options": [
+      "krishna sobti",
+      "mhaqewi wrma",
+      "subhdra kumari cauhan",
+      "mnnu bhndari"
+    ],
+    "answer": 0,
+    "why": "is shbdcitr ki lekhika prasiddh sahitykar krishna sobti hai."
+  },
+  {
+    "q": "miya nsiruddin ki dukan kha sthit thi?",
+    "options": [
+      "zama mszid ke pas mtiya mhl ilake me",
+      "lal kile ke xndr",
+      "candni cauk me",
+      "india get ke pas"
+    ],
+    "answer": 0,
+    "why": "lekhika dophr me zama mszid ke pas mtiya mhl ilake se guzr rhi thi."
+  },
+  {
+    "q": "miya nsiruddin kis kam ke lie mshhur the?",
+    "options": [
+      "chppn prkar ki rotiya bnane ke lie",
+      "mithai bnane ke lie",
+      "kpde silne ke lie",
+      "lkddi ke khilaune bnane ke lie"
+    ],
+    "answer": 0,
+    "why": "miya nsiruddin chppn prkar ki rotiya bnane wale khandani nanbai ke rup me mshhur the."
+  },
+  {
+    "q": "nanbai shbd ka kya xrth hai?",
+    "options": [
+      "trvh trvh ki rotiya bna kr becne wala",
+      "mithai becne wala",
+      "sabzi becne wala",
+      "dudh becne wala"
+    ],
+    "answer": 0,
+    "why": "tndur me trvh trvh ki rotiya bna kr becne wale karigr ko nanbai khte hai."
+  },
+  {
+    "q": "miya nsiruddin ne nanbai ka hunr kis se sikha tha?",
+    "options": [
+      "xapne walid miya brkt shahi se",
+      "xapne dost se",
+      "ek किताब se",
+      "shhr ke bazar se"
+    ],
+    "answer": 0,
+    "why": "unhone btaya ki yh khandani hunr unhone xapne walid miya brkt shahi se sikha hai."
+  },
+  {
+    "q": "miya nsiruddin ne xapne kam ki shuruat kaise ki thi?",
+    "options": [
+      "brtn dhone xur bhtthi zlane se",
+      "sidhe malik bn kr",
+      "rotiya bec kr",
+      "hisab likh kr"
+    ],
+    "answer": 0,
+    "why": "unhone phle brtn dhone xur bhtthi zlane zaise chote kam krke hunr sikha tha."
+  },
+  {
+    "q": "miya nsiruddin ke xnusar koi bhi hunr kaise xata hai?",
+    "options": [
+      "kddi mehnt xur xabhyas se",
+      "sirf bato se",
+      "paisa khrc krne se",
+      "als krne se"
+    ],
+    "answer": 0,
+    "why": "miya ka manna tha ki ilm ya hunr sirf bato se nhi blki kddi mehnt xur xabhyas se xata hai."
+  },
+  {
+    "q": "aazkl ke logo me miya nsiruddin ko kya bdlaw dikhai deta hai?",
+    "options": [
+      "logo ke pas khane ka swad prkhne ka smy nhi bca hai",
+      "log bhut zyada rotiya khate hai",
+      "log khud rotiya bnate hai",
+      "bazar bnd rvhje hai"
+    ],
+    "answer": 0,
+    "why": "unhe dukh tha ki aazkl log khane ke xsli swad ki kdr krna bhulte zaa rhe hai."
+  },
+  {
+    "q": "walid shbd ka kya xrth hai?",
+    "options": [
+      "pita",
+      "bhai",
+      "caca",
+      "dada"
+    ],
+    "answer": 0,
+    "why": "urdu xur hindi sahity me walid ka xrth pita hota hai."
+  },
+  {
+    "q": "is path se hme kya shiksha milti hai?",
+    "options": [
+      "xapne kam ke prti smman, lgn xur caritr ki mhtwa rkhni cahie",
+      "chote kam nhi krne cahie",
+      "bina xabhyas ke kam krna cahie",
+      "karigri ko bhul zana cahie"
+    ],
+    "answer": 0,
+    "why": "miya nsiruddin ka ziwon xapne hunr ke prti smrpn xur swabhiman sikhata hai."
+  }
+]

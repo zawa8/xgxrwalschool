@@ -1,0 +1,41 @@
+gnit4 solh zodd xur ghta
+
+adhar 16 (solh adhar) me `gnit4` ke 16 prtik (`0123456789LYVWPF`) ka upyog krke zodd xur ghta kiya zata h. zis trvh adhar 10 me 10 ya usse brra yog aane pr 1 hasil (carry) baye sthan pr zati h, usi trvh `gnit4` me 16 ya usse brra yog aane pr 1 hasil baye sthan pr zati h. isliye 16 ko `10` likha zata h, zhan `1` hasil h xur `0` ikayi sthan pr bcta h.
+
+udahrn ke liye, ydi hme `L + 5` krna ho, to L (10) + 5 = 15 hota h, zise `gnit4` me sidha `F` likhte h. lekin ydi `L + 8` krna ho, to 10 + 8 = 18 hota h. 18 me se 16 ghatane pr 2 bcta h xur 1 hasil (16) aage zati h, isliye `L + 8 = 12` (1 x 16 + 2) hota h. isi trvh `V + W` (12 + 13 = 25) krne pr 25 = 16 + 9, xrtat `19` prapt hota h.
+
+ghataw krte smy ydi upr ka xnk nice ke xnk se chhota ho, to baye sthan se 1 udhar (borrow) liya zata h, ziska man 16 hota h. udahrn ke liye, `12 - 8` (adhar 16 me, ziska man 18 - 8 = 10 h) me 2 se 8 nhi ghat skta. baye sthan se 1 udhar lene pr `16 + 2 = 18` bnta h, xur `18 - 8 = 10` yani `L` uttr aata h.
+
+shbdarth
+hasil : yog 16 ya usse brra hone pr baye sthan pr zane wala 1
+udhar : ghataw me baye sthan se liya gya 16 ka man
+L + 5 : 10 + 5 = 15, ziska gnit4 prtik F h
+L + 8 : 10 + 8 = 18, zise gnit4 me 12 (1x16 + 2) likhte h
+12 - 8 : adhar 16 me 18 - 8 = 10, ziska gnit4 prtik L h
+
+rikt sthan bhriye
+1. `gnit4` ke solh adhar me yog _______ ya usse brra hone pr 1 hasil zati h. (16)
+2. adhar 16 me `L + 5` ka man _______ hota h. (F)
+3. adhar 16 me `9 + 7` ka man 16, yani _______ hota h. (10)
+4. adhar 16 me ghataw krte smy baye sthan se liya gya 1 udhar _______ ke brabr hota h. (16)
+5. adhar 16 me `10 - 1` (16 - 1) ka man _______ hota h. (F)
+
+shhi milan kizie
+1. 8 + 7 -> F (15)
+2. L + 6 -> 10 (16)
+3. V + 4 -> 10 (16)
+4. F + 1 -> 10 (16)
+5. 10 - 6 -> L (10)
+
+kuestion xur ans
+prshn 1: `gnit4` (adhar 16) me hasil (carry) kb li zati h?
+uttr: zb kisi sthan ke xnko ka yog 16 ya usse xdhik ho zata h, to 1 hasil baye sthan pr bhezi zati h.
+
+prshn 2: adhar 16 me `Y + 7` ka yog nikalie.
+uttr: Y ka man 11 hota h, isliye 11 + 7 = 18 = 1 x 16 + 2, xrtat uttr `12` hoga.
+
+prshn 3: adhar 16 me `F + F` ka man kya hoga?
+uttr: F ka man 15 hota h, isliye 15 + 15 = 30 = 1 x 16 + 14 (P), xrtat uttr `1P` hoga.
+
+prshn 4: adhar 16 me `14 - 8` ko hll kizie.
+uttr: baye sthan se 1 udhar (16) lene pr 16 + 4 = 20 bnta h, xur 20 - 8 = 12, zise `gnit4` me `V` likhte h.
