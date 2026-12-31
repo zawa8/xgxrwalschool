@@ -1,0 +1,41 @@
+gnit4 zodd xur ghta
+
+gnit4 pddhti me hath ki car ungliyon (ikayi) xur ek xnguthe (5) ki mdd se zodd xur ghta bhhut tezi se kiya zata h. zodd krne ke liye hm ungliyon ko kholte h, xur ghta krne ke liye ungliyon ko bnd krte h. daya hath ikayi (0 se 9) ko drshata h, zbki baya hath dhai (10, 20, 30... 90) ko drshata h. is trvh dono hatho se hm 0 se 99 tk ki ginti xur hisab bina kagz-klm ke kr skte h.
+
+udahrn ke liye, ydi hme 2 + 6 krna ho, to phle daye hath ki 2 ungliyan kholenge. fir 6 zoddne ke liye ek xngutha (5) xur ek ungli (1) xur kholenge. xbh hath pr 1 xngutha xur 3 ungliyan khuli h, ziska man 5 + 3 = 8 hota h. isi trvh 9 - 4 krne ke liye 9 (xngutha + 4 ungliyan) me se 4 ungliyan bnd kr dene pr kewl xngutha (5) bcta h.
+
+gnit4 ke 16 xnk prtik (`0123456789LYVWPF`) sidhe 4-bit nibble (`0000` se `1111`) ke sath map hote h. prtyek 4-bit nibble ek `gnit4` xnk ko drshata h: `0000` = 0, `0001` = 1, `0010` = 2, `0011` = 3, `0100` = 4, `0101` = 5, `0110` = 6, `0111` = 7, `1000` = 8, `1001` = 9, `1010` = L (10), `1011` = Y (11), `1100` = V (12), `1101` = W (13), `1110` = P (14), xur `1111` = F (15). is trvh ek byte (8 bit) do `gnit4` prtiko se likha zata h.
+
+shbdarth
+zodd : ungliyon ko kholkr snkhya brhana
+ghta : ungliyon ko bnd krke snkhya km krna
+nibble : car bits (4-bit) ka smuh zo ek gnit4 xnk (0 se F) bnata h
+byte : aath bits (8-bit) ya do nibble ka smuh
+mitr xnk : we do xnk zinka yog 5 ya 10 hota h
+
+rikt sthan bhriye
+1. gnit4 me zodd krne ke liye ungliyon ko _______ zata h. (khola)
+2. gnit4 me ghta krne ke liye ungliyon ko _______ zata h. (bnd kiya)
+3. ek 4-bit _______ ek gnit4 xnk (0 se F) ko drshata h. (nibble)
+4. nibble `1100` ka gnit4 prtik _______ (12) hota h. (V)
+5. nibble `1111` ka gnit4 prtik _______ (15) hota h. (F)
+
+shhi milan kizie
+1. 1010 (10) -> L
+2. 1011 (11) -> Y
+3. 1100 (12) -> V
+4. 1101 (13) -> W
+5. 1110 (14) xur 1111 (15) -> P xur F
+
+kuestion xur ans
+prshn 1: gnit4 me daya xur baya hath kya drshate h?
+uttr: daya hath ikayi (0 se 9) ko xur baya hath dhai (10 se 90) ko drshata h.
+
+prshn 2: nibble kya hota h xur gnit4 se iska kya smbndh h?
+uttr: car bits (4-bit) ke smuh ko nibble khhte h, xur hr 4-bit nibble (`0000` se `1111`) ek gnit4 xnk (`0` se `F`) ko drshata h.
+
+prshn 3: `1010` xur `1100` nibble ke gnit4 prtik likhie.
+uttr: `1010` (8+2 = 10) ka prtik L h, xur `1100` (8+4 = 12) ka prtik V h.
+
+prshn 4: ek byte me kitne nibble xur kitne gnit4 xnk hote h?
+uttr: ek byte (8 bit) me do 4-bit nibble hote h, isliye ise do gnit4 xnko se likha zata h.
