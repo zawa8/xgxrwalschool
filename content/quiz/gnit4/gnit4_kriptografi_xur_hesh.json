@@ -1,0 +1,112 @@
+[
+  {
+    "q": "sha-256 hesh xlgoritm kisi bhi data se kitne bits ka hesh bnata h?",
+    "options": [
+      "256 bits",
+      "64 bits",
+      "128 bits",
+      "512 bits"
+    ],
+    "answer": 0,
+    "why": "sha-256 ka outpt 256 bits (32 bytes) ka hota h."
+  },
+  {
+    "q": "256-bit ke sha-256 hesh ko kul kitne `gnit4` xnko me likha zata h?",
+    "options": [
+      "64 gnit4 xnk",
+      "32 gnit4 xnk",
+      "128 gnit4 xnk",
+      "16 gnit4 xnk"
+    ],
+    "answer": 0,
+    "why": "prtyek gnit4 xnk 4 bits drshata h, isliye 256 / 4 = 64 gnit4 xnk hote h."
+  },
+  {
+    "q": "mool data me ek bit bdlne pr pure `gnit4` hesh kod ka bdl zana kya khhlata h?",
+    "options": [
+      "avalanche effect",
+      "bit shift",
+      "tuus kompliment",
+      "masking"
+    ],
+    "answer": 0,
+    "why": "input me mamuli bdlaw krne pr outpt hesh ka puri trvh bdl zana avalanche effect khhlata h."
+  },
+  {
+    "q": "websait kompyutr me paswrd ko sidha likhne ke bzay uska hesh kyon store krte h?",
+    "options": [
+      "hesh se waps asli paswrd nhi nikala za skta",
+      "hesh se paswrd chhota ho zata h",
+      "hesh bina kunzi ke khul zata h",
+      "hesh me kewl 0 xur 1 hote h"
+    ],
+    "answer": 0,
+    "why": "kriptografik hesh ek-trfa (one-way) kriya h, zisse asli paswrd surkshit rhta h."
+  },
+  {
+    "q": "128-bit hesh (md5) ko likhne ke liye kitne `gnit4` xnko ki zrrurt hoti h?",
+    "options": [
+      "32 gnit4 xnk",
+      "64 gnit4 xnk",
+      "16 gnit4 xnk",
+      "40 gnit4 xnk"
+    ],
+    "answer": 0,
+    "why": "128 / 4 = 32 gnit4 xnk hote h."
+  },
+  {
+    "q": "512-bit hesh (sha-512) me kul kitne `gnit4` xnk hote h?",
+    "options": [
+      "128 gnit4 xnk",
+      "64 gnit4 xnk",
+      "32 gnit4 xnk",
+      "256 gnit4 xnk"
+    ],
+    "answer": 0,
+    "why": "512 / 4 = 128 gnit4 xnk hote h."
+  },
+  {
+    "q": "xor cipher me mool byte `M` ko kunzi `K` se do bar xor krne pr `(M ^ K) ^ K` kya milta h?",
+    "options": [
+      "M (asli data)",
+      "0",
+      "K",
+      "FF"
+    ],
+    "answer": 0,
+    "why": "kisi bhi snkhya ko ek hi kunzi se do bar xor krne pr waps mool snkhya M prapt hoti h."
+  },
+  {
+    "q": "`gnit4` me `5L ^ 3P` (`0101 1010 ^ 0011 1110`) ka uttr kya hota h?",
+    "options": [
+      "64",
+      "FF",
+      "80",
+      "1L"
+    ],
+    "answer": 0,
+    "why": "`0101 ^ 0011 = 0110` (6) xur `1010 ^ 1110 = 0100` (4), milakr 64 bnta h."
+  },
+  {
+    "q": "`gnit4` me `L5 ^ 5L` ka xor man kya hoga?",
+    "options": [
+      "FF",
+      "00",
+      "LL",
+      "55"
+    ],
+    "answer": 0,
+    "why": "`1010 ^ 0101 = 1111` (F) xur `0101 ^ 1010 = 1111` (F), isliye FF prapt hota h."
+  },
+  {
+    "q": "160-bit hesh (sha-1) me kul kitne `gnit4` xnk hote h?",
+    "options": [
+      "40 gnit4 xnk",
+      "32 gnit4 xnk",
+      "64 gnit4 xnk",
+      "20 gnit4 xnk"
+    ],
+    "answer": 0,
+    "why": "160 / 4 = 40 gnit4 xnk hote h."
+  }
+]
