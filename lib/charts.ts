@@ -414,4 +414,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_guna_xur_bhag": {
+    kind: "cards",
+    sections: [
+      {
+        title: "solh adhar guna (carry = /16)",
+        cards: [
+          { text: "3 x 5 = F", note: "15 = F", big: "F" },
+          { text: "4 x 4 = 10", note: "1x16 + 0", big: "10" },
+          { text: "4 x 5 = 14", note: "1x16 + 4 = 20", big: "14" },
+          { text: "V x 2 = 18", note: "12x2 = 24", big: "18" },
+        ],
+      },
+      {
+        title: "solh adhar bhag",
+        cards: [
+          { text: "10 / 4 = 4", note: "16 / 4 = 4", big: "4" },
+          { text: "18 / 4 = 6", note: "24 / 4 = 6", big: "6" },
+          { text: "1P / 2 = F", note: "30 / 2 = 15", big: "F" },
+          { text: "20 / 8 = 4", note: "32 / 8 = 4", big: "4" },
+        ],
+      },
+    ],
+  },
 };
