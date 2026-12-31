@@ -391,4 +391,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_solh_zodd_xur_ghta": {
+    kind: "cards",
+    sections: [
+      {
+        title: "solh adhar zodd (carry = 16)",
+        cards: [
+          { text: "L + 5 = F", note: "10 + 5 = 15", big: "F" },
+          { text: "L + 6 = 10", note: "10 + 6 = 16", big: "10" },
+          { text: "L + 8 = 12", note: "16 + 2 = 18", big: "12" },
+          { text: "F + F = 1P", note: "16 + 14 = 30", big: "1P" },
+        ],
+      },
+      {
+        title: "solh adhar ghta (borrow = 16)",
+        cards: [
+          { text: "10 - 1 = F", note: "16 - 1 = 15", big: "F" },
+          { text: "10 - 6 = L", note: "16 - 6 = 10", big: "L" },
+          { text: "12 - 8 = L", note: "18 - 8 = 10", big: "L" },
+          { text: "14 - 8 = V", note: "20 - 8 = 12", big: "V" },
+        ],
+      },
+    ],
+  },
 };
