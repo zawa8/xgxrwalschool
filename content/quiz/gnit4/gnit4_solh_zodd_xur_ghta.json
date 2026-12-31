@@ -1,0 +1,112 @@
+[
+  {
+    "q": "gnit4 (adhar 16) me kisi sthan ka yog kitna ya usse brra hone pr 1 hasil (carry) zati h?",
+    "options": [
+      "16",
+      "10",
+      "8",
+      "15"
+    ],
+    "answer": 0,
+    "why": "solh adhar me yog 16 ya usse brra hone pr 1 hasil baye sthan pr zati h."
+  },
+  {
+    "q": "adhar 16 me `L + 5` ka man kya hota h?",
+    "options": [
+      "F",
+      "15",
+      "10",
+      "P"
+    ],
+    "answer": 0,
+    "why": "L (10) + 5 = 15, zise gnit4 me F likhte h."
+  },
+  {
+    "q": "adhar 16 me `9 + 7` ka yog kitna hoga?",
+    "options": [
+      "10",
+      "16",
+      "F",
+      "11"
+    ],
+    "answer": 0,
+    "why": "9 + 7 = 16, zise adhar 16 me 10 (1 x 16 + 0) likhte h."
+  },
+  {
+    "q": "adhar 16 me `L + 8` ka man kya hota h?",
+    "options": [
+      "12",
+      "18",
+      "1L",
+      "1V"
+    ],
+    "answer": 0,
+    "why": "10 + 8 = 18 = 1 x 16 + 2, xth gnit4 me 12 likha zata h."
+  },
+  {
+    "q": "adhar 16 me `V + W` (12 + 13) ka yog kya hoga?",
+    "options": [
+      "19",
+      "25",
+      "1F",
+      "1Y"
+    ],
+    "answer": 0,
+    "why": "12 + 13 = 25 = 1 x 16 + 9, isliye uttr 19 hota h."
+  },
+  {
+    "q": "adhar 16 me `F + F` (15 + 15) ka man kya hoga?",
+    "options": [
+      "1P",
+      "30",
+      "1F",
+      "20"
+    ],
+    "answer": 0,
+    "why": "15 + 15 = 30 = 1 x 16 + 14 (P), isliye uttr 1P hota h."
+  },
+  {
+    "q": "adhar 16 me ghataw krte smy baye sthan se liya gya 1 udhar (borrow) kitne ke brabr hota h?",
+    "options": [
+      "16",
+      "10",
+      "8",
+      "12"
+    ],
+    "answer": 0,
+    "why": "solh adhar me baye sthan se liya gya 1 udhar 16 ke man ke brabr hota h."
+  },
+  {
+    "q": "adhar 16 me `10 - 1` (16 - 1) ka uttr kya hota h?",
+    "options": [
+      "F",
+      "9",
+      "P",
+      "L"
+    ],
+    "answer": 0,
+    "why": "16 - 1 = 15, ziska gnit4 prtik F hota h."
+  },
+  {
+    "q": "adhar 16 me `12 - 8` (18 - 8) ka man kya hoga?",
+    "options": [
+      "L",
+      "4",
+      "Y",
+      "V"
+    ],
+    "answer": 0,
+    "why": "16 + 2 - 8 = 10, zise gnit4 me L likhte h."
+  },
+  {
+    "q": "adhar 16 me `14 - 8` (20 - 8) ko hll krne pr kya prapt hota h?",
+    "options": [
+      "V",
+      "6",
+      "W",
+      "P"
+    ],
+    "answer": 0,
+    "why": "16 + 4 - 8 = 12, zise gnit4 me V (8+4) likhte h."
+  }
+]
