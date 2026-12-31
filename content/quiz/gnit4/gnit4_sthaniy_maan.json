@@ -1,0 +1,112 @@
+[
+  {
+    "q": "gnit4 snkhya pddhti ka adhar kitna hota h?",
+    "options": [
+      "16",
+      "10",
+      "8",
+      "2"
+    ],
+    "answer": 0,
+    "why": "gnit4 me 0 se 9 xur L, Y, V, W, P, F milakr kul 16 xnk prtik hote h, isliye iska adhar 16 hota h."
+  },
+  {
+    "q": "adhar 16 me dusre sthan (16^1) ka sthaniy man kitna hota h?",
+    "options": [
+      "16",
+      "10",
+      "256",
+      "1"
+    ],
+    "answer": 0,
+    "why": "adhar 16 me daye se baye zane pr sthaniy man 1, 16, 256... ke crm me 16 guna brhta h."
+  },
+  {
+    "q": "gnit4 snkhya `10` ka adhar 10 (decimal) me man kya hota h?",
+    "options": [
+      "16",
+      "10",
+      "11",
+      "20"
+    ],
+    "answer": 0,
+    "why": "1 x 16 + 0 x 1 = 16 hota h."
+  },
+  {
+    "q": "gnit4 snkhya `1L` ka adhar 10 me man kitna hoga?",
+    "options": [
+      "26",
+      "11",
+      "10",
+      "30"
+    ],
+    "answer": 0,
+    "why": "L ka man 10 hota h, isliye 1 x 16 + 10 x 1 = 26 hota h."
+  },
+  {
+    "q": "gnit4 snkhya `1Y` ka adhar 10 me man kya hoga?",
+    "options": [
+      "27",
+      "17",
+      "21",
+      "31"
+    ],
+    "answer": 0,
+    "why": "Y ka man 11 hota h, xth 1 x 16 + 11 = 27."
+  },
+  {
+    "q": "adhar 10 ki snkhya 44 ko gnit4 me kaise likhte h?",
+    "options": [
+      "2V",
+      "2Y",
+      "3V",
+      "44"
+    ],
+    "answer": 0,
+    "why": "44 ko 16 se bhag dene pr bhagfl 2 xur sheshfl 12 (V) aata h, isliye 2V likhte h."
+  },
+  {
+    "q": "adhar 10 ki snkhya 30 ko gnit4 me kya likhenge?",
+    "options": [
+      "1P",
+      "1F",
+      "1W",
+      "2P"
+    ],
+    "answer": 0,
+    "why": "30 = 1 x 16 + 14, xur 14 ka gnit4 prtik P hota h, xth 1P."
+  },
+  {
+    "q": "gnit4 snkhya `1F` ka adhar 10 me man kitna hota h?",
+    "options": [
+      "31",
+      "15",
+      "25",
+      "30"
+    ],
+    "answer": 0,
+    "why": "F ka man 15 hota h, isliye 1 x 16 + 15 = 31."
+  },
+  {
+    "q": "do xnko ki sbse bri gnit4 snkhya kaun si h?",
+    "options": [
+      "FF",
+      "99",
+      "LL",
+      "PP"
+    ],
+    "answer": 0,
+    "why": "F (15) sbse bra gnit4 xnk h, isliye do xnko ki sbse bri snkhya FF h."
+  },
+  {
+    "q": "gnit4 snkhya `FF` ka adhar 10 me man kitna hota h?",
+    "options": [
+      "255",
+      "99",
+      "256",
+      "160"
+    ],
+    "answer": 0,
+    "why": "15 x 16 + 15 = 240 + 15 = 255 hota h."
+  }
+]
