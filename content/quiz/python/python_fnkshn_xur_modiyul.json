@@ -1,0 +1,112 @@
+[
+  {
+    "q": "python me naya fnkshn bnane ke liye kaun sa shbd upyog hota h?",
+    "options": [
+      "def",
+      "func",
+      "create",
+      "function"
+    ],
+    "answer": 0,
+    "why": "python me `def` (define) shbd se naya fnkshn bnaya zata h."
+  },
+  {
+    "q": "fnkshn ke brkit `()` me inpt ke rup me diye gye weriebl kya khhlate h?",
+    "options": [
+      "peramitr",
+      "modiyul",
+      "indeks",
+      "lup"
+    ],
+    "answer": 0,
+    "why": "fnkshn ko diye gye inpt weriebl ko peramitr (parameter) khhte h."
+  },
+  {
+    "q": "fnkshn se uttr waps bhezne ke liye kis shbd ka upyog kiya zata h?",
+    "options": [
+      "return",
+      "send",
+      "back",
+      "output"
+    ],
+    "answer": 0,
+    "why": "`return` kmd fnkshn ka final man waps bhez kr fnkshn ko smapt krta h."
+  },
+  {
+    "q": "kisi bni-bnayi python fail (modiyul) ko program me shamil krne ke liye kya likhte h?",
+    "options": [
+      "import",
+      "include",
+      "using",
+      "load"
+    ],
+    "answer": 0,
+    "why": "`import math` ya `import random` likhkr modiyul ko program me shamil kiya zata h."
+  },
+  {
+    "q": "`import math` krne ke bad `math.sqrt(16)` ka outpt kya hoga?",
+    "options": [
+      "4.0",
+      "16",
+      "8",
+      "256"
+    ],
+    "answer": 0,
+    "why": "`math.sqrt(16)` 16 ka wrgmul `4.0` (float) deta h."
+  },
+  {
+    "q": "rendm (anumanit) snkhyaen nikalne ke liye kaun sa python modiyul upyog hota h?",
+    "options": [
+      "random",
+      "math",
+      "time",
+      "sys"
+    ],
+    "answer": 0,
+    "why": "`random` modiyul me `randint()` zise fnkshn rendm snkhyaen bnate h."
+  },
+  {
+    "q": "ydi `def wrg(n): return n * n` ho, to `wrg(5)` ka man kya hoga?",
+    "options": [
+      "25",
+      "10",
+      "5",
+      "125"
+    ],
+    "answer": 0,
+    "why": "`5 * 5 = 25` return hoga."
+  },
+  {
+    "q": "ydi kisi fnkshn me `return` kmd n likha zaye, to wvh kya waps krta h?",
+    "options": [
+      "None",
+      "0",
+      "False",
+      "erxr"
+    ],
+    "answer": 0,
+    "why": "bina `return` wale fnkshn default rup se `None` waps krte h."
+  },
+  {
+    "q": "fnkshn ke xndr bnaye gye weriebl ko kya khhte h?",
+    "options": [
+      "lokl weriebl",
+      "globl weriebl",
+      "modiyul",
+      "tupl"
+    ],
+    "answer": 0,
+    "why": "fnkshn ke xndr bne weriebl kewl usi fnkshn ke xndr kam krte h, isliye unhe lokl weriebl khhte h."
+  },
+  {
+    "q": "kisi modiyul se kewl ek khas fnkshn (zise `sqrt`) lene ke liye kya likha zata h?",
+    "options": [
+      "from math import sqrt",
+      "get sqrt from math",
+      "import sqrt.math",
+      "use math.sqrt"
+    ],
+    "answer": 0,
+    "why": "`from math import sqrt` likhne pr sidha `sqrt(25)` ka upyog kiya za skta h."
+  }
+]
