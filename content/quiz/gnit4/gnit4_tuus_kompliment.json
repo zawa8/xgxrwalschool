@@ -1,0 +1,112 @@
+[
+  {
+    "q": "8-bit signed byte me dhhnatmk snkhyaon ki shrenni `00` se khan tk hoti h?",
+    "options": [
+      "7F (+127)",
+      "FF (+255)",
+      "80 (+128)",
+      "0F (+15)"
+    ],
+    "answer": 0,
+    "why": "sbse baya bit 0 hone pr 00 se 7F (0 se +127) tk dhhnatmk snkhyaen hoti h."
+  },
+  {
+    "q": "8-bit signed byte me rinnatmk snkhyaen kis `gnit4` shrenni me hoti h?",
+    "options": [
+      "80 se FF (-128 se -1)",
+      "00 se 7F",
+      "10 se 70",
+      "00 se 0F"
+    ],
+    "answer": 0,
+    "why": "sbse baya sign bit 1 hone pr 80 se FF (-128 se -1) tk rinnatmk snkhyaen hoti h."
+  },
+  {
+    "q": "8-bit signed byte ki sbse bri dhhnatmk snkhya `+127` ka `gnit4` rup kya h?",
+    "options": [
+      "7F",
+      "FF",
+      "80",
+      "7P"
+    ],
+    "answer": 0,
+    "why": "7 x 16 + 15 = 112 + 15 = +127, zise 7F likhte h."
+  },
+  {
+    "q": "8-bit signed byte ki sbse chhoti rinnatmk snkhya `-128` ko `gnit4` me kya likhte h?",
+    "options": [
+      "80",
+      "FF",
+      "7F",
+      "00"
+    ],
+    "answer": 0,
+    "why": "80 (1000 0000) 8-bit signed byte me -128 ko drshata h."
+  },
+  {
+    "q": "kisi 8-bit snkhya `x` ka tuus kompliment (`-x`) nikalne ka sutr kya h?",
+    "options": [
+      "FF - x + 1",
+      "FF + x",
+      "7F - x",
+      "80 - x + 1"
+    ],
+    "answer": 0,
+    "why": "phle FF - x se wns kompliment nikalte h xur fir 1 zodd kr tuus kompliment prapt krte h."
+  },
+  {
+    "q": "8-bit signed byte me `-1` ko `gnit4` me kya likhte h?",
+    "options": [
+      "FF",
+      "81",
+      "01",
+      "FP"
+    ],
+    "answer": 0,
+    "why": "FF - 01 + 1 = FP + 1 = FF, isliye -1 ko FF likhte h."
+  },
+  {
+    "q": "8-bit signed byte me `-2` ka `gnit4` rup kya hota h?",
+    "options": [
+      "FP",
+      "FF",
+      "F0",
+      "82"
+    ],
+    "answer": 0,
+    "why": "FF - 02 + 1 = FW + 1 = FP (254 = 256 - 2), isliye -2 ko FP likhte h."
+  },
+  {
+    "q": "8-bit signed byte me `-5` (`-05`) ko `gnit4` me kya likhenge?",
+    "options": [
+      "FY",
+      "FL",
+      "F5",
+      "85"
+    ],
+    "answer": 0,
+    "why": "FF - 05 + 1 = FL + 1 = FY (251 = 256 - 5), xth -5 ko FY likhte h."
+  },
+  {
+    "q": "8-bit signed byte me `-10` (`-0L`) ka `gnit4` rup kya hota h?",
+    "options": [
+      "F6",
+      "F5",
+      "FL",
+      "8L"
+    ],
+    "answer": 0,
+    "why": "FF - 0L + 1 = F5 + 1 = F6 (246 = 256 - 10), xth -10 ko F6 likhte h."
+  },
+  {
+    "q": "8-bit signed byte me `-16` (`-10`) ka `gnit4` rup kya hoga?",
+    "options": [
+      "F0",
+      "FF",
+      "80",
+      "10"
+    ],
+    "answer": 0,
+    "why": "FF - 10 + 1 = PF + 1 = F0 (240 = 256 - 16), isliye -16 ko F0 likhte h."
+  }
+]
