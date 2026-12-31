@@ -1,0 +1,41 @@
+ai kmpyutr wizn xur nyetikta
+
+kompyutr wizn (computer vision) ai ki wvh shakha h zo mshinon ko kemre ke madhym se tswwiren xur widio dekhne w smzhne ki shkti deti h. hr tswwir chhote-chhote binduon se bni hoti h zinhe piksl (pixel) khhte h. kompyutr wizn ka upyog mobail me cehra phhcanne (face recognition), bina draiwr ki kar me srrk ke snket prhne, xur xspatalo me medikl sken ki zanc krne me hota h.
+
+ai ke tez wikas ke sath ai naitikta (ai ethics) ka dhyan rkhna bhhut zruri h. ydi ai ko sikhane wale data me pakshpat (bias) ho—zise kisi khas wrg ka data km ho—to ai modl glt ya xnyaypurn nirnny le skta h. isliye trening data ka santulit xur nishpksh hona bhhut aawshyk h.
+
+iske xlawah, nizi data ki surksha (data privacy) xur dipfek (deepfake—nakli tswwir ya awaz bnana) se bcaw bhi ai naitikta ke mukhy hisse h. hme ai ka upyog hmesha manw klyan, surksha xur imandari ke liye krna cahiye.
+
+shbdarth
+kompyutr wizn : mshinon ko tswwir xur widio dekhkr smzhne ki ai tkniik
+piksl : kisi dizitl tswwir ka sbse chhota bindu
+ai naitikta : ai ka shhi, surkshit xur nishpksh upyog krne ke niyam
+ai pakshpat (bias) : xdhure ya xnsantulit data ke karn ai dwara glt nirnny lena
+dipfek : ai ki mdd se bnai gyi nakli tswwir, widio ya awaz
+
+rikt sthan bhriye
+1. mshinon ko tswwir xur widio dekhkr smzhne ki ai shakha _______ khhlati h. (kompyutr wizn)
+2. kisi dizitl tswwir ke sbse chhote bindu ko _______ khhte h. (piksl)
+3. xnsantulit trening data ke karn ai ke glt nirnny lene ko ai _______ khhte h. (pakshpat)
+4. ai ki mdd se bnai gyi nakli widio ya awaz ko _______ khhte h. (dipfek)
+5. hme ai ka upyog hmesha manw klyan xur _______ ke liye krna cahiye. (surksha)
+
+shhi milan kizie
+1. kompyutr wizn -> tswwir xur widio smzhna
+2. piksl -> tswwir ka sbse chhota bindu
+3. ai bias -> xnsantulit data se glt nirnny
+4. data privacy -> nizi zankari ki surksha
+5. dipfek -> nakli tswwir ya awaz
+
+kuestion xur ans
+prshn 1: kompyutr wizn kise khhte h? iske do upyog likhie.
+uttr: ai ki wvh shakha zo mshinon ko kemre se tswwiren xur widio smzhne ke yogy bnati h, use kompyutr wizn khhte h; iska upyog fesh lok xur bina draiwr ki kar me hota h.
+
+prshn 2: ai pakshpat (ai bias) kya hota h xur ise kaise roka za skta h?
+uttr: zb trening data xnsantulit ya xdhura hota h, to ai glt nirnny leta h, zise ai bias khhte h; ise saf xur santulit data dekr roka za skta h.
+
+prshn 3: dipfek (deepfake) kya h xur isse kya khtra h?
+uttr: ai se bnai gyi nakli tswwir ya awaz ko dipfek khhte h, ziska upyog zhhuthi khbr failane ya dhokhadhri ke liye ho skta h.
+
+prshn 4: ai naitikta (ai ethics) ke koi tin mukhy siddhant likhie.
+uttr: nishpksh nirnny (bina bias ke), upyogkrta ke nizi data ki surksha (privacy), xur manw klyan ke liye surkshit upyog ai naitikta ke tin mukhy siddhant h.
