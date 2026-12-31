@@ -1,0 +1,112 @@
+[
+  {
+    "q": "bitwise `and (&)` opreshn me uttr `1` kb aata h?",
+    "options": [
+      "zb dono bits 1 hon",
+      "zb dono bits 0 hon",
+      "zb dono bits xlg-xlg hon",
+      "zb phla bit 0 ho"
+    ],
+    "answer": 0,
+    "why": "bitwise and (&) me dono bits 1 hone pr hi uttr 1 aata h."
+  },
+  {
+    "q": "bitwise `or (|)` opreshn me uttr `1` kb aata h?",
+    "options": [
+      "zb km se km ek bit 1 ho",
+      "zb dono bits 0 hon",
+      "kewl zb dono bits 1 hon",
+      "kbhi nhi"
+    ],
+    "answer": 0,
+    "why": "bitwise or (|) me dono me se koi bhi ek bit 1 hone pr uttr 1 aata h."
+  },
+  {
+    "q": "gnit4 me `L & V` (1010 & 1100) ka man kya hota h?",
+    "options": [
+      "8",
+      "P",
+      "6",
+      "F"
+    ],
+    "answer": 0,
+    "why": "L = 1010 xur V = 1100; 1010 & 1100 = 1000 = 8 hota h."
+  },
+  {
+    "q": "gnit4 me `L | V` (1010 | 1100) ka man kya hota h?",
+    "options": [
+      "P",
+      "8",
+      "6",
+      "W"
+    ],
+    "answer": 0,
+    "why": "1010 | 1100 = 1110 = 14, ziska gnit4 prtik P hota h."
+  },
+  {
+    "q": "gnit4 me `L ^ V` (1010 ^ 1100) ka man kya hoga?",
+    "options": [
+      "6",
+      "8",
+      "P",
+      "0"
+    ],
+    "answer": 0,
+    "why": "xor (^) me xlg-xlg bits pr 1 aata h: 1010 ^ 1100 = 0110 = 6."
+  },
+  {
+    "q": "4-bit nibble me `not (~)` opreshn ko kis sutr se nikala za skta h?",
+    "options": [
+      "F - x (15 - x)",
+      "F + x",
+      "x - 1",
+      "10 - x"
+    ],
+    "answer": 0,
+    "why": "hr bit ko ulta krne pr yog hmesha 1111 (F = 15) hota h, isliye ~x = F - x."
+  },
+  {
+    "q": "gnit4 me `~L` (not L) ka man kitna hota h?",
+    "options": [
+      "5",
+      "6",
+      "L",
+      "F"
+    ],
+    "answer": 0,
+    "why": "~L = F - L = 15 - 10 = 5 (0101) hota h."
+  },
+  {
+    "q": "gnit4 me `~V` (not V) ka man kya hoga?",
+    "options": [
+      "3",
+      "4",
+      "V",
+      "W"
+    ],
+    "answer": 0,
+    "why": "V = 12 (1100), isliye ~V = F - V = 15 - 12 = 3 (0011)."
+  },
+  {
+    "q": "gnit4 me `F & 9` ka man kya hota h?",
+    "options": [
+      "9",
+      "F",
+      "0",
+      "1"
+    ],
+    "answer": 0,
+    "why": "F = 1111 (sbhi bits 1), isliye F ke sath kisi bhi nibble ka and krne pr whi nibble (9) aata h."
+  },
+  {
+    "q": "gnit4 me `V ^ V` ka man kya hoga?",
+    "options": [
+      "0",
+      "V",
+      "F",
+      "1"
+    ],
+    "answer": 0,
+    "why": "kisi bhi snkhya ka khud ke sath xor (^) krne pr sbhi bits sman hone se uttr 0 aata h."
+  }
+]
