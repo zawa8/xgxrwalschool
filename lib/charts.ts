@@ -368,4 +368,27 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_sthaniy_maan": {
+    kind: "cards",
+    sections: [
+      {
+        title: "adhar 16 sthaniy man",
+        cards: [
+          { text: "16^0 = 1", note: "ikayi sthan", big: "1" },
+          { text: "16^1 = 16", note: "solh-sthan", big: "16" },
+          { text: "16^2 = 256", note: "tisra sthan", big: "256" },
+          { text: "FF = 255", note: "15x16 + 15", big: "FF" },
+        ],
+      },
+      {
+        title: "adhar 10 se gnit4 udahrn",
+        cards: [
+          { text: "16 -> 10", note: "1x16 + 0", big: "10" },
+          { text: "26 -> 1L", note: "1x16 + 10", big: "1L" },
+          { text: "30 -> 1P", note: "1x16 + 14", big: "1P" },
+          { text: "44 -> 2V", note: "2x16 + 12", big: "2V" },
+        ],
+      },
+    ],
+  },
 };
