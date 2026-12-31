@@ -1,0 +1,41 @@
+gnit4 kriptografi xur hesh
+
+aadhunik saibr surksha xur kriptografi me kisi bhi fail ya paswrd ki phhcan ke liye kriptografik hesh (cryptographic hash) ka upyog hota h. hesh ek aisa gnitiya sutr h zo kisi bhi aakar ke data ko ek nishcit lmbai ke `gnit4` (adhar 16: `0123456789LYVWPF`) kod me bdl deta h. udahrn ke liye, sha-256 xlgoritm kisi bhi sndesh se 256-bit (32-byte) ka hesh bnata h, zise `64` `gnit4` xnko me likha zata h.
+
+hesh ki sbse bri khasiyt yhh h ki ydi mool data me ek bhi xkshr ya ek bit bdl di zaye, to pura `gnit4` hesh kod bilkul bdl zata h (ise avalanche effect khhte h). sath hi hesh se waps mool paswrd nikalna xsmbhw hota h, isliye kompyutr paswrd ko sidha store krne ke bzay uska 64-xnk `gnit4` hesh hi store krte h.
+
+data ko gupt (encrypt) rkhne ke liye xor (`^`) cipher ka bhi upyog hota h. ydi mool byte `M` (`5L`) ko gupt kunzi `K` (`3P`) ke sath `xor` kiya zaye, to gupt kod `C = 5L ^ 3P = 64` bnta h. waps asli data pane ke liye `64 ^ 3P` krne pr `5L` prapt hota h, kyonki `(M ^ K) ^ K = M` hota h.
+
+shbdarth
+kriptografik hesh : kisi bhi data se bnne wala nishcit lmbai ka `gnit4` surksha kod
+sha-256 : 256-bit (64 `gnit4` xnk) ka prsidh surksha hesh xlgoritm
+avalanche effect : input me ek bit bdlne pr pure hesh kod ka bdl zana
+xor cipher : gupt kunzi ke sath `^` (xor) krke data chipane ki tkniik
+64 xnk : sha-256 hesh me kul `gnit4` xnko ki snkhya (256 / 4)
+
+rikt sthan bhriye
+1. sha-256 hesh 256-bit ka hota h, zise kul _______ `gnit4` xnko me likhte h. (64)
+2. mool data me ek bit bdlne pr pure hesh kod ka bdl zana _______ khhlata h. (avalanche effect)
+3. kriptografik hesh ek _______ (one-way) kriya h, zisse mool data waps nhi nikala za skta. (ek-trfa)
+4. xor cipher me `(M ^ K) ^ K` ka man hmesha _______ ke brabr hota h. (M)
+5. `gnit4` me `5L ^ 3P` (`0101 1010 ^ 0011 1110`) ka uttr _______ hota h. (64)
+
+shhi milan kizie
+1. 128-bit hesh (md5) -> 32 gnit4 xnk
+2. 160-bit hesh (sha-1) -> 40 gnit4 xnk
+3. 256-bit hesh (sha-256) -> 64 gnit4 xnk
+4. 512-bit hesh (sha-512) -> 128 gnit4 xnk
+5. (M ^ K) ^ K -> M (asli data)
+
+kuestion xur ans
+prshn 1: sha-256 hesh me 64 `gnit4` xnk kyon hote h?
+uttr: sha-256 ka outpt 256 bits ka hota h, xur prtyek `gnit4` xnk 4 bits drshata h, isliye `256 / 4 = 64` `gnit4` xnk hote h.
+
+prshn 2: websait kompyutr me paswrd ko sidha likhne ke bzay uska hesh kyon store krte h?
+uttr: hesh se waps asli paswrd nhi nikala za skta, isliye database chori hone pr bhi upyogkrta ka paswrd surkshit rhta h.
+
+prshn 3: `gnit4` me `L5 ^ 5L` ka xor man nikalie.
+uttr: L = `1010` xur 5 = `0101`; dono ke xor krne pr `1010 ^ 0101 = 1111` (`F`) xur `0101 ^ 1010 = 1111` (`F`), xrtat uttr `FF` hoga.
+
+prshn 4: avalanche effect kya hota h?
+uttr: input data me kewl ek xkshr ya ek bit ka bdlaw krne pr outpt hesh ke lgbhg adhe se xdhik bits ka bdl zana avalanche effect khhlata h.
