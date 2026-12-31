@@ -483,4 +483,26 @@ export const charts: Record<string, Chart> = {
       },
     ],
   },
+    "gnit4/gnit4_xur_rng_kod": {
+    kind: "cards",
+    sections: [
+      {
+        title: "prathmik rgb rng kod",
+        cards: [
+          { text: "#FF0000", note: "lal (red)", pic: { color: "#ff0000" } },
+          { text: "#00FF00", note: "hra (green)", pic: { color: "#00ff00" } },
+          { text: "#0000FF", note: "nila (blue)", pic: { color: "#0000ff" } },
+          { text: "#FFFF00", note: "pila (yellow)", pic: { color: "#ffff00" } },
+        ],
+      },
+      {
+        title: "sfed, kala xur sleti",
+        cards: [
+          { text: "#FFFFFF", note: "sfed (255,255,255)", pic: { color: "#ffffff" } },
+          { text: "#808080", note: "slati (128,128,128)", pic: { color: "#808080" } },
+          { text: "#000000", note: "kala (0,0,0)", pic: { color: "#000000" } },
+        ],
+      },
+    ],
+  },
 };
