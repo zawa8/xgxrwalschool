@@ -1,0 +1,41 @@
+gnit4 bitwise opreshn
+
+kompyutr ke prossesr me `gnit4` xnko (`0123456789LYVWPF`) pr sidhe bitwise xopreshn (and, or, xor, not) kiye zate h. kyonki hr `gnit4` xnk ek 4-bit nibble (`0000` se `1111`) hota h, isliye bitwise xopreshn krne ke liye dono xnko ke 4-bit rup pr ek-ek bit ka milan kiya zata h. `and (&)` xopreshn me uttr `1` tbhi aata h zb dono bits `1` hon, xur `or (|)` me uttr `1` tb aata h zb km se km ek bit `1` ho.
+
+udahrn ke liye, ydi hme `L & V` (10 & 12) krna ho, to phle inhe 4-bit nibble me likhte h: `L = 1010` xur `V = 1100`. dono ke bits pr `and` krne pr `1010 & 1100 = 1000` bnta h, ziska `gnit4` man `8` hota h. isi trvh `L | V` (`1010 | 1100`) krne pr `1110` bnta h, ziska `gnit4` prtik `P` (14) hota h.
+
+`xor (^)` opreshn me uttr `1` tb aata h zb dono bits xlg-xlg hon, isliye `L ^ V` (`1010 ^ 1100 = 0110`) ka uttr `6` hota h. `not (~)` xopreshn hr bit ko ulta (`0` ko `1` xur `1` ko `0`) kr deta h, zise `15 - x` (yani `F - x`) se bhi nikala za skta h—udahrn ke liye `~L` = `F - L` = `15 - 10 = 5` (`0101`).
+
+shbdarth
+bitwise : kisi snkhya ke prtyek baynri bit pr xlg-xlg hone wali kriya
+and (&) : dono bits `1` hone pr `1` dene wala xopreshn
+or (|) : kisi bhi ek bit ke `1` hone pr `1` dene wala xopreshn
+xor (^) : dono bits xlg-xlg hone pr `1` dene wala xopreshn
+not (~) : hr bit ko ulta krne wala xopreshn (`F - x`)
+
+rikt sthan bhriye
+1. `and (&)` xopreshn me uttr `1` tbhi aata h zb dono bits _______ hon. (1)
+2. `gnit4` me `L & V` (`1010 & 1100`) ka uttr _______ hota h. (8)
+3. `gnit4` me `L | V` (`1010 | 1100`) ka uttr _______ (14) hota h. (P)
+4. `gnit4` me `L ^ V` (`1010 ^ 1100`) ka uttr _______ hota h. (6)
+5. 4-bit nibble me `not (~)` xopreshn ko _______ se bhi nikala za skta h. (F - x)
+
+shhi milan kizie
+1. L & V (1010 & 1100) -> 8 (1000)
+2. L | V (1010 | 1100) -> P (1110)
+3. L ^ V (1010 ^ 1100) -> 6 (0110)
+4. ~L (F - L) -> 5 (0101)
+5. ~0 (F - 0) -> F (1111)
+
+kuestion xur ans
+prshn 1: bitwise `and (&)` xur `or (|)` me kya xntr h?
+uttr: `and (&)` me dono bits `1` hone pr hi `1` milta h, zbki `or (|)` me dono me se koi bhi ek bit `1` hone pr `1` milta h.
+
+prshn 2: `gnit4` me `F & 9` ka man nikalie.
+uttr: F = `1111` xur 9 = `1001` h; dono pr `and` krne pr `1001` = `9` prapt hota h.
+
+prshn 3: `gnit4` me `V ^ V` ka man kya hoga xur kyon?
+uttr: kisi bhi snkhya ka khud ke sath `xor (^)` krne pr sbhi bits sman hone ke karn uttr `0` (`0000`) aata h.
+
+prshn 4: `gnit4` me `~V` (not V) ka man nikalie.
+uttr: V ka man 12 (`1100`) hota h, isliye `~V` = `F - V` = `15 - 12 = 3` (`0011`) hoga.
