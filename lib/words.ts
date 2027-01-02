@@ -24,6 +24,20 @@ const OWNER: Record<string, WordItem[]> = {
     { text: "kyi" },
     { text: "kxua", note: "krow", pic: { emoji: e(0x1f426) } },
   ],
+    x: [
+    { text: "xnar", pic: { svg: "pomegranate" } },
+    { text: "xpple", pic: { emoji: e(0x1f34e) } },
+    { text: "xksrey", note: "x-ray", pic: { emoji: e(0x1fa7b) } },
+    { text: "xmrud", pic: { svg: "guava" } },
+    { text: "xnda", pic: { emoji: e(0x1f95a) } },
+    { text: "xmerika", pic: { emoji: e(0x1f5fd) } },
+    { text: "xfrika", pic: { emoji: e(0x1f30d) } },
+    { text: "xnqr", note: "in", pic: { svg: "inside" } },
+    { text: "xxd", note: "+" },
+    { text: "xgr", note: "if?" },
+    { text: "xgla", note: "nekst" },
+  ],
+
 };
 
 const HARD = new Set(["k", "g", "c", "z", "t", "d", "p", "b", "s", "j", "q"]);
