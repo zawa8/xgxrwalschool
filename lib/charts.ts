@@ -49,12 +49,11 @@ export const charts: Record<string, Chart> = {
   },
   "charts/wowels": {
     kind: "barakhadi",
-    // owner: wowels are x a e i u o ye yi xu; consonants are of 3 types: hard, soft, normxl.
-    // only the vowel x comes before the consonant (xk); all others come after it (ka ... kxu). soft = hard + h (claude made the list)
+    // wowels: x, a/aa, e, i, u, o, ye, yi, xu; konsonxnts: hard, soft, norml.
     groups: [
       { title: "hard", consonants: ["k", "g", "c", "z", "t", "d", "p", "b", "s", "j", "q"] },
       { title: "soft", consonants: ["kh", "gh", "ch", "zh", "th", "dh", "ph", "bh", "sh", "jh", "qh"] },
-      { title: "normxl", consonants: ["n", "m", "l", "y", "r", "w", "h", "v"] },
+      { title: "norml", consonants: ["f", "n", "m", "y", "r", "l", "w"] },
     ],
     vowels: ["x", "a", "e", "i", "u", "o", "ye", "yi", "xu"],
     caption: "x wowel comes before consonant, rest come after it (kxu)",
