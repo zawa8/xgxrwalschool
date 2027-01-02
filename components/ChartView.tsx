@@ -18,8 +18,12 @@ type PickMode = "consonant" | "vowel" | "h";
 
 function matchesVowel(text: string, vowel: VowelCircle): boolean {
   const w = text.toLowerCase();
+  if (vowel === "xu") return w.includes("xu");
+  if (vowel === "x") {
+    // Word-initial x only so kxua / bxua / gxua stay strictly under "xu".
+    return w.startsWith("x");
+  }
   if (vowel === "a") return /(^|[^a-z])aa|a/.test(w);
-  if (vowel === "x") return w.replace(/xu/g, "").includes("x");
   return w.includes(vowel);
 }
 
