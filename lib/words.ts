@@ -1,4 +1,4 @@
-// words shown under the wowels chart for the selected consonant (k -> kml kro kar kait ...)
+// words shown under the wowels chart for the selected consonant/vowel (k -> kml kro kar kait ...)
 import { charts } from "./charts";
 import type { Pic } from "./chart-types";
 
@@ -24,7 +24,7 @@ const OWNER: Record<string, WordItem[]> = {
     { text: "kyi" },
     { text: "kxua", note: "krow", pic: { emoji: e(0x1f426) } },
   ],
-    x: [
+  x: [
     { text: "xnar", pic: { svg: "pomegranate" } },
     { text: "xpple", pic: { emoji: e(0x1f34e) } },
     { text: "xksrey", note: "x-ray", pic: { emoji: e(0x1fa7b) } },
@@ -37,17 +37,32 @@ const OWNER: Record<string, WordItem[]> = {
     { text: "xgr", note: "if?" },
     { text: "xgla", note: "nekst" },
   ],
-
 };
 
 const HARD = new Set(["k", "g", "c", "z", "t", "d", "p", "b", "s", "j", "q"]);
 
+// Collapse known spelling pairs when deduplicating so stale chart entries don't double up.
+function dedupeKey(text: string): string {
+  const norm = text.trim().toLowerCase();
+  if (norm === "xndr" || norm === "xnqr") return "xnqr";
+  return norm;
+}
+
 // every picture word of the charts, in the order of the charts (alphabets first)
 function chartWords(): WordItem[] {
   const out: WordItem[] = [];
+  const seen = new Set<string>();
   for (const chart of Object.values(charts)) {
     if (chart.kind !== "cards") continue;
-    for (const s of chart.sections) for (const c of s.cards) if (c.pic) out.push({ text: c.text, note: c.note, pic: c.pic });
+    for (const s of chart.sections) {
+      for (const c of s.cards) {
+        if (!c.pic) continue;
+        const key = dedupeKey(c.text);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        out.push({ text: c.text, note: c.note, pic: c.pic });
+      }
+    }
   }
   return out;
 }
@@ -56,8 +71,9 @@ export function wordsFor(sel: string): WordItem[] {
   const seen = new Set<string>();
   const res: WordItem[] = [];
   const add = (w: WordItem) => {
-    if (!seen.has(w.text)) {
-      seen.add(w.text);
+    const key = dedupeKey(w.text);
+    if (!seen.has(key)) {
+      seen.add(key);
       res.push(w);
     }
   };
