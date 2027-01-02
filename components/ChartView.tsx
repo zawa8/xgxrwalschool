@@ -5,6 +5,27 @@ import Pic from "@/components/Pic";
 import type { Chart } from "@/lib/chart-types";
 import { anions, cations, compound, type Ion } from "@/lib/ions";
 import { wordsFor, type WordItem } from "@/lib/words";
+import { buildAudioPlan } from "@/lib/syllables";
+
+const playWord = async (word: string) => {
+  const steps = buildAudioPlan(word);
+  for (const step of steps) {
+    await new Promise<void>((resolve) => {
+      const a = new Audio(step.src);
+      audio.current = a;
+      a.onended = () => resolve();
+      a.onerror = () => {
+        if (!step.fallbackSrc) return resolve();
+        const fb = new Audio(step.fallbackSrc);
+        audio.current = fb;
+        fb.onended = () => resolve();
+        fb.onerror = () => resolve();
+        fb.play().catch(() => resolve());
+      };
+      a.play().catch(() => resolve());
+    });
+  }
+};
 
 const VOWEL_CIRCLES = ["x", "a", "e", "i", "u", "o", "ye", "yi", "xu"] as const;
 const HARD_CONSONANTS = ["k", "g", "c", "z", "t", "d", "p", "b", "s", "j", "q"] as const;
