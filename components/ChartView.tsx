@@ -51,7 +51,7 @@ function CircleRow({
   ariaLabel: string;
 }) {
   return (
-    <div className="cgrid circle-row" role="group" aria-label={ariaLabel}>
+    <div className="chips" role="group" aria-label={ariaLabel}>
       {items.map((item) => {
         const on = item === active;
         return (
@@ -59,7 +59,7 @@ function CircleRow({
             key={item}
             type="button"
             aria-pressed={on}
-            className={on ? "ccard circle-btn on" : "ccard circle-btn"}
+            className={on ? "chip on" : "chip"}
             onClick={() => onSelect(item)}
           >
             {renderLabel ? renderLabel(item) : item}
