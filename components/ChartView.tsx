@@ -19,10 +19,7 @@ type PickMode = "consonant" | "vowel" | "h";
 function matchesVowel(text: string, vowel: VowelCircle): boolean {
   const w = text.toLowerCase();
   if (vowel === "xu") return w.includes("xu");
-  if (vowel === "x") {
-    // Word-initial x only so kxua / bxua / gxua stay strictly under "xu".
-    return w.startsWith("x");
-  }
+  if (vowel === "x") return w.startsWith("x");
   if (vowel === "a") return /(^|[^a-z])aa|a/.test(w);
   return w.includes(vowel);
 }
@@ -109,29 +106,39 @@ function Barakhadi({
     };
   }, []);
 
-  const speak = (label: string) => {
+  const speak = (label: string, fallback?: string) => {
     try {
       audio.current?.pause();
       const a = new Audio(`/audio/wowels/${label}.mp3`);
       audio.current = a;
       setPlaying(label);
       a.onended = () => setPlaying("");
-      a.onerror = () => setPlaying("");
+      a.onerror = () => {
+        if (fallback && fallback !== label) {
+          const fb = new Audio(`/audio/wowels/${fallback}.mp3`);
+          audio.current = fb;
+          fb.onended = () => setPlaying("");
+          fb.onerror = () => setPlaying("");
+          fb.play().catch(() => setPlaying(""));
+        } else {
+          setPlaying("");
+        }
+      };
       a.play().catch(() => setPlaying(""));
     } catch {
       setPlaying("");
     }
   };
 
-  const press = (label: string) => ({
+  const press = (label: string, fallback?: string) => ({
     role: "button" as const,
     tabIndex: 0,
     "aria-label": `sound ${label}`,
-    onClick: () => speak(label),
+    onClick: () => speak(label, fallback),
     onKeyDown: (e: React.KeyboardEvent) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        speak(label);
+        speak(label, fallback);
       }
     },
   });
@@ -144,15 +151,30 @@ function Barakhadi({
 
   const words: WordItem[] = (() => {
     if (mode === "vowel") {
-      const pool = [...HARD_CONSONANTS, ...NORMAL_CONSONANTS, "h"].flatMap((c) => wordsFor(c));
+      const direct = wordsFor(selVowel);
+      const pool = [
+        ...direct,
+        ...HARD_CONSONANTS.flatMap((c) => wordsFor(c)),
+        ...NORMAL_CONSONANTS.flatMap((c) => wordsFor(c)),
+        ...wordsFor("h"),
+      ];
       const seen = new Set<string>();
-      return pool.filter((w) => {
+      const out: WordItem[] = [];
+      for (const w of direct) {
         const key = w.text.toLowerCase();
-        if (seen.has(key)) return false;
-        if (!matchesVowel(w.text, selVowel)) return false;
+        if (!seen.has(key)) {
+          seen.add(key);
+          out.push(w);
+        }
+      }
+      for (const w of pool) {
+        const key = w.text.toLowerCase();
+        if (seen.has(key)) continue;
+        if (!matchesVowel(w.text, selVowel)) continue;
         seen.add(key);
-        return true;
-      });
+        out.push(w);
+      }
+      return out;
     }
     if (mode === "h") {
       const pool = [...HARD_CONSONANTS, ...NORMAL_CONSONANTS, "h"].flatMap((c) => wordsFor(c));
@@ -188,7 +210,9 @@ function Barakhadi({
             const vowel = v as VowelCircle;
             setSelVowel(vowel);
             setMode("vowel");
-            speak(vowel === "a" ? "a" : vowel);
+            if (vowel === "x") speak("x", "xk");
+            else if (vowel === "a") speak("a", "ka");
+            else speak(vowel, `k${vowel}`);
           }}
         />
       </section>
@@ -230,7 +254,9 @@ function Barakhadi({
             const mod = m as HModifier;
             setSelH(mod);
             setMode("h");
-            speak(mod === "v" ? "h" : mod);
+            if (mod === "hh") speak("hh", "h");
+            else if (mod === "v") speak("v", "h");
+            else speak("h");
           }}
         />
         <p className="muted">
