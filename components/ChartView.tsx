@@ -19,9 +19,8 @@ type PickMode = "consonant" | "vowel" | "h";
 function matchesVowel(text: string, vowel: VowelCircle): boolean {
   const w = text.toLowerCase();
   if (vowel === "xu") return w.includes("xu");
-  if (vowel === "x") return w.startsWith("x");
-  if (vowel === "a") return /^(aa|a)/.test(w);
-  return w.includes(vowel);
+  if (vowel === "ye" || vowel === "yi") return w.includes(vowel);
+  return w.startsWith(vowel);
 }
 
 function matchesH(text: string, mod: HModifier): boolean {
