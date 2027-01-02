@@ -37,6 +37,32 @@ const OWNER: Record<string, WordItem[]> = {
     { text: "xgr", note: "if?" },
     { text: "xgla", note: "nekst" },
   ],
+    e: [
+    { text: "eet", note: "8", pic: { emoji: e(0x0038) + e(0xfe0f) + e(0x20e3) } },
+    { text: "eliphent", note: "hathi", pic: { emoji: e(0x1f418) } },
+    { text: "egg", note: "xnda", pic: { emoji: e(0x1f95a) } },
+  ],
+  i: [
+    { text: "idli", pic: { emoji: e(0x1f35a) } },
+    { text: "imli", note: "tamarind", pic: { emoji: e(0x1fad0) } },
+    { text: "iikh", note: "sugarcane", pic: { emoji: e(0x1f33f) } },
+    { text: "ink", pic: { emoji: e(0x1f58b) } },
+    { text: "inzn", note: "engine", pic: { emoji: e(0x1f682) } },
+    { text: "iit", note: "bricks", pic: { emoji: e(0x1f9f1) } },
+  ],
+  u: [
+    { text: "uut", note: "camel", pic: { emoji: e(0x1f42a) } },
+    { text: "ullu", note: "owl", pic: { emoji: e(0x1f989) } },
+    { text: "uun", note: "wool", pic: { emoji: e(0x1f9f6) } },
+    { text: "umr", note: "age / eyz", pic: { emoji: e(0x23f3) } },
+  ],
+  o: [
+    { text: "orenz", note: "sntra", pic: { emoji: e(0x1f34a) } },
+    { text: "oks", note: "ox", pic: { emoji: e(0x1f402) } },
+    { text: "oniyn", note: "pyaz", pic: { emoji: e(0x1f9c5) } },
+    { text: "oil", note: "tel", pic: { emoji: e(0x1f6e2) } },
+    { text: "open", note: "khula", pic: { emoji: e(0x1f513) } },
+  ],
 };
 
 const HARD = new Set(["k", "g", "c", "z", "t", "d", "p", "b", "s", "j", "q"]);
