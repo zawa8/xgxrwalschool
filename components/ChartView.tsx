@@ -170,7 +170,7 @@ function Barakhadi({
       for (const w of pool) {
         const key = w.text.toLowerCase();
         if (seen.has(key)) continue;
-        if (!matchesVowel(w.text, selVowel)) continue;
+        if (!w.pic || !matchesVowel(w.text, selVowel)) continue;
         seen.add(key);
         out.push(w);
       }
