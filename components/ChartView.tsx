@@ -1,10 +1,70 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Pic from "@/components/Pic";
 import type { Chart } from "@/lib/chart-types";
 import { anions, cations, compound, type Ion } from "@/lib/ions";
-import { wordsFor } from "@/lib/words";
+import { wordsFor, type WordItem } from "@/lib/words";
+
+const VOWEL_CIRCLES = ["x", "a", "e", "i", "u", "o", "ye", "yi", "xu"] as const;
+const HARD_CONSONANTS = ["k", "g", "c", "z", "t", "d", "p", "b", "s", "j", "q"] as const;
+const SOFT_CONSONANTS = ["kh", "gh", "ch", "zh", "th", "dh", "ph", "bh", "sh", "jh", "qh"] as const;
+const NORMAL_CONSONANTS = ["f", "n", "m", "y", "r", "l", "w"] as const;
+const H_MODIFIERS = ["h", "hh", "v"] as const;
+
+type VowelCircle = (typeof VOWEL_CIRCLES)[number];
+type HModifier = (typeof H_MODIFIERS)[number];
+type PickMode = "consonant" | "vowel" | "h";
+
+function matchesVowel(text: string, vowel: VowelCircle): boolean {
+  const w = text.toLowerCase();
+  if (vowel === "a") return /(^|[^a-z])aa|a/.test(w);
+  if (vowel === "x") return w.replace(/xu/g, "").includes("x");
+  return w.includes(vowel);
+}
+
+function matchesH(text: string, mod: HModifier): boolean {
+  const w = text.toLowerCase();
+  if (mod === "h") {
+    if (w.startsWith("h") && !w.startsWith("hh")) return true;
+    return NORMAL_CONSONANTS.some((c) => new RegExp(`${c}h(?!h)`).test(w));
+  }
+  if (mod === "hh") return /hh/.test(w);
+  return w.includes("v") && !w.includes("hh");
+}
+
+function CircleRow({
+  items,
+  active,
+  onSelect,
+  renderLabel,
+  ariaLabel,
+}: {
+  items: readonly string[];
+  active: string;
+  onSelect: (item: string) => void;
+  renderLabel?: (item: string) => string;
+  ariaLabel: string;
+}) {
+  return (
+    <div className="cgrid circle-row" role="group" aria-label={ariaLabel}>
+      {items.map((item) => {
+        const on = item === active;
+        return (
+          <button
+            key={item}
+            type="button"
+            aria-pressed={on}
+            className={on ? "ccard circle-btn on" : "ccard circle-btn"}
+            onClick={() => onSelect(item)}
+          >
+            {renderLabel ? renderLabel(item) : item}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
 
 // consonant in the center circle, vowel combinations in orbit circles (only the vowel x comes before the consonant, all others after it).
 // tap a circle -> it speaks its own sound (public/audio/wowels/<label>.mp3): k = the sound k (not the letter name "kay"), ke = the sound ke
@@ -17,9 +77,33 @@ function Barakhadi({
   vowels: string[];
   caption?: string;
 }) {
-  const [sel, setSel] = useState(groups[0].consonants[0]);
+  const hard = groups.find((g) => g.title === "hard")?.consonants ?? [...HARD_CONSONANTS];
+  const soft = groups.find((g) => g.title === "soft")?.consonants ?? [...SOFT_CONSONANTS];
+  const rawNormal =
+    groups.find((g) => g.title === "norml" || g.title === "normxl" || g.title === "normal")
+      ?.consonants ?? [...NORMAL_CONSONANTS];
+  const norml = Array.from(
+    new Set([...rawNormal.filter((c) => c !== "h" && c !== "v"), "f"])
+  );
+
+  const consonantGroups = [
+    { title: "hard", consonants: hard },
+    { title: "soft", consonants: soft },
+    { title: "norml", consonants: norml },
+  ];
+
+  const [mode, setMode] = useState<PickMode>("consonant");
+  const [selConsonant, setSelConsonant] = useState(hard[0] ?? "k");
+  const [selVowel, setSelVowel] = useState<VowelCircle>("x");
+  const [selH, setSelH] = useState<HModifier>("h");
   const [playing, setPlaying] = useState("");
   const audio = useRef<HTMLAudioElement | null>(null);
+
+  useEffect(() => {
+    return () => {
+      audio.current?.pause();
+    };
+  }, []);
 
   const speak = (label: string) => {
     try {
@@ -34,6 +118,7 @@ function Barakhadi({
       setPlaying("");
     }
   };
+
   const press = (label: string) => ({
     role: "button" as const,
     tabIndex: 0,
@@ -47,34 +132,109 @@ function Barakhadi({
     },
   });
 
-  const labels = vowels.map((v) => (v === "x" ? v + sel : sel + v));
+  const activeVowels = vowels.length ? vowels : [...VOWEL_CIRCLES];
+  const labels = activeVowels.map((v) => (v === "x" ? v + selConsonant : selConsonant + v));
   const N = labels.length;
   const C = 150; // center
   const R = 108; // orbit radius
-  const words = wordsFor(sel);
+
+  const words: WordItem[] = (() => {
+    if (mode === "vowel") {
+      const pool = [...HARD_CONSONANTS, ...NORMAL_CONSONANTS, "h"].flatMap((c) => wordsFor(c));
+      const seen = new Set<string>();
+      return pool.filter((w) => {
+        const key = w.text.toLowerCase();
+        if (seen.has(key)) return false;
+        if (!matchesVowel(w.text, selVowel)) return false;
+        seen.add(key);
+        return true;
+      });
+    }
+    if (mode === "h") {
+      const pool = [...HARD_CONSONANTS, ...NORMAL_CONSONANTS, "h"].flatMap((c) => wordsFor(c));
+      const seen = new Set<string>();
+      return pool.filter((w) => {
+        const key = w.text.toLowerCase();
+        if (seen.has(key)) return false;
+        if (!matchesH(w.text, selH)) return false;
+        seen.add(key);
+        return true;
+      });
+    }
+    return wordsFor(selConsonant);
+  })();
+
+  const sectionHeading =
+    mode === "vowel"
+      ? `${selVowel === "a" ? "a/aa" : selVowel} wrds`
+      : mode === "h"
+        ? `${selH === "hh" ? "hh/v" : selH} sound wrds`
+        : `${selConsonant} wrds`;
+
   return (
     <div className="barakhadi">
-      {groups.map((g) => (
-        <div key={g.title} className="cgroup">
-          <div className="cgroup-title">{g.title}</div>
-          <div className="chips" role="group" aria-label={g.title}>
-            {g.consonants.map((c) => (
-              <button
-                key={c}
-                type="button"
-                className={c === sel ? "chip on" : "chip"}
-                onClick={() => {
-                  setSel(c);
-                  speak(c);
-                }}
-              >
-                {c}
-              </button>
-            ))}
+      <section className="csec">
+        <h2 className="ctitle">wowels</h2>
+        <CircleRow
+          ariaLabel="wowels"
+          items={VOWEL_CIRCLES}
+          active={mode === "vowel" ? selVowel : ""}
+          renderLabel={(v) => (v === "a" ? "a/aa" : v)}
+          onSelect={(v) => {
+            const vowel = v as VowelCircle;
+            setSelVowel(vowel);
+            setMode("vowel");
+            speak(vowel === "a" ? "a" : vowel);
+          }}
+        />
+      </section>
+
+      <section className="csec">
+        <h2 className="ctitle">konsonxnts</h2>
+        {consonantGroups.map((g) => (
+          <div key={g.title} className="cgroup">
+            <h3 className="cgroup-title">{g.title}</h3>
+            <div className="chips" role="group" aria-label={g.title}>
+              {g.consonants.map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  aria-pressed={mode === "consonant" && selConsonant === c}
+                  className={mode === "consonant" && selConsonant === c ? "chip on" : "chip"}
+                  onClick={() => {
+                    setSelConsonant(c);
+                    setMode("consonant");
+                    speak(c);
+                  }}
+                >
+                  {c}
+                </button>
+              ))}
+            </div>
           </div>
-        </div>
-      ))}
-      <svg viewBox="0 0 300 300" className="orbit-svg" role="group" aria-label={`${sel} with vowels`}>
+        ))}
+      </section>
+
+      <section className="csec">
+        <h2 className="ctitle">h sound</h2>
+        <CircleRow
+          ariaLabel="h sound"
+          items={H_MODIFIERS}
+          active={mode === "h" ? selH : ""}
+          renderLabel={(m) => (m === "hh" ? "hh/v" : m)}
+          onSelect={(m) => {
+            const mod = m as HModifier;
+            setSelH(mod);
+            setMode("h");
+            speak(mod === "v" ? "h" : mod);
+          }}
+        />
+        <p className="muted">
+          h = start of word or after norml konsonxnts; hh (preferred) / v = after hard/soft konsonxnts.
+        </p>
+      </section>
+
+      <svg viewBox="0 0 300 300" className="orbit-svg" role="group" aria-label={`${selConsonant} with vowels`}>
         <circle cx={C} cy={C} r={R} fill="none" stroke="var(--line)" strokeWidth="2" strokeDasharray="5 5" />
         {labels.map((label, i) => {
           const a = -Math.PI / 2 + (2 * Math.PI * i) / N;
@@ -85,30 +245,37 @@ function Barakhadi({
             <g key={label} {...press(label)}>
               <line x1={C} y1={C} x2={x} y2={y} stroke="var(--line)" strokeWidth="1.5" />
               <circle cx={x} cy={y} r={27} fill={on ? "var(--accent)" : "var(--card)"} stroke="var(--accent)" strokeWidth="2.5" />
-              <text x={x} y={y} textAnchor="middle" dominantBaseline="central" fontSize={label.length > 3 ? 16 : 19} fill={on ? "var(--accent-fg)" : "var(--fg)"}>
+              <text
+                x={x}
+                y={y}
+                textAnchor="middle"
+                dominantBaseline="central"
+                fontSize={label.length > 3 ? 16 : 19}
+                fill={on ? "var(--accent-fg)" : "var(--fg)"}
+              >
                 {label}
               </text>
             </g>
           );
         })}
-        <g {...press(sel)}>
-          <circle cx={C} cy={C} r={40} fill="var(--accent)" stroke={playing === sel ? "var(--fg)" : "var(--accent)"} strokeWidth="4" />
+        <g {...press(selConsonant)}>
+          <circle cx={C} cy={C} r={40} fill="var(--accent)" stroke={playing === selConsonant ? "var(--fg)" : "var(--accent)"} strokeWidth="4" />
           <text x={C} y={C} textAnchor="middle" dominantBaseline="central" fontSize="42" fill="var(--accent-fg)">
-            {sel}
+            {selConsonant}
           </text>
         </g>
       </svg>
-      <p className="muted">wowels: {vowels.join(" ")}</p>
+      <p className="muted">wowels: {activeVowels.join(" ")}</p>
       {caption && <p className="muted">{caption}</p>}
 
       <section className="csec">
-        <h3 className="ctitle">{sel} wrds</h3>
+        <h3 className="ctitle">{sectionHeading}</h3>
         {words.length === 0 ? (
           <p className="muted">wrds will be added soon.</p>
         ) : (
           <div className="cgrid">
-            {words.map((w) => (
-              <div key={w.text} className="ccard">
+            {words.map((w, idx) => (
+              <div key={`${w.text}-${idx}`} className="ccard">
                 <div className="cpic">
                   <Pic pic={w.pic} />
                 </div>
